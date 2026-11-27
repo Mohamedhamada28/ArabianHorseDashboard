@@ -1,0 +1,821 @@
+{
+  "dataset_sha256": "00cdc05709d998d16b6173306bbdc017d23b991fa529ad401d530ee0a9964d0a",
+  "model_sha256": "bdb82e5967488f627d553b41142702a244be7960f87ced2a06b3f40fdbe440e0",
+  "features": [
+    "Sire_CA",
+    "Dam_CA",
+    "Sire_LFS",
+    "Dam_LFS",
+    "Sire_SCID",
+    "Dam_SCID",
+    "Sire_OAAM1",
+    "Dam_OAAM1",
+    "shared_CA",
+    "shared_LFS",
+    "shared_SCID",
+    "shared_OAAM1",
+    "overlap_count",
+    "offspring_coi"
+  ],
+  "seed": 20261117,
+  "trained_utc": "2026-11-26T19:25:34.769917+00:00",
+  "sklearn": "1.9.1",
+  "samples": 1200,
+  "families": 30,
+  "labels": [
+    "LOW",
+    "MEDIUM",
+    "HIGH"
+  ],
+  "class_counts": {
+    "LOW": 554,
+    "MEDIUM": 239,
+    "HIGH": 407
+  },
+  "selected": {
+    "forest__max_depth": 6
+  },
+  "parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": 6,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 120,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 20261117,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "validation": "Outer GroupKFold(5); inner GroupKFold(3) selects RF depth by macro F1.",
+  "folds": [
+    {
+      "fold": 1,
+      "train": 960,
+      "validation": 240,
+      "train_groups": [
+        "P5-FAM-001",
+        "P5-FAM-002",
+        "P5-FAM-003",
+        "P5-FAM-004",
+        "P5-FAM-006",
+        "P5-FAM-007",
+        "P5-FAM-008",
+        "P5-FAM-009",
+        "P5-FAM-011",
+        "P5-FAM-012",
+        "P5-FAM-013",
+        "P5-FAM-014",
+        "P5-FAM-016",
+        "P5-FAM-017",
+        "P5-FAM-018",
+        "P5-FAM-019",
+        "P5-FAM-021",
+        "P5-FAM-022",
+        "P5-FAM-023",
+        "P5-FAM-024",
+        "P5-FAM-026",
+        "P5-FAM-027",
+        "P5-FAM-028",
+        "P5-FAM-029"
+      ],
+      "validation_groups": [
+        "P5-FAM-005",
+        "P5-FAM-010",
+        "P5-FAM-015",
+        "P5-FAM-020",
+        "P5-FAM-025",
+        "P5-FAM-030"
+      ],
+      "family_overlap": 0,
+      "selected": {
+        "forest__max_depth": 6
+      },
+      "Decision Tree": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "high_recall": 1.0,
+        "classes": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 112.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 45.0
+          },
+          "HIGH": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 83.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            112,
+            0,
+            0
+          ],
+          [
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            0,
+            83
+          ]
+        ]
+      },
+      "Random Forest": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "high_recall": 1.0,
+        "classes": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 112.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 45.0
+          },
+          "HIGH": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 83.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            112,
+            0,
+            0
+          ],
+          [
+            0,
+            45,
+            0
+          ],
+          [
+            0,
+            0,
+            83
+          ]
+        ]
+      }
+    },
+    {
+      "fold": 2,
+      "train": 960,
+      "validation": 240,
+      "train_groups": [
+        "P5-FAM-001",
+        "P5-FAM-002",
+        "P5-FAM-003",
+        "P5-FAM-005",
+        "P5-FAM-006",
+        "P5-FAM-007",
+        "P5-FAM-008",
+        "P5-FAM-010",
+        "P5-FAM-011",
+        "P5-FAM-012",
+        "P5-FAM-013",
+        "P5-FAM-015",
+        "P5-FAM-016",
+        "P5-FAM-017",
+        "P5-FAM-018",
+        "P5-FAM-020",
+        "P5-FAM-021",
+        "P5-FAM-022",
+        "P5-FAM-023",
+        "P5-FAM-025",
+        "P5-FAM-026",
+        "P5-FAM-027",
+        "P5-FAM-028",
+        "P5-FAM-030"
+      ],
+      "validation_groups": [
+        "P5-FAM-004",
+        "P5-FAM-009",
+        "P5-FAM-014",
+        "P5-FAM-019",
+        "P5-FAM-024",
+        "P5-FAM-029"
+      ],
+      "family_overlap": 0,
+      "selected": {
+        "forest__max_depth": 6
+      },
+      "Decision Tree": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "high_recall": 1.0,
+        "classes": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 109.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 54.0
+          },
+          "HIGH": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 77.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            109,
+            0,
+            0
+          ],
+          [
+            0,
+            54,
+            0
+          ],
+          [
+            0,
+            0,
+            77
+          ]
+        ]
+      },
+      "Random Forest": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "high_recall": 1.0,
+        "classes": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 109.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 54.0
+          },
+          "HIGH": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 77.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            109,
+            0,
+            0
+          ],
+          [
+            0,
+            54,
+            0
+          ],
+          [
+            0,
+            0,
+            77
+          ]
+        ]
+      }
+    },
+    {
+      "fold": 3,
+      "train": 960,
+      "validation": 240,
+      "train_groups": [
+        "P5-FAM-001",
+        "P5-FAM-002",
+        "P5-FAM-004",
+        "P5-FAM-005",
+        "P5-FAM-006",
+        "P5-FAM-007",
+        "P5-FAM-009",
+        "P5-FAM-010",
+        "P5-FAM-011",
+        "P5-FAM-012",
+        "P5-FAM-014",
+        "P5-FAM-015",
+        "P5-FAM-016",
+        "P5-FAM-017",
+        "P5-FAM-019",
+        "P5-FAM-020",
+        "P5-FAM-021",
+        "P5-FAM-022",
+        "P5-FAM-024",
+        "P5-FAM-025",
+        "P5-FAM-026",
+        "P5-FAM-027",
+        "P5-FAM-029",
+        "P5-FAM-030"
+      ],
+      "validation_groups": [
+        "P5-FAM-003",
+        "P5-FAM-008",
+        "P5-FAM-013",
+        "P5-FAM-018",
+        "P5-FAM-023",
+        "P5-FAM-028"
+      ],
+      "family_overlap": 0,
+      "selected": {
+        "forest__max_depth": null
+      },
+      "Decision Tree": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "high_recall": 1.0,
+        "classes": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 107.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 50.0
+          },
+          "HIGH": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 83.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            107,
+            0,
+            0
+          ],
+          [
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            83
+          ]
+        ]
+      },
+      "Random Forest": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "high_recall": 1.0,
+        "classes": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 107.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 50.0
+          },
+          "HIGH": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 83.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            107,
+            0,
+            0
+          ],
+          [
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            83
+          ]
+        ]
+      }
+    },
+    {
+      "fold": 4,
+      "train": 960,
+      "validation": 240,
+      "train_groups": [
+        "P5-FAM-001",
+        "P5-FAM-003",
+        "P5-FAM-004",
+        "P5-FAM-005",
+        "P5-FAM-006",
+        "P5-FAM-008",
+        "P5-FAM-009",
+        "P5-FAM-010",
+        "P5-FAM-011",
+        "P5-FAM-013",
+        "P5-FAM-014",
+        "P5-FAM-015",
+        "P5-FAM-016",
+        "P5-FAM-018",
+        "P5-FAM-019",
+        "P5-FAM-020",
+        "P5-FAM-021",
+        "P5-FAM-023",
+        "P5-FAM-024",
+        "P5-FAM-025",
+        "P5-FAM-026",
+        "P5-FAM-028",
+        "P5-FAM-029",
+        "P5-FAM-030"
+      ],
+      "validation_groups": [
+        "P5-FAM-002",
+        "P5-FAM-007",
+        "P5-FAM-012",
+        "P5-FAM-017",
+        "P5-FAM-022",
+        "P5-FAM-027"
+      ],
+      "family_overlap": 0,
+      "selected": {
+        "forest__max_depth": null
+      },
+      "Decision Tree": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "high_recall": 1.0,
+        "classes": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 115.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          },
+          "HIGH": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 84.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            115,
+            0,
+            0
+          ],
+          [
+            0,
+            41,
+            0
+          ],
+          [
+            0,
+            0,
+            84
+          ]
+        ]
+      },
+      "Random Forest": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "high_recall": 1.0,
+        "classes": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 115.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 41.0
+          },
+          "HIGH": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 84.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            115,
+            0,
+            0
+          ],
+          [
+            0,
+            41,
+            0
+          ],
+          [
+            0,
+            0,
+            84
+          ]
+        ]
+      }
+    },
+    {
+      "fold": 5,
+      "train": 960,
+      "validation": 240,
+      "train_groups": [
+        "P5-FAM-002",
+        "P5-FAM-003",
+        "P5-FAM-004",
+        "P5-FAM-005",
+        "P5-FAM-007",
+        "P5-FAM-008",
+        "P5-FAM-009",
+        "P5-FAM-010",
+        "P5-FAM-012",
+        "P5-FAM-013",
+        "P5-FAM-014",
+        "P5-FAM-015",
+        "P5-FAM-017",
+        "P5-FAM-018",
+        "P5-FAM-019",
+        "P5-FAM-020",
+        "P5-FAM-022",
+        "P5-FAM-023",
+        "P5-FAM-024",
+        "P5-FAM-025",
+        "P5-FAM-027",
+        "P5-FAM-028",
+        "P5-FAM-029",
+        "P5-FAM-030"
+      ],
+      "validation_groups": [
+        "P5-FAM-001",
+        "P5-FAM-006",
+        "P5-FAM-011",
+        "P5-FAM-016",
+        "P5-FAM-021",
+        "P5-FAM-026"
+      ],
+      "family_overlap": 0,
+      "selected": {
+        "forest__max_depth": null
+      },
+      "Decision Tree": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "high_recall": 1.0,
+        "classes": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 111.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 49.0
+          },
+          "HIGH": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 80.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            111,
+            0,
+            0
+          ],
+          [
+            0,
+            49,
+            0
+          ],
+          [
+            0,
+            0,
+            80
+          ]
+        ]
+      },
+      "Random Forest": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "high_recall": 1.0,
+        "classes": {
+          "LOW": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 111.0
+          },
+          "MEDIUM": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 49.0
+          },
+          "HIGH": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 80.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            111,
+            0,
+            0
+          ],
+          [
+            0,
+            49,
+            0
+          ],
+          [
+            0,
+            0,
+            80
+          ]
+        ]
+      }
+    }
+  ],
+  "metrics": {
+    "Random Forest": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "high_recall": 1.0,
+      "classes": {
+        "LOW": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 554.0
+        },
+        "MEDIUM": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 239.0
+        },
+        "HIGH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 407.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          554,
+          0,
+          0
+        ],
+        [
+          0,
+          239,
+          0
+        ],
+        [
+          0,
+          0,
+          407
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "high_recall": 1.0,
+      "classes": {
+        "LOW": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 554.0
+        },
+        "MEDIUM": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 239.0
+        },
+        "HIGH": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 407.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          554,
+          0,
+          0
+        ],
+        [
+          0,
+          239,
+          0
+        ],
+        [
+          0,
+          0,
+          407
+        ]
+      ]
+    }
+  },
+  "feature_importance": {
+    "Sire_CA": 0.023232293508343736,
+    "Dam_CA": 0.012632607352023154,
+    "Sire_LFS": 0.007275178128375849,
+    "Dam_LFS": 0.011621710863587596,
+    "Sire_SCID": 0.007983804149678052,
+    "Dam_SCID": 0.0058376295287131934,
+    "Sire_OAAM1": 0.009415112092349777,
+    "Dam_OAAM1": 0.013984885277673017,
+    "shared_CA": 0.05456105314932916,
+    "shared_LFS": 0.045160737532745056,
+    "shared_SCID": 0.0027425047075035126,
+    "shared_OAAM1": 0.026121380993094537,
+    "overlap_count": 0.15609372113806355,
+    "offspring_coi": 0.6233373815785198
+  },
+  "scope": "Synthetic P5 screening-rule imitation only",
+  "repeated_training_checks": [
+    "metrics",
+    "features",
+    "folds",
+    "parameters",
+    "selected",
+    "feature_importance",
+    "class_counts"
+  ]
+}

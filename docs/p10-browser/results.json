@@ -1,0 +1,44 @@
+[
+  {
+    "label": "desktop",
+    "width": 1440,
+    "height": 900,
+    "authenticated": true,
+    "modules": 4,
+    "assessmentModes": [
+      "real",
+      "hypothetical",
+      "synthetic"
+    ],
+    "report": "breeding-assessment-P5-FAM-001-G4-04-P5-FAM-001-G3-11.json",
+    "consoleErrors": []
+  },
+  {
+    "label": "tablet",
+    "width": 768,
+    "height": 1024,
+    "authenticated": true,
+    "modules": 4,
+    "assessmentModes": [
+      "real",
+      "hypothetical",
+      "synthetic"
+    ],
+    "report": "breeding-assessment-P5-FAM-001-G4-04-P5-FAM-001-G3-11.json",
+    "consoleErrors": []
+  },
+  {
+    "label": "mobile",
+    "width": 390,
+    "height": 844,
+    "authenticated": true,
+    "modules": 4,
+    "assessmentModes": [
+      "real",
+      "hypothetical",
+      "synthetic"
+    ],
+    "report": "breeding-assessment-P5-FAM-001-G4-04-P5-FAM-001-G3-11.json",
+    "consoleErrors": []
+  }
+]

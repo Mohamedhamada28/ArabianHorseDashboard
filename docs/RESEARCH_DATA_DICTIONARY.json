@@ -1,0 +1,1250 @@
+{
+  "sha256": "00cdc05709d998d16b6173306bbdc017d23b991fa529ad401d530ee0a9964d0a",
+  "rows": 134042,
+  "counts": {
+    "Horses": 1639,
+    "Pedigree": 47637,
+    "Genetic_Health": 9854,
+    "Disease_Classification": 4,
+    "Mating_Scenarios": 501,
+    "COI": 1639,
+    "Sources": 300,
+    "Research_Log": 127,
+    "Change_Log": 46846,
+    "P1_Overview": 19,
+    "P1_Ancestor_Registry": 6031,
+    "P1_Parent_Edges": 12062,
+    "P1_Review_Queue": 387,
+    "P4_Overview": 28,
+    "P4_ML_Records": 501,
+    "P4_Group_CV": 34,
+    "P4_Quality_Gates": 17,
+    "P4_Data_Dictionary": 39,
+    "P5_Executive_Summary": 28,
+    "P5_Sim_Horses": 2160,
+    "P5_Sim_Pedigree": 2880,
+    "P5_Mating_Benchmark": 1200,
+    "P5_Family_Cohorts": 30,
+    "P5_ML_Evaluation": 16,
+    "P5_Sim_Overrides": 12,
+    "P5_Change_and_Open_Items": 16,
+    "P5_Quality_Gates": 17,
+    "P5_Method_Dictionary": 18
+  },
+  "schema": {
+    "Horses": {
+      "Sex": {
+        "str": 1639
+      },
+      "Breed": {
+        "str": 1639
+      },
+      "Dam_ID": {
+        "str": 1639
+      },
+      "Sire_ID": {
+        "str": 1639
+      },
+      "Dam_Name": {
+        "str": 1639
+      },
+      "Horse_ID": {
+        "str": 1639
+      },
+      "Registry": {
+        "str": 1639
+      },
+      "Sire_Name": {
+        "str": 1639
+      },
+      "Birth_Year": {
+        "int": 1611,
+        "str": 28
+      },
+      "COI_Status": {
+        "str": 1639
+      },
+      "P1_Caution": {
+        "str": 1639
+      },
+      "Data_Source": {
+        "str": 1639
+      },
+      "Date_of_Birth": {
+        "str": 1639
+      },
+      "P1_Graph_Status": {
+        "str": 1639
+      },
+      "Horse_Name_Arabic": {
+        "str": 1639
+      },
+      "Horse_Name_English": {
+        "str": 1639
+      },
+      "Registration_Number": {
+        "str": 1639
+      },
+      "Verification_Status": {
+        "str": 1639
+      },
+      "P1_New_Derived_Positions": {
+        "int": 1639
+      },
+      "P1_Review_Excluded_Positions": {
+        "int": 1639
+      },
+      "Pedigree_Known_Ancestors_4Gen": {
+        "int": 1639
+      },
+      "P1_Eligible_Analysis_Positions": {
+        "int": 1639
+      },
+      "P1_Original_Pedigree_Positions": {
+        "int": 1639
+      },
+      "Pedigree_Verified_Ancestors_4Gen": {
+        "int": 1639
+      },
+      "Pedigree_Completeness_4Gen_Percent": {
+        "int": 1533,
+        "float": 106
+      },
+      "P1_Pedigree_Positions_After_Internal_Derivation": {
+        "int": 1639
+      }
+    },
+    "Pedigree": {
+      "Source": {
+        "str": 47637
+      },
+      "Horse_ID": {
+        "str": 47637
+      },
+      "P1_Origin": {
+        "str": 47637
+      },
+      "Generation": {
+        "int": 47537,
+        "str": 100
+      },
+      "Ancestor_ID": {
+        "str": 47637
+      },
+      "Relationship": {
+        "str": 47637
+      },
+      "Ancestor_Name": {
+        "str": 47637
+      },
+      "P1_Graph_Status": {
+        "str": 47637
+      },
+      "P1_Review_Flags": {
+        "str": 47637
+      },
+      "Pedigree_Position": {
+        "str": 47637
+      },
+      "Horse_Name_English": {
+        "str": 47637
+      },
+      "Verification_Status": {
+        "str": 47637
+      },
+      "P1_Analysis_Ancestor_ID": {
+        "str": 47637
+      },
+      "P1_Analysis_Ancestor_Name": {
+        "str": 47637
+      },
+      "Ancestor_Registration_Number": {
+        "str": 47637
+      }
+    },
+    "Genetic_Health": {
+      "Horse_ID": {
+        "str": 9854
+      },
+      "Bloodline": {
+        "str": 9854
+      },
+      "Evidence_Type": {
+        "str": 9854
+      },
+      "P3_Record_Role": {
+        "str": 9854
+      },
+      "Full_Horse_Name": {
+        "str": 9854
+      },
+      "P3_Real_Genotype": {
+        "str": 9854
+      },
+      "Disease_Full_Name": {
+        "str": 9854
+      },
+      "P3_Condition_Code": {
+        "str": 9854
+      },
+      "P3_Simulation_Seed": {
+        "NoneType": 3298,
+        "str": 6556
+      },
+      "Experimental_Result": {
+        "str": 9854
+      },
+      "Genetic_Inheritance": {
+        "str": 9854
+      },
+      "P3_Real_Test_Status": {
+        "str": 9854
+      },
+      "Verification_Status": {
+        "str": 9854
+      },
+      "P3_Simulation_Cohort": {
+        "str": 9854
+      },
+      "Experimental_Genotype": {
+        "str": 9854
+      },
+      "P3_Mendelian_Validation": {
+        "str": 9854
+      },
+      "P3_Pedigree_Eligibility": {
+        "str": 9854
+      },
+      "P3_Model_Simulated_Class": {
+        "str": 9854
+      },
+      "P3_Dam_Simulated_Genotype": {
+        "NoneType": 3298,
+        "str": 6556
+      },
+      "P3_Model_Founder_Allele_q": {
+        "NoneType": 3298,
+        "str": 6556
+      },
+      "Original_Experiment_Source": {
+        "str": 9854
+      },
+      "P3_Model_and_Variant_Scope": {
+        "str": 9854
+      },
+      "P3_Sire_Simulated_Genotype": {
+        "NoneType": 3314,
+        "str": 6540
+      },
+      "P3_Model_Simulated_Genotype": {
+        "str": 9854
+      },
+      "P3_Original_Source_Separation": {
+        "str": 9854
+      },
+      "Demonstration_Disease_Category": {
+        "str": 9854
+      },
+      "P3_Legacy_Category_Before_Correction": {
+        "str": 3298,
+        "NoneType": 6556
+      }
+    },
+    "Disease_Classification": {
+      "Disease_Name": {
+        "str": 4
+      },
+      "Gene_Or_Locus": {
+        "str": 4
+      },
+      "Condition_Code": {
+        "str": 4
+      },
+      "P3_Random_Seed": {
+        "int": 4
+      },
+      "Variant_Detail": {
+        "str": 4
+      },
+      "Synthetic_Clear": {
+        "str": 4
+      },
+      "Association_Type": {
+        "str": 4
+      },
+      "Synthetic_Carrier": {
+        "str": 4
+      },
+      "Synthetic_Affected": {
+        "str": 4
+      },
+      "Bloodline_Link_Note": {
+        "str": 4
+      },
+      "Genetic_Inheritance": {
+        "str": 4
+      },
+      "P3_Model_Limitation": {
+        "str": 4
+      },
+      "P3_Reference_Source": {
+        "str": 4
+      },
+      "P3_Simulation_Method": {
+        "str": 4
+      },
+      "P3_Validation_Status": {
+        "str": 4
+      },
+      "Original_Data_Sources": {
+        "str": 4
+      },
+      "Real_Evidence_Summary": {
+        "str": 4
+      },
+      "Scientific_Disclaimer": {
+        "str": 4
+      },
+      "P3_Real_Horse_Sim_Clear": {
+        "int": 4
+      },
+      "WhatIf_Scenario_Records": {
+        "str": 4
+      },
+      "WhatIf_Scenario_Summary": {
+        "str": 4
+      },
+      "P3_Real_Horse_Sim_Carrier": {
+        "int": 4
+      },
+      "P3_Real_Horse_Sim_Affected": {
+        "int": 4
+      },
+      "Inheritance_Evidence_Source": {
+        "str": 4
+      },
+      "P3_Real_Horse_Sim_Unresolved": {
+        "int": 4
+      },
+      "P3_Canonical_Real_Status_Rows": {
+        "int": 4
+      },
+      "Synthetic_Experimental_Records": {
+        "str": 4
+      },
+      "Experimental_Example_Record_IDs": {
+        "str": 4
+      },
+      "P3_Founder_Allele_q_Hypothetical": {
+        "float": 4
+      },
+      "Real_Laboratory_Evidence_Records": {
+        "str": 4
+      },
+      "Demonstration_Associated_Bloodline": {
+        "str": 4
+      },
+      "Horses_With_This_Bloodline_In_Dataset": {
+        "str": 4
+      },
+      "P3_Canonical_Clinical_Results_Verified": {
+        "int": 4
+      }
+    },
+    "Mating_Scenarios": {
+      "Dam_ID": {
+        "str": 501
+      },
+      "Sire_ID": {
+        "str": 501
+      },
+      "Dam_Name": {
+        "str": 501
+      },
+      "COI_Basis": {
+        "str": 501
+      },
+      "Offspring": {
+        "str": 501
+      },
+      "Sire_Name": {
+        "str": 501
+      },
+      "Data_Source": {
+        "str": 501
+      },
+      "Scenario_ID": {
+        "str": 501
+      },
+      "Offspring_COI": {
+        "str": 501
+      },
+      "Scenario_Type": {
+        "str": 501
+      },
+      "COI_Risk_Label": {
+        "str": 501
+      },
+      "Pedigree_Basis": {
+        "str": 501
+      },
+      "Probability_Basis": {
+        "str": 501
+      },
+      "Overall_Risk_Label": {
+        "str": 501
+      },
+      "Dam_Genotype_Status": {
+        "str": 501
+      },
+      "P3_Model_Validation": {
+        "str": 501
+      },
+      "Verification_Status": {
+        "str": 501
+      },
+      "Sire_Genotype_Status": {
+        "str": 501
+      },
+      "CA_Affected_Probability": {
+        "str": 501
+      },
+      "P3_Stage2_COI_Alignment": {
+        "str": 501
+      },
+      "LFS_Affected_Probability": {
+        "str": 501
+      },
+      "P3_Simulation_Risk_Label": {
+        "str": 501
+      },
+      "Pedigree_Generations_Used": {
+        "str": 501
+      },
+      "SCID_Affected_Probability": {
+        "str": 501
+      },
+      "Genetic_Disease_Risk_Label": {
+        "str": 501
+      },
+      "OAAM1_Affected_Probability": {
+        "str": 501
+      },
+      "P3_Parent_Genotype_Evidence": {
+        "str": 501
+      },
+      "P3_Real_Clinical_Genetic_Risk": {
+        "str": 501
+      },
+      "Pedigree_Completeness_Percent": {
+        "str": 501
+      },
+      "P3_Interpretation_and_Limitations": {
+        "str": 501
+      },
+      "P3_Stage2_Offspring_COI_Reference": {
+        "str": 501
+      },
+      "P3_Simulated_CA_Affected_Probability": {
+        "str": 501
+      },
+      "P3_Simulated_LFS_Affected_Probability": {
+        "str": 501
+      },
+      "P3_Simulated_SCID_Affected_Probability": {
+        "str": 501
+      },
+      "P3_Simulated_OAAM1_Affected_Probability": {
+        "str": 501
+      }
+    },
+    "COI": {
+      "Horse_ID": {
+        "str": 1639
+      },
+      "COI_Value": {
+        "float": 665,
+        "int": 970,
+        "NoneType": 4
+      },
+      "COI_Status": {
+        "str": 1639
+      },
+      "COI_Percentage": {
+        "float": 665,
+        "int": 970,
+        "NoneType": 4
+      },
+      "P2_Update_Type": {
+        "str": 1639
+      },
+      "Generations_Used": {
+        "int": 1639
+      },
+      "Calculation_Method": {
+        "str": 1639
+      },
+      "Verification_Status": {
+        "str": 1639
+      },
+      "P2_Previous_COI_Value": {
+        "float": 665,
+        "int": 863,
+        "NoneType": 111
+      },
+      "P2_Valid_Wright_Loops": {
+        "int": 1639
+      },
+      "Pedigree_Completeness": {
+        "int": 1131,
+        "float": 508
+      },
+      "P2_Assumptions_And_Limits": {
+        "str": 1639
+      },
+      "P2_Independent_Validation": {
+        "str": 1639
+      },
+      "P2_Eligible_Ancestor_Count": {
+        "int": 1639
+      },
+      "P2_Excluded_Ancestor_Count": {
+        "int": 1639
+      },
+      "P2_Pedigree_Evidence_Class": {
+        "str": 1639
+      },
+      "P2_Previous_COI_Percentage": {
+        "float": 665,
+        "int": 863,
+        "NoneType": 111
+      },
+      "P2_Tabular_Independent_COI": {
+        "float": 665,
+        "int": 970,
+        "NoneType": 4
+      },
+      "P2_COI_Change_From_Previous": {
+        "float": 446,
+        "int": 1081,
+        "NoneType": 112
+      },
+      "P2_Absolute_Method_Difference": {
+        "int": 1635,
+        "NoneType": 4
+      },
+      "P2_Previous_Completeness_Percent": {
+        "int": 1548,
+        "float": 91
+      }
+    },
+    "Sources": {
+      "Notes": {
+        "str": 300
+      },
+      "Scope": {
+        "str": 300
+      },
+      "Source_ID": {
+        "str": 300
+      },
+      "Source_Name": {
+        "str": 300
+      },
+      "Source_Type": {
+        "str": 300
+      },
+      "Source_URL_or_File": {
+        "str": 300
+      },
+      "Verification_Status": {
+        "str": 300
+      },
+      "Information_Supported": {
+        "str": 300
+      }
+    },
+    "Research_Log": {
+      "Date": {
+        "str": 127
+      },
+      "Detail": {
+        "str": 127
+      },
+      "Log_ID": {
+        "str": 127
+      },
+      "Subject": {
+        "str": 127
+      },
+      "Category": {
+        "str": 127
+      },
+      "Source_Type": {
+        "str": 127
+      },
+      "Source_URL_or_Reference": {
+        "str": 127
+      }
+    },
+    "Change_Log": {
+      "Horse_ID": {
+        "str": 46846
+      },
+      "New Value": {
+        "str": 46588,
+        "float": 110,
+        "int": 148
+      },
+      "Source URL": {
+        "str": 46846
+      },
+      "Source Type": {
+        "str": 46846
+      },
+      "Previous Value": {
+        "str": 46733,
+        "float": 111,
+        "int": 2
+      },
+      "Verification Status": {
+        "str": 46846
+      },
+      "Field or Pedigree Position": {
+        "str": 46846
+      }
+    },
+    "P1_Overview": {
+      "VALUE": {
+        "str": 6,
+        "int": 13
+      },
+      "EXPLANATION / SCOPE": {
+        "str": 19
+      },
+      "STAGE 1 / PEDIGREE INTEGRITY": {
+        "str": 19
+      }
+    },
+    "P1_Ancestor_Registry": {
+      "Ancestor_ID": {
+        "str": 6031
+      },
+      "Name_Variants": {
+        "str": 6031
+      },
+      "Source_Entries": {
+        "str": 6031
+      },
+      "Independent_Horses": {
+        "str": 6031
+      },
+      "P1_Identity_Status": {
+        "str": 6031
+      },
+      "P1_Role_Resolution": {
+        "str": 6031
+      },
+      "Source_Role_D_Horses": {
+        "str": 6031
+      },
+      "Source_Role_S_Horses": {
+        "str": 6031
+      },
+      "Preferred_Source_Name": {
+        "str": 6031
+      },
+      "P1_Allowed_Parental_Role": {
+        "str": 6031
+      },
+      "Registration_Number_Status": {
+        "str": 6031
+      },
+      "Official_Registration_Number_If_Unambiguous": {
+        "str": 6031
+      }
+    },
+    "P1_Parent_Edges": {
+      "Top_Share": {
+        "str": 12062
+      },
+      "Parent_Role": {
+        "str": 12062
+      },
+      "P1_Parent_ID": {
+        "str": 12062
+      },
+      "P1_Parent_Name": {
+        "str": 12062
+      },
+      "P1_Edge_Decision": {
+        "str": 12062
+      },
+      "All_Parent_Claims": {
+        "str": 12062
+      },
+      "Child_Ancestor_ID": {
+        "str": 12062
+      },
+      "Child_Source_Name": {
+        "str": 12062
+      },
+      "Top_Parent_Unique_Horses": {
+        "str": 12062
+      },
+      "Total_Candidate_Unique_Horses": {
+        "str": 12062
+      }
+    },
+    "P1_Review_Queue": {
+      "Decision": {
+        "str": 387
+      },
+      "Evidence": {
+        "str": 387
+      },
+      "Entity_ID": {
+        "str": 387
+      },
+      "Issue_Type": {
+        "str": 387
+      },
+      "Entity_Name": {
+        "str": 387
+      },
+      "Selected_Internal_ID": {
+        "str": 387
+      },
+      "Required_Next_Evidence": {
+        "str": 387
+      }
+    },
+    "P4_Overview": {
+      "VALUE": {
+        "str": 11,
+        "float": 3,
+        "int": 14
+      },
+      "INTERPRETATION / EVIDENCE": {
+        "str": 28
+      },
+      "STAGE 4 | ML READINESS & FINAL QUALITY AUDIT": {
+        "str": 28
+      }
+    },
+    "P4_ML_Records": {
+      "Dam_CA": {
+        "int": 215,
+        "NoneType": 286
+      },
+      "Dam_ID": {
+        "str": 501
+      },
+      "CV_Fold": {
+        "int": 215,
+        "NoneType": 286
+      },
+      "Dam_LFS": {
+        "int": 215,
+        "NoneType": 286
+      },
+      "Sire_CA": {
+        "int": 215,
+        "NoneType": 286
+      },
+      "Sire_ID": {
+        "str": 501
+      },
+      "Dam_SCID": {
+        "int": 215,
+        "NoneType": 286
+      },
+      "Sim_CA_P": {
+        "int": 474,
+        "float": 18,
+        "NoneType": 9
+      },
+      "Sire_LFS": {
+        "int": 215,
+        "NoneType": 286
+      },
+      "Dam_OAAM1": {
+        "int": 215,
+        "NoneType": 286
+      },
+      "Sim_LFS_P": {
+        "int": 483,
+        "float": 9,
+        "NoneType": 9
+      },
+      "Sire_SCID": {
+        "int": 215,
+        "NoneType": 286
+      },
+      "Sim_SCID_P": {
+        "int": 488,
+        "float": 4,
+        "NoneType": 9
+      },
+      "Sire_OAAM1": {
+        "int": 215,
+        "NoneType": 286
+      },
+      "Scenario_ID": {
+        "str": 501
+      },
+      "Sim_OAAM1_P": {
+        "int": 470,
+        "float": 22,
+        "NoneType": 9
+      },
+      "Family_Group": {
+        "str": 501
+      },
+      "COI_Risk_Tier": {
+        "str": 501
+      },
+      "ML_CV_Correct": {
+        "str": 215,
+        "NoneType": 286
+      },
+      "Offspring_COI": {
+        "int": 210,
+        "float": 282,
+        "NoneType": 9
+      },
+      "Scenario_Type": {
+        "str": 501
+      },
+      "ML_Eligibility": {
+        "str": 501
+      },
+      "Generations_Used": {
+        "int": 495,
+        "NoneType": 6
+      },
+      "Genetic_Risk_Demo": {
+        "str": 501
+      },
+      "P3_Model_Validation": {
+        "str": 501
+      },
+      "P3_Parent_Alignment": {
+        "str": 501
+      },
+      "Mendelian_Rule_Check": {
+        "str": 501
+      },
+      "Clinical_Genetic_Risk": {
+        "str": 501
+      },
+      "Evidence_and_Limitations": {
+        "str": 501
+      },
+      "Max_Simulated_Affected_P": {
+        "int": 168,
+        "float": 47,
+        "NoneType": 286
+      },
+      "P3_Parent_Pair_Alignment": {
+        "str": 501
+      },
+      "ML_Out_Of_Fold_Prediction": {
+        "str": 215,
+        "NoneType": 286
+      },
+      "Pedigree_Completeness_Pct": {
+        "int": 296,
+        "float": 199,
+        "NoneType": 6
+      }
+    },
+    "P4_Group_CV": {
+      "VALUE": {
+        "str": 12,
+        "int": 16,
+        "float": 6
+      },
+      "SUPPORT": {
+        "str": 23,
+        "int": 9,
+        "float": 2
+      },
+      "INTERPRETATION / LIMIT": {
+        "str": 22,
+        "float": 2,
+        "int": 4,
+        "NoneType": 6
+      },
+      "P4 | GROUP-AWARE ML VALIDATION": {
+        "str": 29,
+        "int": 5
+      }
+    },
+    "P4_Quality_Gates": {
+      "RESULT": {
+        "str": 17
+      },
+      "CATEGORY": {
+        "str": 17
+      },
+      "EVIDENCE": {
+        "str": 17
+      },
+      "QUALITY GATE": {
+        "str": 17
+      }
+    },
+    "P4_Data_Dictionary": {
+      "HOW DERIVED": {
+        "str": 39
+      },
+      "TYPE / DOMAIN": {
+        "str": 39
+      },
+      "CAN BE USED FOR": {
+        "str": 39
+      },
+      "COLUMN / ARTIFACT": {
+        "str": 39
+      },
+      "LIMITATION / EVIDENCE": {
+        "str": 39
+      }
+    },
+    "P5_Executive_Summary": {
+      "METRIC": {
+        "str": 28
+      },
+      "RESULT": {
+        "str": 10,
+        "int": 18
+      },
+      "PROOF / LIMIT": {
+        "str": 28
+      }
+    },
+    "P5_Sim_Horses": {
+      "Sex": {
+        "str": 2160
+      },
+      "Seed": {
+        "int": 2160
+      },
+      "Cohort": {
+        "str": 2160
+      },
+      "CA_Dose": {
+        "int": 2160
+      },
+      "Evidence": {
+        "str": 2160
+      },
+      "LFS_Dose": {
+        "int": 2160
+      },
+      "Family_ID": {
+        "str": 2160
+      },
+      "SCID_Dose": {
+        "int": 2160
+      },
+      "Generation": {
+        "int": 2160
+      },
+      "OAAM1_Dose": {
+        "int": 2160
+      },
+      "Sim_Dam_ID": {
+        "NoneType": 720,
+        "str": 1440
+      },
+      "Sim_Sire_ID": {
+        "NoneType": 720,
+        "str": 1440
+      },
+      "Founder_q_CA": {
+        "float": 2160
+      },
+      "Sim_Horse_ID": {
+        "str": 2160
+      },
+      "Founder_q_LFS": {
+        "float": 2160
+      },
+      "Founder_q_SCID": {
+        "float": 2160
+      },
+      "Founder_q_OAAM1": {
+        "float": 2160
+      }
+    },
+    "P5_Sim_Pedigree": {
+      "Seed": {
+        "int": 2880
+      },
+      "Evidence": {
+        "str": 2880
+      },
+      "Family_ID": {
+        "str": 2880
+      },
+      "Generation": {
+        "int": 2880
+      },
+      "Relationship": {
+        "str": 2880
+      },
+      "Sim_Horse_ID": {
+        "str": 2880
+      },
+      "Sim_Parent_ID": {
+        "str": 2880
+      }
+    },
+    "P5_Mating_Benchmark": {
+      "P_CA": {
+        "int": 1130,
+        "float": 70
+      },
+      "Seed": {
+        "int": 1200
+      },
+      "P_LFS": {
+        "int": 1148,
+        "float": 52
+      },
+      "Cohort": {
+        "str": 1200
+      },
+      "Dam_CA": {
+        "int": 1200
+      },
+      "Dam_ID": {
+        "str": 1200
+      },
+      "P_SCID": {
+        "int": 1188,
+        "float": 12
+      },
+      "CV_Fold": {
+        "int": 1200
+      },
+      "Dam_LFS": {
+        "int": 1200
+      },
+      "P_OAAM1": {
+        "int": 1161,
+        "float": 39
+      },
+      "Sire_CA": {
+        "int": 1200
+      },
+      "Sire_ID": {
+        "str": 1200
+      },
+      "COI_Tier": {
+        "str": 1200
+      },
+      "Dam_SCID": {
+        "int": 1200
+      },
+      "Evidence": {
+        "str": 1200
+      },
+      "Sire_LFS": {
+        "int": 1200
+      },
+      "Dam_OAAM1": {
+        "int": 1200
+      },
+      "Family_ID": {
+        "str": 1200
+      },
+      "Sire_SCID": {
+        "int": 1200
+      },
+      "Sire_OAAM1": {
+        "int": 1200
+      },
+      "Scenario_ID": {
+        "str": 1200
+      },
+      "Offspring_COI": {
+        "float": 719,
+        "int": 481
+      },
+      "Max_Affected_P": {
+        "int": 1051,
+        "float": 149
+      },
+      "DecisionTree_OOF": {
+        "str": 1200
+      },
+      "RandomForest_OOF": {
+        "str": 1200
+      },
+      "Variant_Risk_Tier": {
+        "str": 1200
+      },
+      "Combined_Demo_Risk": {
+        "str": 1200
+      },
+      "Genetic_Math_Check": {
+        "str": 1200
+      }
+    },
+    "P5_Family_Cohorts": {
+      "LOW": {
+        "int": 30
+      },
+      "HIGH": {
+        "int": 30
+      },
+      "Seed": {
+        "int": 30
+      },
+      "Cohort": {
+        "str": 30
+      },
+      "MEDIUM": {
+        "int": 30
+      },
+      "Reason": {
+        "str": 30
+      },
+      "Family_ID": {
+        "str": 30
+      },
+      "Breeding_Pairs": {
+        "int": 30
+      },
+      "Fictional_Horses": {
+        "int": 30
+      }
+    },
+    "P5_ML_Evaluation": {
+      "Fold": {
+        "int": 10,
+        "str": 6
+      },
+      "Model": {
+        "str": 16
+      },
+      "Notes": {
+        "str": 16
+      },
+      "Test_N": {
+        "int": 16
+      },
+      "Train_N": {
+        "int": 16
+      },
+      "Accuracy": {
+        "int": 16
+      },
+      "Macro_F1": {
+        "int": 16
+      },
+      "High_Recall": {
+        "int": 16
+      },
+      "Test_Families": {
+        "int": 16
+      },
+      "Family_Overlap": {
+        "int": 16
+      },
+      "Train_Families": {
+        "int": 16
+      },
+      "N_Low_or_predLow": {
+        "int": 16
+      },
+      "N_High_or_predHigh": {
+        "int": 16
+      },
+      "N_Medium_or_predMedium": {
+        "int": 16
+      }
+    },
+    "P5_Sim_Overrides": {
+      "CA_Dose": {
+        "int": 12
+      },
+      "Evidence": {
+        "str": 12
+      },
+      "Horse_ID": {
+        "str": 12
+      },
+      "LFS_Dose": {
+        "int": 12
+      },
+      "SCID_Dose": {
+        "int": 12
+      },
+      "OAAM1_Dose": {
+        "int": 12
+      },
+      "Methodology": {
+        "str": 12
+      },
+      "Record_Type": {
+        "str": 12
+      },
+      "Real_Lab_Result": {
+        "str": 12
+      }
+    },
+    "P5_Change_and_Open_Items": {
+      "Issue_Type": {
+        "str": 16
+      },
+      "Affected_ID": {
+        "str": 16
+      },
+      "Resolution_or_Status": {
+        "str": 16
+      },
+      "Evidence_and_Required_External_Action": {
+        "str": 16
+      }
+    },
+    "P5_Quality_Gates": {
+      "STATUS": {
+        "str": 17
+      },
+      "QUALITY_GATE": {
+        "str": 17
+      },
+      "METHOD_OR_EVIDENCE": {
+        "str": 17
+      }
+    },
+    "P5_Method_Dictionary": {
+      "ITEM": {
+        "str": 18
+      },
+      "APPLIES_TO": {
+        "str": 18
+      },
+      "VALUE_OR_RULE": {
+        "str": 18
+      },
+      "INTERPRETATION": {
+        "str": 18
+      },
+      "EVIDENCE_OR_URL": {
+        "str": 18
+      }
+    }
+  },
+  "stage2": {
+    "CALCULATED": 1635,
+    "NOT CALCULABLE": 4
+  },
+  "p5_cases": 1200,
+  "families": 30,
+  "batch": "3ee4f0a8-f9f7-4fbf-98a4-91dc682a55c6"
+}
