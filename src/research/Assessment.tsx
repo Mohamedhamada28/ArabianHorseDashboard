@@ -18,7 +18,7 @@ import {
   type Profile,
   type Summary,
 } from "./data";
-import { Coefficient, Notice, Selector } from "./Pedigree";
+import { Coefficient, Notice, Selector, horseLabel } from "./Pedigree";
 import { clinicalAssessmentLabel, clinicalEvidenceLabel, needsEvidence, recordStatus } from "./evidenceLabels";
 
 const states = ["Clear · N/N", "Carrier · N/mut", "Affected · mut/mut"];
@@ -496,7 +496,7 @@ export function PairStudy({ ai = true }: { ai?: boolean }) {
           <section className="rs-panel">
             <span className="rs-tag">{tr(data.evidence)}</span>
             <h2>
-              {data.pedigree.sire.name} × {data.pedigree.dam.name}
+              {horseLabel(data.pedigree.sire)} × {horseLabel(data.pedigree.dam)}
             </h2>
             <p>
               {[data.pedigree.sire, data.pedigree.dam]
@@ -507,6 +507,11 @@ export function PairStudy({ ai = true }: { ai?: boolean }) {
                 )
                 .join(" / ")}
             </p>
+            {mode==="real" && <div className="pair-result">
+              <strong>{tr("Expected offspring COI")} · {tr(data.pedigree.status)}</strong>
+              {data.pedigree.coi!=null ? <><bdi className="rs-coi-number">{Number((100*data.pedigree.coi).toFixed(7))}%</bdi>
+              <small>{tr("Wright and matrix agree. Shared identities remain provisional.")}</small></> : <p>{tr(data.pedigree.assumptions)}</p>}
+            </div>}
             <p> {tr("Shared ancestor IDs ·")}{" "}
               {data.pedigree.shared.join(", ") || (data.pedigree.coi === null ? tr("Identity evidence required before confirming a match") : tr("None within scope"))}
             </p>
@@ -556,7 +561,7 @@ export function PairStudy({ ai = true }: { ai?: boolean }) {
               <p> {tr("Deterministic demonstration tier ·")}{" "}
                 <b>{recordStatus(data.screening, "Complete parental genotypes and a calculable COI are required")}</b>
               </p>
-              <p> {tr("Random Forest ·")} <b>{data.model.status === "ABSTAIN" ? tr("No benchmark prediction for this input") : recordStatus(data.model.label || data.model.status, "A completed benchmark model is required")}</b>{" "}
+              <p> {tr("Historical synthetic baseline · Random Forest")} <b>{data.model.status === "ABSTAIN" ? tr("No benchmark prediction for this input") : recordStatus(data.model.label || data.model.status, "A completed benchmark model is required")}</b>{" "}
                 {tr(data.model.reason ?? "")}
               </p>
               {data.model.agreement === false && (

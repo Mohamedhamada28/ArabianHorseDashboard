@@ -248,7 +248,15 @@ const labels: Record<string,string> = {
   "matches": "نتائج",
   "Search": "بحث",
   "— search by name or ID": "— ابحث بالاسم أو المعرّف",
-  "Report unavailable": "التقرير غير متاح"
+  "Report unavailable": "التقرير غير متاح",
+  "Expected offspring COI ascending, then coverage, clinical and ancestor evidence. Unavailable last.": "الترتيب تصاعدي حسب معامل النسل المتوقع، ثم اكتمال النسب والأدلة السريرية وتقارير الأسلاف. النتائج غير المتاحة في النهاية.",
+  "Conditional": "مشروط",
+  "Unavailable": "غير متاح",
+  "Ancestor reports": "تقارير الأسلاف",
+  "trees": "شجرة",
+  "Higher kNN distance means an unusual record, not a confirmed error.": "المسافة الأكبر عن أقرب الجيران تشير إلى سجل غير معتاد يستحق المراجعة ولا تثبت وجود خطأ.",
+  "Wright and matrix agree. Shared identities remain provisional.": "تطابقت طريقة رايت مع المصفوفة. هويات الأسلاف المشتركة ما زالت مؤقتة.",
+  "Historical synthetic baseline · Random Forest": "تجربة مرجعية تاريخية على بيانات اصطناعية · الغابة العشوائية"
 };
 export function uiLanguage(): "ar"|"en" { return typeof localStorage !== "undefined" && localStorage.getItem("research-language")==="ar" ? "ar" : "en"; }
 export function tr(value:string):string {return uiLanguage()==="ar" && value && Object.hasOwn(labels,value.trim()) ? value.replace(value.trim(),labels[value.trim()]) : value;}

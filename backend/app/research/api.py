@@ -130,6 +130,8 @@ def horses(
             for k in ("id", "name", "arabic", "registration")
         ):
             matches.append(h)
+    matches.sort(key=lambda h: not any(q.strip().casefold() == str(h.get(k) or "").casefold()
+                                       for k in ("id","registration","name","arabic")))
     return {"total": len(matches), "items": matches[offset : offset + 40]}
 
 
@@ -149,6 +151,8 @@ def profile(uid: str, compare: str | None = None):
         real(d, compare)
         if compare == uid or not hasattr(d, "version"):
             sharing = (set(d.graph(uid)) - {uid}) & (set(d.graph(compare)) - {compare})
+        elif hasattr(d, "identities"):
+            sharing = set(d.identities.pair(uid, compare)["shared"])
     positions = []
     for depth in range(1, 5):
         for parts in product("SD", repeat=depth):
@@ -207,7 +211,7 @@ def profile(uid: str, compare: str | None = None):
         "horse": d.horse(uid),
         "positions": positions,
         "genetic_scenarios": d.scenarios[uid] if hasattr(d, "version") else {},
-        "cross_root_status": "Insufficient Data"
+        "cross_root_status": ("Conditional" if sharing else "Insufficient Data")
         if compare and compare != uid and hasattr(d, "version")
         else None,
         "individual": individual,
@@ -229,6 +233,7 @@ def reviews(q: str = Query("", max_length=160), offset: int = Query(0, ge=0)):
         for r in group
         if q.casefold() in str(r).casefold()
     ]
+    rows.sort(key=lambda r: -(r.get("anomaly") or 0))
     return {"total": len(rows), "items": rows[offset : offset + 30]}
 
 
@@ -384,20 +389,26 @@ def partners(
         ):
             continue
         ref = d.reference[hid]
+        pair = (uid, hid) if sex == "Stallion" else (hid, uid)
+        result = d.identities.pair(*pair) if hasattr(d, "identities") else d.prospective(*pair)
         candidates.append(
             dict(
                 h,
                 completeness=ref["Pedigree_Completeness"],
                 individual_coi=ref["COI_Value"],
+                offspring_coi=result["coi"],
+                pair_status=result["status"],
+                clinical_count=sum(d.clinical.get((hid,c)) in {"CLEAR","CARRIER","AFFECTED"} for c in CONDITIONS),
+                reported_count=sum(x.get("Scenario_Type") == "FORWARD_FIXED_REPORT_SCENARIO"
+                                   for x in getattr(d, "scenarios", {}).get(hid, {}).values()),
             )
         )
-    candidates.sort(
-        key=lambda h: (h["individual_coi"] is None, -h["completeness"], h["id"])
-    )
+    from app.research.global_identity import partner_order
+    candidates.sort(key=partner_order)
     return {
         "items": candidates[offset : offset + 20],
         "total": len(candidates),
-        "basis": "Evidence review order: available individual COI, pedigree completeness, then record ID. Cross-root kinship requires approved identity evidence.",
+        "basis": "Expected offspring COI ascending, then coverage, clinical and ancestor evidence. Unavailable last.",
     }
 
 

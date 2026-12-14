@@ -80,4 +80,4 @@ def conditional_coi(sire, dam, graphs, slots, reference, reviews):
     return {'status':'CONDITIONAL_UNVERIFIED_IDENTITY_SCENARIO', 'coi':f,
             'tabular':result['tabular'], 'kinship':f, 'additive':2*f,
             'matched_ids':sorted(shared), 'review_ids':sorted(x for x in shared if reviews.get(x)),
-            'path_count':len(result['paths']), 'assumptions':ASSUMPTION}
+            'paths':result['paths'], 'path_count':len(result['paths']), 'assumptions':ASSUMPTION}

@@ -140,6 +140,9 @@ class P10Dataset(Dataset):
             / len(self.reference),
         }
 
+        from app.research.global_identity import IdentityIndex
+        self.identities = IdentityIndex(self)
+
     def horse(self, hid):
         if hid not in self.horses:
             return super().horse(hid)
@@ -189,13 +192,7 @@ class P10Dataset(Dataset):
         return {
             "sire": a,
             "dam": b,
-            "shared": [],
-            "coi": None,
-            "kinship": None,
-            "additive": None,
-            "paths": [],
-            "status": "Insufficient Data",
-            "assumptions": "The local trees have no approved cross-root identity mapping.",
+            **self.identities.pair(sire, dam),
             "identity_candidates": identity_candidates(
                 self.graph(sire), self.graph(dam), self.slots[sire], self.slots[dam]
             ),

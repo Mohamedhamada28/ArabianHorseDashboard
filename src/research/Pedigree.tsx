@@ -1,5 +1,5 @@
 import { tr, uiLanguage } from "./locale";
-import { useEffect, useRef, useState } from "react";
+import { useId, useEffect, useRef, useState } from "react";
 import { Search } from "lucide-react";
 import { clinicalEvidenceLabel, recordStatus } from "./evidenceLabels";
 import {
@@ -18,6 +18,13 @@ export function Notice({ error }: { error?: string }) {
     </p>
   );
 }
+export function horseLabel(h: Horse) {
+  const arabic = h.arabic?.trim();
+  return arabic && /[\u0621-\u064a]/.test(arabic)
+    ? uiLanguage()==="ar" ? arabic+" · "+h.name : h.name+" · "+arabic
+    : h.name;
+}
+
 export function Selector({
   title,
   selected,
@@ -37,7 +44,9 @@ export function Selector({
 }) {
   const [q, query] = useState(""),
     [search, submit] = useState(""),
-    [offset, page] = useState(0);
+    [active, page] = useState(0),
+    [open, show] = useState(false);
+  const list = useId();
   useEffect(() => {
     const timer = setTimeout(() => {
       submit(q);
@@ -47,75 +56,54 @@ export function Selector({
   }, [q]);
   const [filters, setFilters] = useState<Record<string,string>>({});
   const change = (k:string,v:string) => {setFilters(prev=>({...prev,[k]:v}));page(0);};
-  const extra = new URLSearchParams(Object.entries(filters).filter(([,v])=>v.length>0));
+  const extra = new URLSearchParams(Object.entries(filters).filter(([k,v])=>k!=="role" && v.length>0));
   const { data, error } = useResearch<{ items: Horse[]; total: number }>(
-    `horses?cohort=${cohort}&role=${role}&q=${encodeURIComponent(search)}&offset=${offset}&${extra.toString()}`,
+    `horses?cohort=${cohort}&role=${filters.role || role}&q=${encodeURIComponent(search)}&offset=0&${extra.toString()}`,
   );
   const [chosen, setChosen] = useState<Horse | undefined>();
+  const options = search===q ? data?.items ?? [] : [];
+  function pick(h: Horse) {
+    setChosen(h); onPick(h.id); query(""); show(false); page(0);
+  }
   const selectedHorse = data?.items.find(h => h.id === selected) ?? (chosen?.id === selected ? chosen : undefined);
   return (
     <div className={compact ? "rs-selector rs-selector-compact" : "rs-selector"}>
       <strong>{title}</strong>
-      <select
-        aria-label={title}
-        value={selected}
-        onChange={(e) => { setChosen(data?.items.find(h => h.id === e.target.value)); onPick(e.target.value); }}
-      >
-        <option value="">{tr("Choose a horse")}</option>
-        {selected && !data?.items.some((h) => h.id === selected) && (
-          <option value={selected}>{selectedHorse?.name ? `${selectedHorse.name} · ${selected}` : selected}</option>
-        )}
-        {data?.items.map((h) => (
-          <option key={h.id} value={h.id}>
-            {h.name} · {h.id}
-          </option>
-        ))}
-      </select>
-      <label>
-        <span>{tr("Optional search")}</span>
+      <div onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget)) show(false)}}>
         <span className="rs-search">
-          <Search size={16} />
-          <input
-            aria-label={tr("Search")+" " + title}
-            placeholder={tr("Name, Arabic name, registration or ID")}
-            value={q}
-            onChange={(e) => query(e.target.value)}
-          />
+          <Search size={16}/>
+          <input role="combobox" autoComplete="off" aria-autocomplete="list"
+            aria-label={tr("Search")+" "+title} aria-expanded={open} aria-controls={list}
+            aria-activedescendant={open && options[active] ? list+"-"+active : undefined}
+            placeholder={tr("Name, Arabic name, registration or ID")} value={q}
+            onFocus={()=>show(true)} onClick={()=>show(true)}
+            onChange={e=>{query(e.target.value);page(0);show(true)}}
+            onKeyDown={e=>{
+              if(e.key==="Escape") show(false);
+              if(e.key==="Enter" && open){e.preventDefault(); if(options[active]) pick(options[active]);}
+              if(e.key==="ArrowDown" || e.key==="ArrowUp"){
+                e.preventDefault();show(true);
+                const next=Math.max(0,Math.min(options.length-1,active+(e.key==="ArrowDown"?1:-1)));
+                page(next);document.getElementById(list+"-"+next)?.scrollIntoView({block:"nearest"});
+              }
+            }}/>
         </span>
-      </label>
+        <div className="horse-options" id={list} role="listbox" hidden={!open}>
+          {options.map((h,i)=><button type="button" key={h.id} role="option" tabIndex={-1}
+            id={list+"-"+i} aria-selected={active===i} onMouseDown={e=>e.preventDefault()} onClick={()=>pick(h)}>
+            <bdi>{horseLabel(h)}</bdi> <small dir="ltr">{h.id} {h.registration || ""}</small>
+          </button>)}
+          {data && q===search && <small role="status">{data.total ? data.total+" "+tr("matches") : tr("No matching horses")}</small>}
+        </div>
+      </div>
       {advanced && <details><summary>{tr("Advanced search")}</summary><div className="rs-stats">
         <label>{tr("Sex")}<select onChange={e=>change("role",e.target.value)}><option value="all">{tr("All")}</option><option value="sire">{tr("Stallion")}</option><option value="dam">{tr("Mare")}</option></select></label>
         {[["min_coi","Minimum COI (%)"],["max_coi","Maximum COI (%)"],["min_complete","Minimum completeness (%)"]].map(([k,label])=><label key={k}>{tr(label)}<input type="number" min="0" max="100" step="any" onChange={e=>change(k,e.target.value===""?"":String(Number(e.target.value)/(k==="min_complete"?1:100)))}/></label>)}
         <label>{tr("Evidence")}<select onChange={e=>change("evidence",e.target.value)}><option value="all">{tr("All records")}</option><option value="blocked">{tr("Blocked")}</option><option value="conditional">{tr("Conditional COI")}</option><option value="reported">{tr("Reported ancestor evidence")}</option><option value="unknown_clinical">{tr("Clinical evidence required")}</option></select></label>
       </div></details>}
-      {compact && selected && <small className="rs-selected-horse">{tr("Selected:")} {selectedHorse?.name ? `${selectedHorse.name} · ${selected}` : selected}{selectedHorse?.registration ? ` · Reg. ${selectedHorse.registration}` : ""}</small>}
+      {selected && <small className="rs-selected-horse">{tr("Selected:")} {selectedHorse?.name ? `${horseLabel(selectedHorse)} · ${selected}` : selected}{selectedHorse?.registration ? ` · Reg. ${selectedHorse.registration}` : ""}</small>}
 
-      {error ? (
-        <Notice error={error} />
-      ) : !data ? (
-        <small>{tr("Searching…")}</small>
-      ) : (
-        <div className="rs-paging">
-          <small>
-            {data.total
-              ? data.total.toLocaleString() +
-                (data.total === 1 ? tr(" match") : tr(" matches"))
-              : tr("No matching horses")}
-          </small>
-          {data.total > 40 && (
-            <>
-              <button type="button"
-                disabled={!offset}
-                onClick={() => page(Math.max(0, offset - 40))}
-              > {tr("Previous")} </button>
-              <button type="button"
-                disabled={offset + 40 >= data.total}
-                onClick={() => page(offset + 40)}
-              > {tr("Next")} </button>
-            </>
-          )}
-        </div>
-      )}
+      {error && <Notice error={error}/>}
     </div>
   );
 }
@@ -352,7 +340,7 @@ function Reviews() {
   return (
     <details className="rs-panel">
       <summary>{tr("Ancestry review queue")} {data && "· " + data.total}</summary>
-      <label> {tr("Find a disputed identity")} <input
+      <label> {tr("Find a disputed identity")} <small>{tr("Higher kNN distance means an unusual record, not a confirmed error.")}</small> <input
           value={query}
           onChange={(e) => {
             q(e.target.value);
@@ -368,9 +356,9 @@ function Reviews() {
                 {data.items.map((r, i) => (
                   <tr key={i}>
                     <th>{r.Entity_ID}</th>
-                    <td>{r.Issue_Type}</td>
-                    <td>{r.Decision}</td>
-                    <td>{r.Evidence}</td>
+                    <td>{r.Issue ?? r.Issue_Type}</td>
+                    <td>{r.Final_disposition ?? r.Decision}</td>
+                    <td>{r.conflict || r.Evidence} · {r.scope} {tr("trees")} · kNN {r.anomaly ?? "—"}</td>
                   </tr>
                 ))}
               </tbody>
@@ -415,11 +403,11 @@ export function HorseStudy({ coi = false }: { coi?: boolean }) {
         <>
           <section className="rs-panel">
             <span className="rs-tag">{tr(data.horse.evidence)}</span>
-            <h2>{data.horse.name}</h2>
+            <h2>{horseLabel(data.horse)}</h2>
             <p>
               {[
                 data.horse.id,
-                data.horse.arabic,
+
                 data.horse.registration,
                 tr(data.horse.sex),
                 data.horse.year,
@@ -430,7 +418,8 @@ export function HorseStudy({ coi = false }: { coi?: boolean }) {
             <p>
               {recordStatus(data.horse.registry, "Registration source not recorded")} · {recordStatus(data.horse.verification, "Verification evidence required")}
             </p>
-            {data.cross_root_status && <p>{tr("Insufficient data · shared identities across these trees require documented identity evidence.")}</p>}
+            {data.cross_root_status === "Conditional" && <p>{tr("Conditional")} · {data.shared.join(", ")}</p>}
+            {data.cross_root_status === "Insufficient Data" && <p>{tr("Insufficient data · shared identities across these trees require documented identity evidence.")}</p>}
             <p>{tr("Four-generation completeness")} {percent(data.eligible / 30)}</p>
             {compare && !data.cross_root_status && (
               <p>
