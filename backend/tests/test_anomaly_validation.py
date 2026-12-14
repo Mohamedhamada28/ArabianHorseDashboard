@@ -21,11 +21,12 @@ def test_no_derived_feature_inputs():
     row=['root','horse','name','sire',1,'a','S','19','Verified - EAHS','https://eahs.ae/',
          'P7','corrected','status','flags','ORIGINAL_SOURCE_UNMODIFIED']
     bad=row.copy()
+    bad[8]='Unknown'
     bad[10:14]=['different','unrelated','label','verified']
     derived=bad.copy()
     derived[14]='DERIVED_FROM_OTHER_ROWS'
     derived[5]='leak'
-    assert extract([row],[])==extract([bad,derived],[])
+    assert extract([row],[],source_only=True)==extract([bad,derived],[],source_only=True)
 
 def test_disjoint_identities_trees_and_families(frozen):
     dest,(info,_,masks,_,_),scores=frozen
