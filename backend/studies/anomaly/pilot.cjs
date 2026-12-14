@@ -77,7 +77,19 @@ function compare(records) {
   // Deterministic tie ordering independent of accession time.
   const tie=u=>Math.imul(Number(u.slice(4)),2654435761)>>>0;
   for(const r of Object.values(metrics))r.sort((a,b)=>b[1]-a[1]||tie(a[0])-tie(b[0]));
-  return {dev,test,gap,metrics};
+  // Exact kNN contributions to mean Euclidean distance by dimension.
+  const explanations={};
+  for(let i=0;i<Q.length;i++){
+    const x=Q[i], neighbors=near(x).slice(0,5);
+    const contributions=x.map((value,j)=>avg(neighbors.map(([d,k])=>
+      d===0?0:(value-X[k][j])**2/d)));
+    const score=metrics.knn.find(([u])=>u===test[i])[1];
+    if(Math.abs(sum(contributions)-score)>1e-9)throw Error('explanation');
+    explanations[test[i]]={neighbors:neighbors.map(t=>dev[t[1]]),
+      contributions:Object.fromEntries(['trees','sires','dams','registrations','overlap']
+        .map((k,j)=>[k,contributions[j]]))};
+  }
+  return {dev,test,gap,metrics,explanations};
 }
 
 function summarize(result,labels) {
@@ -93,7 +105,7 @@ function summarize(result,labels) {
       const tied=ranking.filter(([,s])=>s===cutoff);
       table.push({method,k,confirmed:positives.length,normal,unresolved,
         missedByRules:positives.filter(u=>!rules.has(u)).length,
-        coverage:(k-unresolved)/k,lower:positives.length/k,upper:1-normal/k,
+        reviewsPerConfirmed:positives.length?k/positives.length:null,coverage:(k-unresolved)/k,lower:positives.length/k,upper:1-normal/k,
         cutoffTie:tied.length,cutoffSlots:ids.filter(u=>tied.some(([v])=>v===u)).length});
     }
   }
@@ -552,5 +564,5 @@ const morePurge=["ANC-00007","ANC-00015","ANC-00016","ANC-00017","ANC-00026","AN
 const subset=Object.fromEntries(Object.entries(records).filter(([u])=>!morePurge.includes(u)));
 const sensitivity=compare(subset);
 if(sensitivity.dev.length!==208)throw Error('sensitivity split');
-console.log(JSON.stringify({report,rankings:result.metrics,dualGap:result.gap,
+console.log(JSON.stringify({report,knn:result.explanations,rankings:result.metrics,dualGap:result.gap,
   sensitivity:summarize(sensitivity,labels)},null,2));
