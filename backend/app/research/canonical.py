@@ -161,6 +161,15 @@ def build(d, rows, old):
             status = "Original claim retained"
             refs = [source["direct"]["27486"][0]]
             reason = f"{claim}. EAHS includes OA placeholders. Retain the original text without attaching orphan descendants."
+        elif (u=="AHF-00326" and issue=="ANCESTRAL_SELF_CYCLE"
+              and str(d.horses[u]["Registration"])=="E98-10230"
+              and by_root[u]==[1] and raw[u,"SS"][5]==raw[u,"SSSS"][5]=="ANC-02113"
+              and all(d.slots[u][p]["Ancestor_ID"] in ("UNKNOWN",None) for p in ("SS","SSS","SSSS"))):
+            status = "Corrected with supporting evidence"
+            reason = ("El Zahraa 1, E98-10230, male, 2011-01-10. Lower branch is sire. "
+                      "SSS Ansata Hejazi and SSSS Ansata Halim Shah disprove the repeated Salah El Din. "
+                      "Confirm P10 exclusion of the erroneous chain. No ancestor ID inferred.")
+            refs = ["El Zahraa p.1 / E98-10230"]
         elif u=="AHF-00328":
             status = "Original claim retained"
             reason = "El Zahraa p.3 E345-22993 supports the local repeated sire at S and DS. Old cyclic IDs excluded. No global certificate merge."
@@ -424,7 +433,20 @@ def published_edges(idx,groups,edge,corrected):
 
 # Each row describes a distinct horse, not an alias. The suffix is a local
 # disambiguator, never a studbook number.
+# These profiles identify only one branch of a disputed group. Other
+# occurrences require independent evidence, including the other child lines.
+ANCHORS = {
+    "ANC-01465": ("ZTJAMARA", "https://www.tuttoarabi.com/articoli/bloodline/jamil.pdf#page=3",
+                  "ANICA VI lists Hadban Enzahi / Kamel and Moheba II behind Madkour I. Exclude Madkour by Morafic."),
+    "ANC-02568": ("TAMIMAALBADEIA", "https://www.arabianessence.tv/horses/bar-sama-halim/10843/",
+                  "El Zahraa 29 places Naderat beside Bar Sama Halim, not above him. Exclude the Bareeq transcription."),
+    "ANC-04300": ("TALALELTHANI", "https://www.arabianessence.tv/horses/mabrouka-1984/39799/",
+                  "QASB II 309 identifies his dam as EAO VI p.146 E 599. Do not assign this number to Azeezah Kareem's dam."),
+}
 SPLITS={
+    "ANC-01465":[("04843","00685","JAMIL","1975","https://anicahorse.org/wp-content/uploads/ANICA-StudBook-Volume-VI-Birth-year-1978-98-N.IT-5.501-7.000.pdf#page=106")],
+    "ANC-02568":[("01266","05293","BAR SAMA HALIM",None,"https://www.arabianessence.tv/horses/tamima-albadeia/11102/")],
+    "ANC-04300":[("04309","04757","MABROUKA","1984","https://storage.googleapis.com/bkt-qrec-qa-dev-web-mob-app/Stub-books/PDF/Qatar-Studbook-Vol-2-EN.pdf#page=192")],
     "ANC-00156":[
         ("04983","04437","MONA LISA (FR)",None,"https://emiratesracing.com/horses/2027568"),
         ("00163","00167","MONA LISA (DE)","1997","https://www.arabianessence.tv/horses/mona-lisa-de/25512/")],
@@ -458,6 +480,11 @@ def split_families(d,raw,groups,occurrences):
                 aliases=[groups[u][1]],authority="QASB" if qatar else None,registration="2669" if qatar else None,
                 birth_year=year,role=groups[u][4],status="Published family",roots=0,
                 sources=idx.sources[v],parents=["AH:"+p for p in parents])
+            if u in ANCHORS:
+                idx.sources[v].append(ANCHORS[u][1])
+                idx.records[v]["sources"]=list(idx.sources[v])
+                if u=="ANC-04300":
+                    idx.records[v].update(authority="EAO VI p.146",registration="E 599")
         idx.records[u].update(status="Split · unassigned occurrences isolated",canonical=None,registration=None,authority=None)
         eligible=defaultdict(list)
         for h,pos in occurrences[u]:
@@ -468,6 +495,12 @@ def split_families(d,raw,groups,occurrences):
                 continue
             matches=set()
             for pos in paths:
+                if u in ANCHORS:
+                    child=raw.get((h,pos[:-1]))
+                    if not child or compact(child[2])!=ANCHORS[u][0]:
+                        break
+                    if u=="ANC-04300" and (str(child[7])!="873" or compact(raw[h,pos[:-1]+"S"][2])!="IBNAKHTAL"):
+                        break
                 trio=[raw.get((h,pos+s)) for s in ("","S","D")]
                 if (not all(x and str(x[8]).startswith("Verified - EAHS") for x in trio)
                     or pos[-1]!=groups[u][4] or d.slots[h][pos]["Ancestor_ID"]!=u):
@@ -492,12 +525,17 @@ def split_families(d,raw,groups,occurrences):
                         idx.sources[v].append(raw[h,pos][9])
                     d.slots[h][pos].update(Ancestor_ID=v,P1_Analysis_Ancestor_ID=v,
                         original_id=u,canonical_id="AH:"+v,identity_basis=idx.documented[h,v])
+        if u in ANCHORS and not any(idx.records[v]["roots"] for v in keys.values()):
+            raise ValueError("Missing anchored family "+u)
         for row in idx.decisions:
             if row["uid"]==u and row["issue"]=="PARENT_CONFLICT":
                 row.update(disposition="Corrected with supporting evidence",
                     reason="Separate documented families. Name alone stays unassigned. "+" / ".join(
                         v+" "+idx.records[v]["english"]+" = "+groups[a][1]+" x "+groups[b][1] for (a,b),v in keys.items()),
                     sources=[p[-1] for p in profiles],families=list(keys.values()))
+                if u in ANCHORS:
+                    row["reason"]+=". "+ANCHORS[u][2]
+                    row["sources"].append(ANCHORS[u][1])
     if cycles(idx.graph):
         raise ValueError("Cycle in split families")
     freq=Counter(u for h,u in idx.documented)
@@ -511,9 +549,9 @@ def split_families(d,raw,groups,occurrences):
 def review_context(decisions,raw,occurrences,by_root,d):
     """Keep the original claims and allow tracing each finding to a page or path."""
     notes={
-        "ANC-01078":("Two archived entries per number. Gazal Al Shaqab and Palmira agree, but no authority crosswalk for 12784 versus 14686.",
+        "ANC-01078":("12784 appears under Ajwan, 14686 under Enor and Muhran. The 2004 Polish mare by Gazal Al Shaqab out of Palmira fits both. No EAHS crosswalk.",
                      "https://www.allbreedpedigree.com/pistoria2"),
-        "ANC-01903":("MDS Al Sole DS and MDS Sheikha DS agree on Khidar and Esta-Passada. Screenshot transcriptions 53178 and 5178 need a register extract.",
+        "ANC-01903":("ANICA X p.112 IT-12047, AVS A 11695, Khidar x Esta-Passada. Both paths pass AJ Methael. Possible extra digit 3 in 53178 versus 5178. Neither is confirmed by EAHS.",
                      "https://www.arabianessence.tv/horses/ghajariy/3441/"),
         "ANC-02568":("Published family is Ansata Ibn Halima and Bint Albadeia. The Egyptian transcription gives a different sire. No certificate ID binds the two.",
                      "https://www.arabianessence.tv/horses/bar-sama-halim/10843/"),
@@ -532,6 +570,10 @@ def review_context(decisions,raw,occurrences,by_root,d):
         if u in notes and row["disposition"]=="Unresolved":
             row["reason"],url=notes[u]
             row["sources"]=[url]
+            if u=="ANC-01903":
+                row["sources"].append("https://anicahorse.org/wp-content/uploads/ANICA-StudBook-Volume-X-Birth-year-1983-2008-N.It-11.501-13.000.pdf#page=112")
+            if u=="ANC-01078":
+                row["sources"].append("https://www.ecaho.org/shows-and-results/detail/polish-national-championships-pl-08-43")
         paths=occurrences[u]
         if u in d.horses:
             paths=[(u,p) for p in d.slots[u] if (u,p) in raw]
