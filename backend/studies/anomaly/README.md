@@ -1,5 +1,9 @@
 # Pedigree anomaly study
 
+**[Final validation and model selection](FINAL.md)** covers 6,031 held-out predictions, the registration-aware comparator, hybrid review, 317 masked reviews and reproducible tests. Production decisions remain with deterministic rules.
+
+## Historical pilot
+
 Starting commit `910df090bcc1039591dc0f236246234f289f07a1`. Research only. **No incremental benefit has been established.** Leave clinical, registry, COI and dashboard decisions unchanged.
 
 ## What ran
@@ -50,8 +54,8 @@ Run `node backend/studies/anomaly/pilot.cjs` to print both budgets, score rankin
 
 All fitted pilot methods see development-standardized log1p tree, sire and dam counts, registration excess and a same-name-parent indicator. Rules use the original binary output. Rarity is inverse tree count. Ties use a fixed multiplicative hash of the accession suffix. Forest uses 300 random isolation trees of up to 256 samples. LOF uses 20 neighbors and a density floor. The RBF one-class SVM solves the capped dual with nu 0.05, gamma 1/5 and gap below 1e-7. Higher scores mean more unusual within that method only. For both confirmed pilot conflicts, differences in tree frequency account for the entire 5-NN distance. The closest reference cases already have matching parent counts. The largest score, ANC-04568, chiefly reflects missing sire information. It remains unresolved.
 
-## Pending full-cohort run
+## Reproducing the original comparator
 
 From backend with the project environment and HORSE_ARCHIVE_DIR set to the private P5 directory, run `python -m studies.anomaly.benchmark PATH_TO_P10_XLSX NEW_PRIVATE_OUTPUT_FOLDER`. [benchmark.py](benchmark.py) checks the workbook hashes. It uses P10 only for the historical comparison exclusions. Original P5 features include conflict counts, role and registration reuse, parent concentration, missingness, repeated nodes, child frequency and alias variation. Sex and years are available indirectly from numeric EAHS root candidates only. A candidate match is not a verified identity. A zero year-conflict flag can mean no year information. Reference fitting excludes shared trees, direct parent/offspring, shared immediate parents and common numeric keys across test and development.
 
-The script writes Identities.csv, Ranks.csv, Explanations.csv and Review.json outside source control. Standardized deviations are descriptive, not causal explanations for forest or SVM scores. The full script and application tests still need the workstation. It uses more features and different estimators than the restricted V8 pilot. Do not substitute the pilot results for that run. Before deployment, freeze a new family-disjoint prospective panel and adjudicate the complete union of top-K lists plus probability-sampled controls without score disclosure. Measure review time and include the existing registration checks as a comparator. No dashboard, clinical prediction, registry, COI, hosting, book or presentation change is part of this study.
+The script writes Identities.csv, Ranks.csv, Explanations.csv and Review.json outside source control. Standardized deviations are descriptive, not causal explanations for forest or SVM scores. This historical analysis predates the full validation. Use the linked final study for evaluation results and deployment decisions.
