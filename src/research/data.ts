@@ -36,6 +36,8 @@ export type COI = {
 export type Slot = {
   position: string;
   id: string | null;
+  canonical_id?: string;
+  identity_basis?: string;
   source_id: string | null;
   name: string | null;
   registration: string | null;
@@ -60,6 +62,7 @@ export type Profile = {
   total: number;
 };
 export type Summary = {
+  identity_registry?: import("./RegistryPanel").Registry;
   identity_evaluation?: Record<string,number>;
   release?: string;
   statistics?: Record<string,number|Record<string,number>>;
@@ -123,6 +126,7 @@ export type Assessment = {
     kinship: number | null;
     additive: number | null;
     shared: string[];
+    identity_scope?: string;
     identity_evidence?: Record<string,{basis:string|null;source:string|null}>;
     identity_candidates?: IdentityCandidate[];
     identity_scenario?: {status: string; reason?: string; assumptions: string; coi?: number; tabular?: number; kinship?: number; additive?: number; matched_ids?: string[]; review_ids?: string[]; path_count?: number};

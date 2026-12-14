@@ -1,5 +1,5 @@
 import {decimalPlaces} from "./preferences";
-import { tr } from "./locale";
+import { tr, uiLanguage } from "./locale";
 import {useState} from "react";
 import {Selector, Notice, horseLabel} from "./Pedigree";
 import {useResearch, percent, type Profile,type Horse} from "./data";
@@ -8,14 +8,14 @@ import {clinicalEvidenceLabel, recordStatus} from "./evidenceLabels";
 
 export function PartnerDiscovery(){
   const [uid,choose]=useState(""),[query,search]=useState(""),[page,offset]=useState(0),[second,compare]=useState("");
-  const list=useResearch<{total:number;basis:string;items:(Horse&{completeness:number;offspring_coi:number|null;pair_status:string;documented_count:number;clinical_count:number;reported_count:number})[]}>(uid?"partners/"+encodeURIComponent(uid)+"?q="+encodeURIComponent(query)+"&offset="+page:null);
+  const list=useResearch<{total:number;basis:string;items:(Horse&{completeness:number;offspring_coi:number|null;pair_status:string;identity_scope?:string;documented_count:number;clinical_count:number;reported_count:number})[]}>(uid?"partners/"+encodeURIComponent(uid)+"?q="+encodeURIComponent(query)+"&offset="+page:null);
   const left=useResearch<Profile>(uid?"horses/"+encodeURIComponent(uid):null);
   const right=useResearch<Profile>(second?"horses/"+encodeURIComponent(second):null);
   return <section className="rs-panel"><Selector title={tr("Partner discovery")} selected={uid} onPick={id=>{choose(id);offset(0);compare("")}}/>
     {uid&&<><label>{tr("Search candidates")}<input value={query} onChange={e=>{search(e.target.value);offset(0)}}/></label>
     {!list.data?<Notice error={list.error}/>:<><p>{tr(list.data.basis)}</p>
     {list.data.items.length===0&&<p>{tr("No matching candidates.")}</p>}
-    {list.data.items.map(h=><div className="rs-candidate" key={h.id}><button onClick={()=>compare(h.id)}>{horseLabel(h)} · {h.id}</button><span>{tr("Pedigree completeness")} <bdi>{h.completeness.toFixed(decimalPlaces())}%</bdi></span><span>{tr("Expected offspring COI")} · {tr(h.pair_status)} <bdi>{h.offspring_coi==null?"—":Number((100*h.offspring_coi).toFixed(7))+"%"}</bdi><small> · {tr("Documented matches")} {h.documented_count} · {tr("Clinical")} {h.clinical_count}/4 · {tr("Ancestor reports")} {h.reported_count}/4</small></span></div>)}
+    {list.data.items.map(h=><div className="rs-candidate" key={h.id}><button onClick={()=>compare(h.id)}>{horseLabel(h)} · {h.id}</button><span>{tr("Pedigree completeness")} <bdi>{h.completeness.toFixed(decimalPlaces())}%</bdi></span><span>{tr("Expected offspring COI")} · {tr(h.pair_status)} {h.identity_scope==="Documented"&&(uiLanguage()==="ar"?"· هويات موثقة":"· Documented identities")} <bdi>{h.offspring_coi==null?"—":Number((100*h.offspring_coi).toFixed(7))+"%"}</bdi><small> · {tr("Documented matches")} {h.documented_count} · {tr("Clinical")} {h.clinical_count}/4 · {tr("Ancestor reports")} {h.reported_count}/4</small></span></div>)}
     <button disabled={!page} onClick={()=>offset(page-20)}>{tr("Previous")}</button><button disabled={page+20>=list.data.total} onClick={()=>offset(page+20)}>{tr("Next")}</button></>}
     {left.data&&right.data&&<><h2>{tr("Horse comparison")}</h2><div className="rs-stats">{[left.data,right.data].map(p=><section key={p.horse.id}><h3>{horseLabel(p.horse)}</h3><p>{recordStatus(p.horse.registration, "Registration number not recorded")} · {recordStatus(p.horse.registry, "Registration source not recorded")}</p><p>{p.eligible} / {p.total} {tr("pedigree positions · F")} {percent(p.individual.coi, "Pedigree evidence review required")}</p><p>{recordStatus(p.individual.status, "Review the pedigree evidence")}</p>{Object.entries(p.clinical).map(([c,s])=><p key={c}>{c} · {clinicalEvidenceLabel(s)} {tr("· Scenario P(affected)")} {percent(p.genetic_scenarios?.[c]?.P_Affected, "Research distribution required")}</p>)}</section>)}</div><p>{tr("Cross-horse kinship requires documented common identity evidence.")}</p></>}
     </>}

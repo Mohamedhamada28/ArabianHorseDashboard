@@ -16,7 +16,7 @@ ASSUMPTION = (
 )
 
 
-def conditional_coi(sire, dam, graphs, slots, reference, reviews, documentary_keys=None):
+def conditional_coi(sire, dam, graphs, slots, reference, reviews, documentary_keys=None, root_links=None):
     def withheld(reason):
         return {'status': 'WITHHELD', 'reason': reason, 'assumptions': ASSUMPTION}
 
@@ -29,9 +29,10 @@ def conditional_coi(sire, dam, graphs, slots, reference, reviews, documentary_ke
         if _check_graph(root,graph):
             return withheld('Invalid local pedigree.')
     shared = set(a) & set(b)
-    if not shared:
+    if not shared and not root_links:
         return withheld('No repeated workbook ancestor IDs; no conditional match established.')
-    if any(not re.fullmatch(r'ANC-\d+', x) for x in shared):
+    if any(not re.fullmatch(r'ANC-\d+', x) and not (
+            documentary_keys and x in documentary_keys and re.fullmatch(r'ANC-\d+@[12]', x)) for x in shared):
         return withheld('A repeated identity is not an ordinary ancestor ID.')
 
     def normalize(value):
@@ -48,6 +49,8 @@ def conditional_coi(sire, dam, graphs, slots, reference, reviews, documentary_ke
             return withheld('Conflicting or missing names for repeated ID '+uid+'.')
     # Namespace unmatched nodes, including both roots. Never mutate source graphs.
     def key(root, uid):
+        if root_links and uid==root and root in root_links:
+            return documentary_keys[root_links[root]]
         if documentary_keys and uid in documentary_keys:
             return documentary_keys[uid]
         return ('shared:'+uid if uid in shared else root+':'+uid) if uid is not None else None
@@ -81,5 +84,5 @@ def conditional_coi(sire, dam, graphs, slots, reference, reviews, documentary_ke
         return withheld('Coefficient outside valid range.')
     return {'status':'CONDITIONAL_UNVERIFIED_IDENTITY_SCENARIO', 'coi':f,
             'tabular':result['tabular'], 'kinship':f, 'additive':2*f,
-            'matched_ids':sorted(shared), 'review_ids':sorted(x for x in shared if reviews.get(x)),
+            'matched_ids':sorted(shared | set((root_links or {}).values())), 'review_ids':sorted(x for x in shared if reviews.get(x)),
             'paths':result['paths'], 'path_count':len(result['paths']), 'assumptions':ASSUMPTION}

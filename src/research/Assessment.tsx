@@ -510,7 +510,7 @@ export function PairStudy({ ai = true }: { ai?: boolean }) {
             {mode==="real" && <div className="pair-result">
               <strong>{tr("Expected offspring COI")} · {tr(data.pedigree.status)}</strong>
               {data.pedigree.coi!=null ? <><bdi className="rs-coi-number">{Number((100*data.pedigree.coi).toFixed(7))}%</bdi>
-              <small>{tr("Wright and matrix agree. Shared identities remain provisional.")}</small></> : <p>{tr(data.pedigree.assumptions)}</p>}
+              <small>{data.pedigree.identity_scope==="Documented"?(uiLanguage()==="ar"?"تطابقت الطريقتان. الهويات المشتركة موثقة، والنتيجة مشروطة بحدود أربعة أجيال.":"Wright and matrix agree. Documented identities, conditional on four-generation coverage."):tr("Wright and matrix agree. Shared identities remain provisional.")}</small></> : <p>{tr(data.pedigree.assumptions)}</p>}
             </div>}
             <p> {tr("Shared ancestor IDs ·")}{" "}
               {data.pedigree.shared.join(", ") || (data.pedigree.coi === null ? tr("Identity evidence required before confirming a match") : tr("None within scope"))}
@@ -529,8 +529,13 @@ export function PairStudy({ ai = true }: { ai?: boolean }) {
           {ai && mode === "real" && <AssessmentSummary key={uiLanguage()} data={data} />}
           <details className="rs-panel rs-technical" open={!ai || mode !== "real" ? true : undefined}><summary>{tr("Pedigree calculation and identity evidence")}</summary>
           <Coefficient value={data.pedigree} />
-          <IdentityCandidates assessment={data} />
-          {data.pedigree.identity_scenario && <section className="rs-panel">
+          {Object.entries(data.pedigree.identity_evidence??{}).map(([id,record])=><p key={id}>
+            <bdi>{id} · {record.basis || tr("Conditional")}</bdi>{" "}
+            {record.basis&&record.source?.startsWith("https://")&&<a style={{color:"inherit",textDecoration:"underline"}} href={record.source} target="_blank" rel="noreferrer">{uiLanguage()==="ar"?"المصدر":"Evidence"}</a>}
+          </p>)}
+          {data.pedigree.identity_scope!=="Documented"&&<IdentityCandidates assessment={data} />}
+          {data.pedigree.identity_scenario && data.pedigree.identity_scope==="Documented"&&<p>{uiLanguage()==="ar"?"لا يلزم افتراض إضافي لمطابقة هويات هذا الزوج.":"No extra identity assumption is needed for this pair."}</p>}
+          {data.pedigree.identity_scenario && data.pedigree.identity_scope!=="Documented" && <section className="rs-panel">
             <span className="rs-tag">{tr("HYPOTHETICAL IDENTITY MATCH · RESEARCH ONLY")}</span>
             <h2>{tr("Conditional offspring COI")}</h2>
             {data.pedigree.identity_scenario.coi != null ? <>

@@ -1,3 +1,4 @@
+import { RegistryPanel } from "./RegistryPanel";
 import { AuditPanel } from "./AuditPanel";
 import { HorseManagement } from "./HorseExplorer";
 import { MyStable } from "./MyStable";
@@ -190,6 +191,7 @@ function Shell({ user, exit }: { user: ApiUser; exit: () => void }) {
                       </div>
                     ))}
                   </div>
+                  {data.identity_registry && <RegistryPanel m={data.identity_registry} ar={ar}/>}
                   {data.identity_evaluation?.reviewed ? <AuditPanel m={data.identity_evaluation} ar={ar}/> : null}
                   {data.statistics && <details><summary>{tr("Evidence coverage and registry distribution")}</summary>{Object.entries(data.statistics).map(([k,v])=><section key={k}><h3>{k.replaceAll("_"," ")}</h3>{typeof v==="number"?v.toFixed(digits)+"%":Object.entries(v).map(([name,n])=><p key={name}>{recordStatus(name, "Evidence not recorded")} · {n.toLocaleString()}</p>)}</section>)}</details>}
                   <details>

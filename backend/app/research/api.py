@@ -52,6 +52,7 @@ def summary():
         "filename": getattr(d, "filename", FILENAME),
         "version": getattr(d, "version", VERSION),
         "counts": d.counts,
+        "identity_registry": getattr(getattr(d,"identities",None),"stats",None),
         "identity_evaluation": getattr(getattr(d,"identities",None),"evaluation",{}),
         "clinical": len(d.clinical),
         "statistics": getattr(d, "statistics", {}),
@@ -195,7 +196,9 @@ def profile(uid: str, compare: str | None = None):
                 {
                     "position": pos,
                     "id": aid,
-                    "source_id": raw_id,
+                    "source_id": r.get("original_id",raw_id),
+                    "canonical_id": r.get("canonical_id"),
+                    "identity_basis": r.get("identity_basis"),
                     "name": r.get("Ancestor_Name"),
                     "registration": r.get("Ancestor_Registration_Number"),
                     "status": label,
@@ -203,7 +206,7 @@ def profile(uid: str, compare: str | None = None):
                     "shared": bool(aid and aid in sharing),
                     "edge": edge.get("P1_Edge_Decision"),
                     "flags": r.get("P1_Review_Flags"),
-                    "issues": d.reviews.get(raw_id, []),
+                    "issues": d.reviews.get(r.get("original_id",raw_id), []),
                     "source": r.get("Source"),
                 }
             )
@@ -222,6 +225,18 @@ def profile(uid: str, compare: str | None = None):
         "eligible": sum(bool(r["id"]) for r in positions),
         "total": len(positions),
     }
+
+
+@router.get("/registry")
+@guest_router.get("/registry")
+def registry(q: str = Query("", max_length=160), offset: int = Query(0, ge=0), audit: bool=False):
+    idx=getattr(dataset(),"identities",None)
+    items=getattr(idx,"decisions",[]) if audit else getattr(idx,"records",{}).values()
+    query=q.strip().casefold()
+    matches=[r for r in items if not query or query in str(r).casefold()]
+    if query:
+        matches.sort(key=lambda r:query not in (str(r.get("local")).casefold(),str(r.get("uid")).casefold(),str(r.get("registration"))))
+    return {"total":len(matches),"items":matches[offset:offset+10]}
 
 
 @router.get("/reviews")
@@ -398,7 +413,7 @@ def partners(
                 completeness=ref["Pedigree_Completeness"],
                 individual_coi=ref["COI_Value"],
                 offspring_coi=result["coi"],
-                pair_status=result["status"],
+                pair_status=result["status"], identity_scope=result.get("identity_scope"),
                 documented_count=len(result.get("documented_ids",[])),
                 clinical_count=sum(d.clinical.get((hid,c)) in {"CLEAR","CARRIER","AFFECTED"} for c in CONDITIONS),
                 reported_count=sum(x.get("Scenario_Type") == "FORWARD_FIXED_REPORT_SCENARIO"

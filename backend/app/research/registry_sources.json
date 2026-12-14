@@ -1,0 +1,3310 @@
+{
+ "parents": {
+  "ANC-00015D": [
+   "ANC-00637",
+   "https://eahs.ae/horseDetails?horseId=1aa545b4-e085-4580-99ac-ec950658591e",
+   "https://eahs.ae/horseDetails?horseId=8b28e4c3-7983-4b61-a581-f8d34a810a29&title=VAUTOUR+AL+MAURY"
+  ],
+  "ANC-00039S": [
+   "ANC-00050",
+   "https://eahs.ae/horseDetails?horseId=713a473a-c3d5-495d-bcb1-0ee917b846dc",
+   "https://eahs.ae/horseDetails?horseId=935b25ea-09bf-4ac5-ae0a-0f4f79efe4d2&title="
+  ],
+  "ANC-00039D": [
+   "ANC-00051",
+   "https://eahs.ae/horseDetails?horseId=713a473a-c3d5-495d-bcb1-0ee917b846dc",
+   "https://eahs.ae/horseDetails?horseId=935b25ea-09bf-4ac5-ae0a-0f4f79efe4d2&title="
+  ],
+  "ANC-00048S": [
+   "ANC-00467",
+   "https://eahs.ae/horseDetails?horseId=935b25ea-09bf-4ac5-ae0a-0f4f79efe4d2&title=",
+   "https://eahs.ae/horseDetails?horseId=8b07c311-0269-4b70-a6fd-086a289ad663"
+  ],
+  "ANC-00048D": [
+   "ANC-00468",
+   "https://eahs.ae/horseDetails?horseId=935b25ea-09bf-4ac5-ae0a-0f4f79efe4d2&title=",
+   "https://eahs.ae/horseDetails?horseId=8b07c311-0269-4b70-a6fd-086a289ad663"
+  ],
+  "ANC-00064D": [
+   "ANC-00072",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "https://eahs.ae/horseDetails?horseId=464b31d1-077c-4b65-92dd-11aa4c0e61c5&title="
+  ],
+  "ANC-00066S": [
+   "ANC-00071",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "https://eahs.ae/horseDetails?horseId=464b31d1-077c-4b65-92dd-11aa4c0e61c5&title="
+  ],
+  "ANC-00071D": [
+   "ANC-00107",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "https://eahs.ae/horseDetails?horseId=464b31d1-077c-4b65-92dd-11aa4c0e61c5&title="
+  ],
+  "ANC-00073S": [
+   "ANC-00303",
+   "https://eahs.ae/horseDetails?horseId=464b31d1-077c-4b65-92dd-11aa4c0e61c5&title=",
+   "https://eahs.ae/horseDetails?horseId=b3702775-52b6-4b45-858c-b230850cb551"
+  ],
+  "ANC-00091D": [
+   "ANC-00100",
+   "https://eahs.ae/horseDetails?horseId=12f1f289-ab68-4e76-bda8-56f450d8590f",
+   "https://eahs.ae/horseDetails?horseId=070cc39a-f77b-4897-84fe-ea91c21cbeb2&title="
+  ],
+  "ANC-00093S": [
+   "ANC-00103",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   "https://eahs.ae/horseDetails?horseId=12f1f289-ab68-4e76-bda8-56f450d8590f"
+  ],
+  "ANC-00100S": [
+   "ANC-01261",
+   "https://eahs.ae/horseDetails?horseId=8d741b96-c329-4e5c-b770-cddc1a6370bc&title=NOUBA+MS",
+   "https://eahs.ae/horseDetails?horseId=f69c9b32-d342-4335-82bd-ba57a7d48008&title=NANGA+PARBAT+SW"
+  ],
+  "ANC-00100D": [
+   "ANC-01262",
+   "https://eahs.ae/horseDetails?horseId=8d741b96-c329-4e5c-b770-cddc1a6370bc&title=NOUBA+MS",
+   "https://eahs.ae/horseDetails?horseId=f69c9b32-d342-4335-82bd-ba57a7d48008&title=NANGA+PARBAT+SW"
+  ],
+  "ANC-00131S": [
+   "ANC-00133",
+   "https://eahs.ae/horseDetails?horseId=b3702775-52b6-4b45-858c-b230850cb551",
+   "https://eahs.ae/horseDetails?horseId=12f8d4c4-c350-4808-8fb3-b383e1662cd4"
+  ],
+  "ANC-00134S": [
+   "ANC-00138",
+   "https://eahs.ae/horseDetails?horseId=12f8d4c4-c350-4808-8fb3-b383e1662cd4"
+  ],
+  "ANC-00135D": [
+   "ANC-00142",
+   "https://eahs.ae/horseDetails?horseId=12f8d4c4-c350-4808-8fb3-b383e1662cd4",
+   "https://eahs.ae/horseDetails?horseId=58d79f16-8ea5-40ae-aa80-0214b609d262&title=AL+WARD+ELTURATHI"
+  ],
+  "ANC-00151D": [
+   "ANC-00158",
+   "https://eahs.ae/horseDetails?horseId=5803ebab-c0d0-49e2-97fd-c520b6eba06a",
+   "https://eahs.ae/horseDetails?horseId=995eb3df-2167-48b3-b0c9-6fa82fbeac0f"
+  ],
+  "ANC-00157S": [
+   "ANC-00303",
+   "https://eahs.ae/horseDetails?horseId=bac00120-74eb-4bff-aebc-036a888cf9ed&title="
+  ],
+  "ANC-00194S": [
+   "ANC-00135",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8&title=ALREEM+AL+HAWAJER"
+  ],
+  "ANC-00194D": [
+   "ANC-00534",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8&title=ALREEM+AL+HAWAJER"
+  ],
+  "ANC-00195S": [
+   "ANC-00535",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8&title=ALREEM+AL+HAWAJER"
+  ],
+  "ANC-00195D": [
+   "ANC-04528",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8&title=ALREEM+AL+HAWAJER"
+  ],
+  "ANC-00197S": [
+   "ANC-01218",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8&title=ALREEM+AL+HAWAJER"
+  ],
+  "ANC-00197D": [
+   "ANC-01219",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8&title=ALREEM+AL+HAWAJER"
+  ],
+  "ANC-00201S": [
+   "ANC-00081",
+   "https://eahs.ae/horseDetails?horseId=1a0c5a0c-cccb-4004-a54a-4de5b23e7909",
+   "https://eahs.ae/horseDetails?horseId=4a80fd24-3892-4ae4-bbca-12f41deef5d8&title=LUBNA+AL+FIRAS"
+  ],
+  "ANC-00203S": [
+   "ANC-00385",
+   "https://eahs.ae/horseDetails?horseId=4cf6f0a0-3288-4cae-9273-d2fab3b66000",
+   "https://eahs.ae/horseDetails?horseId=bf4be25b-3d07-4c62-99a7-e5f6426ec944"
+  ],
+  "ANC-00216S": [
+   "ANC-00138",
+   "https://eahs.ae/horseDetails?horseId=f2580354-5fb0-461c-ae10-6a3b70f16fc0",
+   "https://eahs.ae/horseDetails?horseId=a06ea05f-3b70-4fa0-acea-9bd235f2eaf4&title=JALEELAH+%28AE%29"
+  ],
+  "ANC-00223S": [
+   "ANC-00226",
+   "https://eahs.ae/horseDetails?horseId=5803ebab-c0d0-49e2-97fd-c520b6eba06a",
+   "https://eahs.ae/horseDetails?horseId=039eebf4-f899-41e2-8d04-a618dcd57c92&title=SM+KAHILAN"
+  ],
+  "ANC-00295S": [
+   "ANC-00303",
+   "https://eahs.ae/horseDetails?horseId=fb49b584-ca69-4d74-b6ec-28364ba2d28e&title=D+SAA%27ED",
+   "https://eahs.ae/horseDetails?horseId=fdf9a1eb-0bda-4208-aa3c-8ff4194a3505&title="
+  ],
+  "ANC-00309S": [
+   "ANC-00675",
+   "https://eahs.ae/horseDetails?horseId=a38df5ae-752d-4f55-ad0e-49710afcabae&title=OFW+KLARISSA",
+   "https://eahs.ae/horseDetails?horseId=2d56c656-bf98-41e1-b8f2-01b44a29709b"
+  ],
+  "ANC-00334S": [
+   "ANC-00085",
+   "https://eahs.ae/horseDetails?horseId=fb49b584-ca69-4d74-b6ec-28364ba2d28e&title=D+SAA%27ED",
+   "https://eahs.ae/horseDetails?horseId=0ec6cace-9147-405a-8b0f-75a8ebe9328e&title=D+THAW"
+  ],
+  "ANC-00335S": [
+   "ANC-00344",
+   "https://eahs.ae/horseDetails?horseId=12024f10-b61c-459f-a959-39723ee45771"
+  ],
+  "ANC-00339S": [
+   "ANC-00135",
+   "https://eahs.ae/horseDetails?horseId=da8eae20-8fae-4b7d-892e-e2c337c03b91&title=D+BENTAN"
+  ],
+  "ANC-00344S": [
+   "ANC-04418",
+   "https://eahs.ae/horseDetails?horseId=f6d23358-489e-4ed1-a454-2026acbb1daa",
+   "https://eahs.ae/horseDetails?horseId=bca92009-9c0e-4f21-ab14-36f2d4a5ddc0&title=D+JAWAHER+%28AE%29"
+  ],
+  "ANC-00344D": [
+   "ANC-01587",
+   "https://eahs.ae/horseDetails?horseId=f6d23358-489e-4ed1-a454-2026acbb1daa",
+   "https://eahs.ae/horseDetails?horseId=bca92009-9c0e-4f21-ab14-36f2d4a5ddc0&title=D+JAWAHER+%28AE%29"
+  ],
+  "ANC-00385D": [
+   "ANC-01576",
+   "https://eahs.ae/horseDetails?horseId=ae7f832a-64fd-4d10-811f-c34aeb0a7c82&title=SABHAT+AL+KHAMIS"
+  ],
+  "ANC-00439S": [
+   "ANC-00135",
+   "https://eahs.ae/horseDetails?horseId=3528efd0-3940-4a64-b682-a9caee63ecda"
+  ],
+  "ANC-00474S": [
+   "ANC-00048",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "https://eahs.ae/horseDetails?horseId=1a0c5a0c-cccb-4004-a54a-4de5b23e7909"
+  ],
+  "ANC-00474D": [
+   "ANC-00477",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "https://eahs.ae/horseDetails?horseId=1a0c5a0c-cccb-4004-a54a-4de5b23e7909"
+  ],
+  "ANC-00477S": [
+   "ANC-00141",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "https://eahs.ae/horseDetails?horseId=819ba686-09b5-4fce-897e-58210c99f721&title=MARIA+ALYAH"
+  ],
+  "ANC-00477D": [
+   "ANC-00485",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "https://eahs.ae/horseDetails?horseId=819ba686-09b5-4fce-897e-58210c99f721&title=MARIA+ALYAH"
+  ],
+  "ANC-00553S": [
+   "ANC-00035",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8"
+  ],
+  "ANC-00553D": [
+   "ANC-00556",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8"
+  ],
+  "ANC-00768D": [
+   "ANC-00770",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "https://eahs.ae/horseDetails?horseId=1a0c5a0c-cccb-4004-a54a-4de5b23e7909"
+  ],
+  "ANC-00770S": [
+   "ANC-00773",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "https://eahs.ae/horseDetails?horseId=1a0c5a0c-cccb-4004-a54a-4de5b23e7909"
+  ],
+  "ANC-00770D": [
+   "ANC-00774",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "https://eahs.ae/horseDetails?horseId=1a0c5a0c-cccb-4004-a54a-4de5b23e7909"
+  ],
+  "ANC-00774D": [
+   "ANC-03988",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "https://eahs.ae/horseDetails?horseId=761428f7-958f-45bd-b109-519cc1057445"
+  ],
+  "ANC-00808D": [
+   "ANC-04343",
+   "https://eahs.ae/horseDetails?horseId=9f5ae141-17b8-47bb-917a-371380f3c990&title=ALJUMAN"
+  ],
+  "ANC-00844D": [
+   "ANC-00846",
+   "https://eahs.ae/horseDetails?horseId=2d7f97a0-6dfd-4ce1-8607-a153cd3eaaa5",
+   "https://eahs.ae/horseDetails?horseId=bca92009-9c0e-4f21-ab14-36f2d4a5ddc0&title=D+JAWAHER+%28AE%29"
+  ],
+  "ANC-00855S": [
+   "ANC-00636",
+   "https://eahs.ae/horseDetails?horseId=24c2f404-9093-4429-9a30-4fc5974ffffa&title=AF+TALQAA",
+   "https://eahs.ae/horseDetails?horseId=a086e10d-3853-4ba9-bd24-8b4f32c8cad4"
+  ],
+  "ANC-00855D": [
+   "ANC-00637",
+   "https://eahs.ae/horseDetails?horseId=24c2f404-9093-4429-9a30-4fc5974ffffa&title=AF+TALQAA",
+   "https://eahs.ae/horseDetails?horseId=a086e10d-3853-4ba9-bd24-8b4f32c8cad4"
+  ],
+  "ANC-00867S": [
+   "ANC-00636",
+   "https://eahs.ae/horseDetails?horseId=b26af8b7-c9a4-4073-be03-7b384cf1cdc4",
+   "https://eahs.ae/horseDetails?horseId=6f2468d6-7476-48d3-9227-f129308a6f05"
+  ],
+  "ANC-00867D": [
+   "ANC-00872",
+   "https://eahs.ae/horseDetails?horseId=b26af8b7-c9a4-4073-be03-7b384cf1cdc4",
+   "https://eahs.ae/horseDetails?horseId=6f2468d6-7476-48d3-9227-f129308a6f05"
+  ],
+  "ANC-01155D": [
+   "ANC-03837",
+   "https://eahs.ae/horseDetails?horseId=5470ae02-9a85-461c-92d2-74cd33efe360&title=",
+   "https://eahs.ae/horseDetails?horseId=6e983f22-3287-49be-98a5-8e936a8daa52"
+  ],
+  "ANC-01156D": [
+   "ANC-00812",
+   "https://eahs.ae/horseDetails?horseId=5470ae02-9a85-461c-92d2-74cd33efe360&title="
+  ],
+  "ANC-01165D": [
+   "ANC-01304",
+   "https://eahs.ae/horseDetails?horseId=434e2ea7-000d-4600-8b11-c06f3ec3c4e3&title="
+  ],
+  "ANC-01308S": [
+   "ANC-00071",
+   "https://eahs.ae/horseDetails?horseId=1c70b723-254d-4433-89e1-8edad46154ab",
+   "https://eahs.ae/horseDetails?horseId=343ada59-f2df-4d3b-ae77-771e60d25295"
+  ],
+  "ANC-01327S": [
+   "ANC-00081",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "https://eahs.ae/horseDetails?horseId=be9c9596-7c64-4636-88c8-110fb82f03c6"
+  ],
+  "ANC-01552D": [
+   "ANC-02024",
+   "https://eahs.ae/horseDetails?horseId=761428f7-958f-45bd-b109-519cc1057445"
+  ],
+  "ANC-01704D": [
+   "ANC-01705",
+   "https://eahs.ae/horseDetails?horseId=0a66261a-35b5-4a8b-92c8-7ec0dd6b6b17&title="
+  ],
+  "ANC-01719S": [
+   "ANC-00216",
+   "https://eahs.ae/horseDetails?horseId=a437b52f-b041-44b7-9d33-506935c8b895&title=D+ENAS+%28AE%29",
+   "https://eahs.ae/horseDetails?horseId=961dcbac-7c8c-4d84-bcd0-489353fc714e&title=D+DALIA+%28AE%29"
+  ],
+  "ANC-02000D": [
+   "ANC-04077",
+   "https://eahs.ae/horseDetails?horseId=c523579f-e0ab-49dd-ab95-1ace67579e58&title=AJ+SINDALA"
+  ],
+  "ANC-02004S": [
+   "ANC-01403",
+   "https://eahs.ae/horseDetails?horseId=97d64ecb-d66c-4a0a-922c-d488889ee6e3&title=DHABIAN+ALYAH"
+  ],
+  "ANC-02046D": [
+   "ANC-03967",
+   "https://eahs.ae/horseDetails?horseId=eec9e732-8bfe-440f-9b1e-9c9b44e8a761"
+  ],
+  "ANC-03235S": [
+   "ANC-04075",
+   "https://eahs.ae/horseDetails?horseId=ffd25761-9ef9-4cab-8620-863dffd519a3"
+  ],
+  "ANC-03309D": [
+   "ANC-03427",
+   "https://eahs.ae/horseDetails?horseId=be65c7c0-25fd-4027-af13-ceb0472003cb&title="
+  ],
+  "ANC-03712D": [
+   "ANC-03967",
+   "https://eahs.ae/horseDetails?horseId=1a9fe9b9-0936-4b02-8781-9ab1bea2fbba&title=BASHAYAER+AL+BAHYA"
+  ],
+  "ANC-03785S": [
+   "ANC-04564",
+   "https://eahs.ae/horseDetails?horseId=3d4baa06-2892-4d17-8acf-6a7a28f0f464&title=KAHAYLAH",
+   "https://eahs.ae/horseDetails?horseId=dd7b23d5-8d1b-4434-9a9e-26a765e6a681&title=KAFOO"
+  ],
+  "ANC-05324S": [
+   "ANC-05325",
+   "https://eahs.ae/horseDetails?horseId=db5f6191-3e83-4e21-92f1-dc5e608786c1&title="
+  ],
+  "ANC-00075D": [
+   "ANC-03600",
+   "https://www.arabianessence.tv/horses/emocja/916/"
+  ],
+  "ANC-00125D": [
+   "ANC-02060",
+   "https://horzia.fr/cheval/kamlaah-usa-1986"
+  ],
+  "ANC-00507S": [
+   "ANC-01324",
+   "https://www.arabianessence.tv/app/media/uploads/wysiwyg/events_catalogue/POP%202017%20CATALOGUE.pdf#page=81"
+  ],
+  "ANC-00507D": [
+   "ANC-01620",
+   "https://www.arabianessence.tv/app/media/uploads/wysiwyg/events_catalogue/POP%202017%20CATALOGUE.pdf#page=81"
+  ],
+  "ANC-00523S": [
+   "ANC-00035",
+   "https://www.ahdb.eu/public/horse/Veronica%2BGA"
+  ],
+  "ANC-00523D": [
+   "ANC-01925",
+   "https://www.ahdb.eu/public/horse/Veronica%2BGA"
+  ],
+  "ANC-00713S": [
+   "ANC-00071",
+   "https://www.arabianessence.tv/app/media/uploads/wysiwyg/events_catalogue/POP%202017%20CATALOGUE.pdf#page=99"
+  ],
+  "ANC-00803D": [
+   "ANC-00804",
+   "https://kaahc.gov.sa/sites/default/files/2024-04/VOL.%2098_compressed.pdf#page=191"
+  ],
+  "ANC-01404D": [
+   "ANC-01406",
+   "https://www.anicahorse.org/frontend/cavallo/6375"
+  ],
+  "ANC-01519D": [
+   "ANC-04151",
+   "https://www.arabianessence.tv/horse.php?horse_id=16637"
+  ],
+  "ANC-01562S": [
+   "ANC-05577",
+   "https://thebestin.show/animals/weneda/pedigree/pdf/#page=1"
+  ],
+  "ANC-01620S": [
+   "ANC-00081",
+   "https://rohara.com/wp-content/uploads/2023/01/Alizandros.pdf#page=1"
+  ],
+  "ANC-01645D": [
+   "ANC-00430",
+   "https://www.arabianessence.tv/event.php?class=4b&competition=22291&event=1019&pdf=pdf#page=1"
+  ],
+  "ANC-01679D": [
+   "ANC-03908",
+   "https://kaahc.gov.sa/sites/default/files/2024-04/VOL.%2096_compressed.pdf#page=67"
+  ],
+  "ANC-01732D": [
+   "ANC-03687",
+   "https://kaahc.gov.sa/sites/default/files/2024-04/VOL.%2098_compressed.pdf#page=193"
+  ],
+  "ANC-01885S": [
+   "ANC-03977",
+   "https://www.alassalah.com/wp-content/uploads/2019/10/SERC-2019.NEW_.pdf#page=93"
+  ],
+  "ANC-01969D": [
+   "ANC-03925",
+   "https://www.arabianessence.tv/horses/anna-bella-b/995/"
+  ],
+  "ANC-01976D": [
+   "ANC-04073",
+   "https://www.mulawaarabians.com.au/mare-families/mulawa-kiara"
+  ],
+  "ANC-03283D": [
+   "ANC-04149",
+   "https://www.arabianessence.tv/events/al-dhafrah-arabian-horse-championship-2023/544/horses/alita-psy/8815/"
+  ],
+  "ANC-03691S": [
+   "ANC-03695",
+   "https://www.thearabianmagazine.com/ezz-ezzain"
+  ],
+  "ANC-04017S": [
+   "ANC-05244",
+   "https://storage.googleapis.com/bkt-qrec-qa-dev-web-mob-app/Stub-books/PDF/Qatar-Studbook-Vol-4.pdf#page=120"
+  ],
+  "ANC-01929S": [
+   "ANC-04701",
+   "https://www.arabianessence.tv/horses/amiga-b/1001/"
+  ],
+  "ANC-01365D": [
+   "ANC-01367",
+   "https://anicahorse.org/wp-content/uploads/ANICA-StudBook-Volume-XIV-Birth-year-1991-2013-N.IT-17.501-19.000.pdf#page=87"
+  ]
+ },
+ "registry": {
+  "324": [
+   "JAHABALAHALIMA",
+   "https://eahs.ae/horseDetails?horseId=6b26fbac-8090-4469-a388-733c20a93295&title=ATARID",
+   "D",
+   "RAADININSHALLA",
+   "SIMEONSASSON"
+  ],
+  "328": [
+   "MELISSA",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   "D",
+   "HAMASANASRAN",
+   "VILEIKA"
+  ],
+  "426": [
+   "PAVOTALMAURY",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "S",
+   "MANGANATE",
+   "PELLADELACOSTE"
+  ],
+  "436": [
+   "WAYTOGO",
+   "https://eahs.ae/horseDetails?horseId=66ea5f57-be34-4fa5-9630-09b183a8a562&title=MUBISHER",
+   "S",
+   "WIKING",
+   "BRUSALLYORSATA"
+  ],
+  "464": [
+   "NLSARAZIM",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "D",
+   "SERAZIM",
+   "BANIBA"
+  ],
+  "480": [
+   "JOYZELL",
+   "https://eahs.ae/horseDetails?horseId=a086e10d-3853-4ba9-bd24-8b4f32c8cad4",
+   "D",
+   "JAFORPHATYN",
+   "YFSALMONDJOY"
+  ],
+  "489": [
+   "BIBIDECARRERE",
+   "https://eahs.ae/horseDetails?horseId=66ea5f57-be34-4fa5-9630-09b183a8a562&title=MUBISHER",
+   "S",
+   "DJOURMAN",
+   "DANIEDUCASSOU"
+  ],
+  "502": [
+   "VERDJINIA",
+   "https://eahs.ae/horseDetails?horseId=a3b5908b-9094-427b-a323-bcb5acaa97bf&title=AL+ARYAM+BASMA+%28AE%29",
+   "D",
+   "NIMROZ",
+   "VENGRIA"
+  ],
+  "531": [
+   "MALEIKELKHEIL",
+   "https://eahs.ae/horseDetails?horseId=a3b5908b-9094-427b-a323-bcb5acaa97bf&title=AL+ARYAM+BASMA+%28AE%29",
+   "S",
+   "ELSHAKLAN",
+   "MUNEERA"
+  ],
+  "573": [
+   "MAHBOUBA",
+   "https://eahs.ae/horseDetails?horseId=6b26fbac-8090-4469-a388-733c20a93295&title=ATARID",
+   "D",
+   "AKELSENNARI",
+   "JAHABALAHALIMA"
+  ],
+  "592": [
+   "KHAZNA",
+   "https://eahs.ae/horseDetails?horseId=ac45bee4-3244-4438-a50e-688f5d7ee146&title=AL+ARYAM+YARA",
+   "D",
+   "VAINHUSSAR",
+   "KUHAYLAHALSHAGRA"
+  ],
+  "599": [
+   "BATALA",
+   "https://eahs.ae/horseDetails?horseId=a3b5908b-9094-427b-a323-bcb5acaa97bf&title=AL+ARYAM+BASMA+%28AE%29",
+   "D",
+   "ASPIRANT",
+   "VERDJINIA"
+  ],
+  "680": [
+   "BENGALIDALBRET",
+   "https://eahs.ae/horseDetails?horseId=1bfe7fea-84d5-4f6f-87b7-bcbdae1c3ee5",
+   "S",
+   "CHERIBIBI",
+   "MANGALIEDALBRET"
+  ],
+  "721": [
+   "UNCHAINEDDMELODY",
+   "https://eahs.ae/horseDetails?horseId=0db534be-f0ed-4a18-ac67-a41a0758b70a&title=INBIHAR",
+   "D",
+   "ZTALIBABA",
+   "BLUBINTHALEEMA"
+  ],
+  "755": [
+   "PAKISTAN",
+   "https://eahs.ae/horseDetails?horseId=d7046f9d-cb0b-465a-a49e-7700f357237d&title=S.S.K+DALA%27A",
+   "S",
+   "KUMIR",
+   "PANAGIA"
+  ],
+  "920": [
+   "TAHARDECANDELON",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "S",
+   "TIDJANI",
+   "PEHRXYLLAIBNXELIO"
+  ],
+  "978": [
+   "BINTFALHA",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "D",
+   "SABBOH",
+   "LIMEKILNKAPUCHINO"
+  ],
+  "1002": [
+   "FARHANA",
+   "https://eahs.ae/horseDetails?horseId=66ea5f57-be34-4fa5-9630-09b183a8a562&title=MUBISHER",
+   "D",
+   "NEJMAZOMORROD",
+   "FAPROTEA"
+  ],
+  "1039": [
+   "BURKAN",
+   "https://eahs.ae/horseDetails?horseId=d7046f9d-cb0b-465a-a49e-7700f357237d&title=S.S.K+DALA%27A",
+   "S",
+   "PAKISTAN",
+   "VERDJINIA"
+  ],
+  "1185": [
+   "MADAWA",
+   "https://eahs.ae/horseDetails?horseId=66ea5f57-be34-4fa5-9630-09b183a8a562&title=MUBISHER",
+   "D",
+   "DJELFOR",
+   "MARINELLA"
+  ],
+  "1201": [
+   "VERTOLIVE",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "S",
+   "ELBING",
+   "BISEDUMOULON"
+  ],
+  "1437": [
+   "ELIOSDECARRERE",
+   "https://eahs.ae/horseDetails?horseId=ff2a602a-8eed-407d-9073-3e5be8323ee8&title=HEB+ABU+DHABI",
+   "S",
+   "MANGANATE",
+   "NERVADUCASSOU"
+  ],
+  "1486": [
+   "SADISHA",
+   "https://eahs.ae/horseDetails?horseId=75e22130-2330-4bc5-8d14-2c4127096514&title=ASAWIR",
+   "D",
+   "EDYKT",
+   "SADIKA"
+  ],
+  "1487": [
+   "OMELAZADIK",
+   "https://eahs.ae/horseDetails?horseId=73f2a8b0-5d46-489e-a027-212aa9971712",
+   "S",
+   "SANADIKELSHAKLAN",
+   "CHAZHNABA"
+  ],
+  "1608": [
+   "WARANDESESTOPA",
+   "https://eahs.ae/horseDetails?horseId=3165050a-22a0-498c-af79-9be8730a36d9",
+   "D",
+   "IBNESTASHA",
+   "WARANDESHINDIA"
+  ],
+  "1610": [
+   "MOUKATUAM",
+   "https://eahs.ae/horseDetails?horseId=685ae511-388e-453a-bccd-aadf5c45a3f3&title=BINT+AL+PATRA",
+   "S",
+   "JOKATUAM",
+   "JAMIRA"
+  ],
+  "1611": [
+   "ELGAMEERAH",
+   "https://eahs.ae/horseDetails?horseId=910f1e6f-1054-47bd-ad28-52654c3502d4&title=",
+   "D",
+   "NAZEEM",
+   "ELGAZEERA"
+  ],
+  "1612": [
+   "ELGAMEER",
+   "https://eahs.ae/horseDetails?horseId=910f1e6f-1054-47bd-ad28-52654c3502d4&title=",
+   "S",
+   "MOUKATUAM",
+   "ELGAMEERAH"
+  ],
+  "1950": [
+   "DJAMILALOTOISE",
+   "https://eahs.ae/horseDetails?horseId=ff2a602a-8eed-407d-9073-3e5be8323ee8&title=HEB+ABU+DHABI",
+   "D",
+   "DJOURMAN",
+   "DJELIA"
+  ],
+  "2165": [
+   "MALEKATELNEFOUS",
+   "https://eahs.ae/horseDetails?horseId=022c6d41-6f5f-42ce-bda7-2cdceeab447d",
+   "D",
+   "MALEIKELKHEIL",
+   "AKBINTSAQLAWIAA"
+  ],
+  "2309": [
+   "KUBAISHA",
+   "https://eahs.ae/horseDetails?horseId=ac45bee4-3244-4438-a50e-688f5d7ee146&title=AL+ARYAM+YARA",
+   "D",
+   "MALEIKELKHEIL",
+   "KHAZNA"
+  ],
+  "2399": [
+   "NOORALAIN",
+   "https://eahs.ae/horseDetails?horseId=039eebf4-f899-41e2-8d04-a618dcd57c92&title=SM+KAHILAN",
+   "D",
+   "FAHIMHISAN",
+   "ISLANDARIA"
+  ],
+  "2400": [
+   "ALPATRA",
+   "https://eahs.ae/horseDetails?horseId=910f1e6f-1054-47bd-ad28-52654c3502d4&title=",
+   "D",
+   "ELGAMEER",
+   "ELGAMEERAH"
+  ],
+  "2401": [
+   "BINTMAHBOUBA",
+   "https://eahs.ae/horseDetails?horseId=73f2a8b0-5d46-489e-a027-212aa9971712",
+   "D",
+   "MAHABIELSHAKLAN",
+   "MAHBOUBA"
+  ],
+  "2464": [
+   "ALHANOUF",
+   "https://eahs.ae/horseDetails?horseId=6f2468d6-7476-48d3-9227-f129308a6f05",
+   "D",
+   "OA",
+   "OA"
+  ],
+  "2607": [
+   "KELKETTEPARKDOMINICA",
+   "https://eahs.ae/horseDetails?horseId=1144b51e-527e-488e-92ec-045aeac69ffb&title=",
+   "D",
+   "SAKHAN",
+   "KELKETTEPARKDREAM"
+  ],
+  "2657": [
+   "CRUSADER",
+   "https://eahs.ae/horseDetails?horseId=75e22130-2330-4bc5-8d14-2c4127096514&title=ASAWIR",
+   "S",
+   "SALAAELDINE",
+   "AKKASTANA"
+  ],
+  "2699": [
+   "MARTINALMAURY",
+   "https://eahs.ae/horseDetails?horseId=24c2f404-9093-4429-9a30-4fc5974ffffa&title=AF+TALQAA",
+   "S",
+   "BAKARA",
+   "MANAGHI"
+  ],
+  "2714": [
+   "ALNASR",
+   "https://eahs.ae/horseDetails?horseId=66ea5f57-be34-4fa5-9630-09b183a8a562&title=MUBISHER",
+   "S",
+   "WAYTOGO",
+   "MANGALIEDALBRET"
+  ],
+  "2749": [
+   "NEZDOR",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "S",
+   "DORMANE",
+   "NAIADAALMAURY"
+  ],
+  "2814": [
+   "BADEAA",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "D",
+   "PAVOTALMAURY",
+   "ALWADNA91"
+  ],
+  "2850": [
+   "RSASFOORA",
+   "https://eahs.ae/horseDetails?horseId=1a6929b0-fcae-494f-86db-42108c5d663d&title=PANAREA+BY+PALAWAN",
+   "D",
+   "DUNAJ",
+   "ASEELA"
+  ],
+  "2908": [
+   "AJMANMILLENIUM",
+   "https://eahs.ae/horseDetails?horseId=022c6d41-6f5f-42ce-bda7-2cdceeab447d",
+   null,
+   "ELMOKARI",
+   "MALEKATELNEFOUS"
+  ],
+  "3021": [
+   "DAVINCIKA",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   "S",
+   "MAKHSOUS",
+   "DBSHAHLAHA"
+  ],
+  "3396": [
+   "ELBADEAH",
+   "https://eahs.ae/horseDetails?horseId=070cc39a-f77b-4897-84fe-ea91c21cbeb2&title=",
+   "D",
+   "OMELAZADIK",
+   "WARANDESESTOPA"
+  ],
+  "3506": [
+   "SAADAA",
+   "https://eahs.ae/horseDetails?horseId=3362e7de-a263-4d37-9d60-3337b28d8b50&title=B+A+KINDA",
+   "D",
+   "MOHAB",
+   "ALGHABRA"
+  ],
+  "3510": [
+   "SIMEONSERAH",
+   "https://eahs.ae/horseDetails?horseId=d9d511aa-77ab-4e4d-9abe-a8dae7409ceb&title=MZ+AHWAAL",
+   "D",
+   "IMPERIALMADAAR",
+   "SIMEONSHIRLI"
+  ],
+  "3788": [
+   "SWRENAGADE",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   "S",
+   "MAGNUMPSYCHE",
+   "MAGSFANCY"
+  ],
+  "3793": [
+   "FLAXMANSNAZEERA",
+   "https://eahs.ae/horseDetails?horseId=d7046f9d-cb0b-465a-a49e-7700f357237d&title=S.S.K+DALA%27A",
+   "D",
+   "ELMASRIAMIR",
+   "TASANNUM"
+  ],
+  "3838": [
+   "RSMAYSA",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   "D",
+   "DAVINCIKA",
+   "MELISSA"
+  ],
+  "3898": [
+   "BAAJIL",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "S",
+   "PAVOTALMAURY",
+   "BINTFALHA"
+  ],
+  "4008": [
+   "NURJIS",
+   "https://eahs.ae/horseDetails?horseId=75e22130-2330-4bc5-8d14-2c4127096514&title=ASAWIR",
+   "D",
+   "CRUSADER",
+   "SADISHA"
+  ],
+  "4122": [
+   "ALBARAKAH",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "D",
+   "VERTOLIVE",
+   "NLSARAZIM"
+  ],
+  "4156": [
+   "MAHABB",
+   "https://eahs.ae/horseDetails?horseId=a086e10d-3853-4ba9-bd24-8b4f32c8cad4",
+   null,
+   "TAHARDECANDELON",
+   "JOYZELL"
+  ],
+  "4187": [
+   "RAGHADALNASSER",
+   "https://eahs.ae/horseDetails?horseId=88abb71d-d436-49fd-8aae-d295fb74c1f2&title=",
+   "D",
+   "IMPERIALMAHZEER",
+   "MSELVIRA"
+  ],
+  "4230": [
+   "RSBANAFSAJ",
+   "https://eahs.ae/horseDetails?horseId=a3b5908b-9094-427b-a323-bcb5acaa97bf&title=AL+ARYAM+BASMA+%28AE%29",
+   "D",
+   "MALEIKELKHEIL",
+   "BATALA"
+  ],
+  "4278": [
+   "DALALALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=63d4223b-726f-493b-89be-671154111ca8&title=A.B+AJMAN",
+   "D",
+   "ALADEEDALSHAQAB",
+   "KHAMEELA"
+  ],
+  "4391": [
+   "QUAZAR",
+   "https://eahs.ae/horseDetails?horseId=66aef579-3b3d-47e6-9f16-4f7de04461ad",
+   null,
+   "DJELFOR",
+   "QUOVALINA"
+  ],
+  "4430": [
+   "LEGACYSHIMMAR",
+   "https://eahs.ae/horseDetails?horseId=18e206d8-c366-425f-9ee1-ae601110444b&title=DEEMA+AL+ZOBAIR",
+   "D",
+   "IMPERIALIMMAROUF",
+   "MBSHASEENA"
+  ],
+  "4448": [
+   "BELBOWRIEOBSIDIAN",
+   "https://eahs.ae/horseDetails?horseId=070cc39a-f77b-4897-84fe-ea91c21cbeb2&title=",
+   "S",
+   "IMPERIALMAAKIR",
+   "THENILEROSE"
+  ],
+  "4498": [
+   "TFMAGNUMSMAGIC",
+   "https://eahs.ae/horseDetails?horseId=3362e7de-a263-4d37-9d60-3337b28d8b50&title=B+A+KINDA",
+   "D",
+   "MAGNUMPSYCHE",
+   "KHARNATION"
+  ],
+  "4545": [
+   "FARIDNILEMOON",
+   "https://eahs.ae/horseDetails?horseId=910f1e6f-1054-47bd-ad28-52654c3502d4&title=",
+   "S",
+   "ANAZAELFARID",
+   "GAMOONTAJHALIMA"
+  ],
+  "4547": [
+   "DESERREE",
+   "https://eahs.ae/horseDetails?horseId=910f1e6f-1054-47bd-ad28-52654c3502d4&title=",
+   "D",
+   "THEEDESPERADO",
+   "PHMAROUFINA"
+  ],
+  "4730": [
+   "LEAMAPARKCHICAGO",
+   "https://eahs.ae/horseDetails?horseId=1a6929b0-fcae-494f-86db-42108c5d663d&title=PANAREA+BY+PALAWAN",
+   "S",
+   "DESPERADO",
+   "GAYEEDA"
+  ],
+  "4759": [
+   "NOORALQALB",
+   "https://eahs.ae/horseDetails?horseId=039eebf4-f899-41e2-8d04-a618dcd57c92&title=SM+KAHILAN",
+   "D",
+   "ELGAMEER",
+   "NOORALAIN"
+  ],
+  "4760": [
+   "UMMQASSAR",
+   "https://eahs.ae/horseDetails?horseId=73f2a8b0-5d46-489e-a027-212aa9971712",
+   "D",
+   "OMELAZADIK",
+   "BINTMAHBOUBA"
+  ],
+  "4882": [
+   "NSSAHAYB",
+   "https://eahs.ae/horseDetails?horseId=d7046f9d-cb0b-465a-a49e-7700f357237d&title=S.S.K+DALA%27A",
+   "D",
+   "BURKAN",
+   "FLAXMANSNAZEERA"
+  ],
+  "5045": [
+   "ESKLAWA",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "D",
+   "EUKALIPTUS",
+   "EKSTAZA"
+  ],
+  "5169": [
+   "ESCAPEIBNNAVARRONED",
+   "https://eahs.ae/horseDetails?horseId=9f5ae141-17b8-47bb-917a-371380f3c990&title=ALJUMAN",
+   "S",
+   "ASSINANSPACHA",
+   "NAVARRONEP"
+  ],
+  "5170": [
+   "ASNATSIRAPAL",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   "S",
+   "IBNESTASHA",
+   "SASKIARJ"
+  ],
+  "5331": [
+   "DFSAYARAH",
+   "https://eahs.ae/horseDetails?horseId=9f5ae141-17b8-47bb-917a-371380f3c990&title=ALJUMAN",
+   "D",
+   "RADAMESII",
+   "SAIDABINTSHAHLIA"
+  ],
+  "5380": [
+   "ADDICTEDTOLOVEMTC",
+   "https://eahs.ae/horseDetails?horseId=8bbc98c3-a26e-44b6-a801-cc4768d7ba11&title=DANA++ALWOUSTA",
+   "D",
+   "MAGNUMPSYCHE",
+   "MOMENTSTOLOVE"
+  ],
+  "5466": [
+   "AFALBAHAR",
+   "https://eahs.ae/horseDetails?horseId=6f2468d6-7476-48d3-9227-f129308a6f05",
+   "S",
+   "AMER",
+   "ALHANOUF"
+  ],
+  "5653": [
+   "RSFARAHA",
+   "https://eahs.ae/horseDetails?horseId=66ea5f57-be34-4fa5-9630-09b183a8a562&title=MUBISHER",
+   "D",
+   "BIBIDECARRERE",
+   "FARHANA"
+  ],
+  "5799": [
+   "PSYRASIC",
+   "https://eahs.ae/horseDetails?horseId=6ab02d87-143b-4043-ba7f-01dbc2208ed6&title=YARA+ALBIDAYER",
+   "S",
+   "PSYTADEL",
+   "KAROBA"
+  ],
+  "5805": [
+   "DESKAHJE",
+   "https://eahs.ae/horseDetails?horseId=3528efd0-3940-4a64-b682-a9caee63ecda",
+   "D",
+   "LUMIARAMADEUS",
+   "SOLDATESKA"
+  ],
+  "5844": [
+   "JJCARISMATICO",
+   "https://eahs.ae/horseDetails?horseId=73f2a8b0-5d46-489e-a027-212aa9971712",
+   "S",
+   "JJSENORMAGNUM",
+   "LEENNENA"
+  ],
+  "5851": [
+   "HEDABMARIA",
+   "https://eahs.ae/horseDetails?horseId=0a66261a-35b5-4a8b-92c8-7ec0dd6b6b17&title=",
+   "D",
+   "ABMAGNUM",
+   "AILECPADRONJR"
+  ],
+  "5852": [
+   "JJSALINA",
+   "https://eahs.ae/horseDetails?horseId=26ab390c-04fc-413d-86fa-5b39d7cae46d&title=JJ+SALINA",
+   null,
+   "JJSENORMAGNUM",
+   "JJMISSSHARELLO"
+  ],
+  "5901": [
+   "MANIBABINTIBNNARAV",
+   "https://eahs.ae/horseDetails?horseId=464b31d1-077c-4b65-92dd-11aa4c0e61c5&title=",
+   "D",
+   "IBNNARAV",
+   "MARENA"
+  ],
+  "5908": [
+   "JJMONALISA",
+   "https://eahs.ae/horseDetails?horseId=49dcfa3b-369a-4518-a556-77a182634919&title=AAJ+ALBUSTAN",
+   "D",
+   "MAGNUMPSYCHE",
+   "NVANGELICA"
+  ],
+  "5946": [
+   "FIFINEAPPAPALOU",
+   "https://eahs.ae/horseDetails?horseId=24c2f404-9093-4429-9a30-4fc5974ffffa&title=AF+TALQAA",
+   "D",
+   "MANGANATE",
+   "DJOURANTA"
+  ],
+  "6176": [
+   "ALFARID",
+   "https://eahs.ae/horseDetails?horseId=910f1e6f-1054-47bd-ad28-52654c3502d4&title=",
+   "S",
+   "FARIDNILEMOON",
+   "DESERREE"
+  ],
+  "6303": [
+   "RSALZUBRA",
+   "https://eahs.ae/horseDetails?horseId=1a6929b0-fcae-494f-86db-42108c5d663d&title=PANAREA+BY+PALAWAN",
+   "D",
+   "LEAMAPARKCHICAGO",
+   "RSASFOORA"
+  ],
+  "6363": [
+   "GLUBBPACHA",
+   "https://eahs.ae/horseDetails?horseId=24c2f404-9093-4429-9a30-4fc5974ffffa&title=AF+TALQAA",
+   "S",
+   "KESBEROY",
+   "FIFINEAPPAPALOU"
+  ],
+  "6579": [
+   "SIBERIASA",
+   "https://eahs.ae/horseDetails?horseId=862953bd-129e-4f92-8a35-5cd8712f22ee&title=R.A.+RAWAA",
+   "D",
+   "NUZYRHCF",
+   "ETERNIASA"
+  ],
+  "6582": [
+   "PANAREABYPALAWAN",
+   "https://eahs.ae/horseDetails?horseId=c99d5878-8a59-4c45-9d61-6165dc2974af&title=AJ+REDAN+%28AE%29",
+   "D",
+   "WHJUSTICE",
+   "PALAWAN"
+  ],
+  "6585": [
+   "MARAJJ",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "S",
+   "MARWANALSHAQAB",
+   "RGAKOURESS"
+  ],
+  "6586": [
+   "NESJELKHIDOUNA",
+   "https://eahs.ae/horseDetails?horseId=c523579f-e0ab-49dd-ab95-1ace67579e58&title=AJ+SINDALA",
+   "D",
+   "KHIDAR",
+   "NESJELSHAYNA"
+  ],
+  "6671": [
+   "AJDINAR",
+   "https://eahs.ae/horseDetails?horseId=3362e7de-a263-4d37-9d60-3337b28d8b50&title=B+A+KINDA",
+   "S",
+   "WHJUSTICE",
+   "DESKAHJE"
+  ],
+  "6716": [
+   "DJEZIKA",
+   "https://eahs.ae/horseDetails?horseId=2f5bfa2c-5890-4cc9-b814-7c022738fbaf",
+   "D",
+   "DORMANE",
+   "CHERIFA"
+  ],
+  "6791": [
+   "DFHALIFA",
+   "https://eahs.ae/horseDetails?horseId=b3702775-52b6-4b45-858c-b230850cb551",
+   "D",
+   "ALLAHAB",
+   "ASRAHANDAMA"
+  ],
+  "7000": [
+   "AJMARAHEL",
+   "https://eahs.ae/horseDetails?horseId=b276a7bb-a460-456c-af73-5ca4b3c9d7f2&title=UQ+ABABEEL",
+   "D",
+   "MARWANALSHAQAB",
+   "HEDABMARIA"
+  ],
+  "7026": [
+   "LAFAH",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "S",
+   "NEZDOR",
+   "ALBARAKAH"
+  ],
+  "7085": [
+   "IILUMINATE",
+   "https://eahs.ae/horseDetails?horseId=5803ebab-c0d0-49e2-97fd-c520b6eba06a",
+   "D",
+   "IIMAGINE",
+   "LUMIARTAMARA"
+  ],
+  "7086": [
+   "LLUCKYSTAR",
+   "https://eahs.ae/horseDetails?horseId=f6d23358-489e-4ed1-a454-2026acbb1daa",
+   null,
+   "MARWANALSHAQAB",
+   "STAROFGAISHEA"
+  ],
+  "7103": [
+   "MAHJESTY",
+   "https://eahs.ae/horseDetails?horseId=fdf9a1eb-0bda-4208-aa3c-8ff4194a3505&title=",
+   "D",
+   "WHJUSTICE",
+   "MAHITYELJAMAAL"
+  ],
+  "7105": [
+   "TAMMAMALBADEIA",
+   "https://eahs.ae/horseDetails?horseId=18e206d8-c366-425f-9ee1-ae601110444b&title=DEEMA+AL+ZOBAIR",
+   "S",
+   "SIMEONSHARAV",
+   "TAMIMAALBADEIA"
+  ],
+  "7110": [
+   "SANJOSEALFONSINA",
+   "https://eahs.ae/horseDetails?horseId=6ab02d87-143b-4043-ba7f-01dbc2208ed6&title=YARA+ALBIDAYER",
+   "D",
+   "HAFATIEXPRESS",
+   "HAFATIBELCHARM"
+  ],
+  "7126": [
+   "ESPARTO",
+   "https://eahs.ae/horseDetails?horseId=5470ae02-9a85-461c-92d2-74cd33efe360&title=",
+   "S",
+   "EKSTERN",
+   "EKSPOZYCJA"
+  ],
+  "7151": [
+   "PAPRYMETYMESLEGACY",
+   "https://eahs.ae/horseDetails?horseId=11c93ba3-8ca9-4bed-8143-d6f9cf116643&title=DANAT+AL+ARAB",
+   "D",
+   "TFPSYMREEKHE",
+   "MISSPRYMETYME"
+  ],
+  "7272": [
+   "BAREEQALREEF",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "D",
+   "TAHARDECANDELON",
+   "BADEAA"
+  ],
+  "7349": [
+   "ABUALEMARAT",
+   "https://eahs.ae/horseDetails?horseId=66ea5f57-be34-4fa5-9630-09b183a8a562&title=MUBISHER",
+   "S",
+   "ALNASR",
+   "MADAWA"
+  ],
+  "7413": [
+   "BESSONDREAMS",
+   "https://eahs.ae/horseDetails?horseId=9ca70fb9-406e-4d78-9f54-0a7e3b31215a&title=SAYAF+AL+HAWAJER",
+   "D",
+   "BESSONCAROL",
+   "MAGICKISSES"
+  ],
+  "7490": [
+   "SALWAALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "D",
+   "MARAJJ",
+   "ESKLAWA"
+  ],
+  "7550": [
+   "MARYNOSA",
+   "https://eahs.ae/horseDetails?horseId=9f5ae141-17b8-47bb-917a-371380f3c990&title=ALJUMAN",
+   "D",
+   "ESCAPEIBNNAVARRONED",
+   "DFSAYARAH"
+  ],
+  "7639": [
+   "MRANDY",
+   "https://eahs.ae/horseDetails?horseId=3c0a6aec-87f9-48e4-8baf-1b45b35be5ff&title=",
+   "D",
+   "ELSHERMANN",
+   "SHAHXOTIC"
+  ],
+  "7668": [
+   "SSJANA",
+   "https://eahs.ae/horseDetails?horseId=3362e7de-a263-4d37-9d60-3337b28d8b50&title=B+A+KINDA",
+   "D",
+   "SWRENAGADE",
+   "SAADAA"
+  ],
+  "7720": [
+   "BINTBADEAH",
+   "https://eahs.ae/horseDetails?horseId=070cc39a-f77b-4897-84fe-ea91c21cbeb2&title=",
+   "D",
+   "BELBOWRIEOBSIDIAN",
+   "ELBADEAH"
+  ],
+  "7940": [
+   "VERVALDEE",
+   "https://eahs.ae/horseDetails?horseId=af263201-b2f0-4989-a2bf-6a037ffa6dd3",
+   "S",
+   "VERSACE",
+   "GIAVANNA"
+  ],
+  "7942": [
+   "MIDNIGHTKISSJ",
+   "https://eahs.ae/horseDetails?horseId=fb49b584-ca69-4d74-b6ec-28364ba2d28e&title=D+SAA%27ED",
+   "D",
+   "EXTREME",
+   "MAUHIBAJ"
+  ],
+  "7964": [
+   "FSCAYENNE",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   "D",
+   "ASNATSIRAPAL",
+   "FSCLEOPATRA"
+  ],
+  "7968": [
+   "AJAANGELICA",
+   "https://eahs.ae/horseDetails?horseId=31882d1f-b517-46ab-98a0-7bad2abd4a86",
+   "D",
+   "WHJUSTICE",
+   "FSANASTASIA"
+  ],
+  "7978": [
+   "ROYALCOLOURS",
+   "https://eahs.ae/horseDetails?horseId=c43d749f-1fa4-4fc6-93f9-d2072eefaffc&title=",
+   "S",
+   "TRUECOLOURS",
+   "XTREMEWONDER"
+  ],
+  "7995": [
+   "TRINITIEFM",
+   "https://eahs.ae/horseDetails?horseId=9f7c967c-999f-424e-b543-b01bca89d9d0&title=",
+   "D",
+   "DAVINCIFM",
+   "AUTUMNSTARFM"
+  ],
+  "8001": [
+   "EKONOMIKA",
+   "https://eahs.ae/horseDetails?horseId=6891fdee-6070-4491-9c76-0b75e7c6e04b",
+   "D",
+   "PESAL",
+   "EKOSFERA"
+  ],
+  "8014": [
+   "DLMARIELLE",
+   "https://eahs.ae/horseDetails?horseId=070cc39a-f77b-4897-84fe-ea91c21cbeb2&title=",
+   "D",
+   "MARWANALSHAQAB",
+   "RGAKOURESS"
+  ],
+  "8036": [
+   "SILUETTE",
+   "https://eahs.ae/horseDetails?horseId=da8eae20-8fae-4b7d-892e-e2c337c03b91&title=D+BENTAN",
+   "D",
+   "ELSID",
+   "INESSA"
+  ],
+  "8071": [
+   "ANGELICCAH",
+   "https://eahs.ae/horseDetails?horseId=12f8d4c4-c350-4808-8fb3-b383e1662cd4",
+   "D",
+   "MARWANALSHAQAB",
+   "BHFDARKANGEL"
+  ],
+  "8094": [
+   "ISABELLAHG",
+   "https://eahs.ae/horseDetails?horseId=03763426-fdcd-484c-abe2-5913c3f2b955&title=NAJMAH+ALYASAT",
+   "D",
+   "HADIDI",
+   "BELLESTAAR"
+  ],
+  "8105": [
+   "ALBILAL",
+   "https://eahs.ae/horseDetails?horseId=72ce6196-deb8-4033-9e80-b884e973dc80&title=SALAMAT+ALAFREET",
+   "S",
+   "ALMARAAM",
+   "BAHIHA"
+  ],
+  "8106": [
+   "ARIAMARQUESA",
+   "https://eahs.ae/horseDetails?horseId=0a66261a-35b5-4a8b-92c8-7ec0dd6b6b17&title=",
+   "D",
+   "MARWANALSHAQAB",
+   "LAVIDALLOCA"
+  ],
+  "8107": [
+   "FSCLEOPATRA",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   "D",
+   "ALIDAAR",
+   "CRISTIANEE"
+  ],
+  "8112": [
+   "KAROFELIA",
+   "https://eahs.ae/horseDetails?horseId=a06ea05f-3b70-4fa0-acea-9bd235f2eaf4&title=JALEELAH+%28AE%29",
+   "D",
+   "LMPERLAMOR",
+   "KAROLA"
+  ],
+  "8123": [
+   "LUMIARBINTBALZAC",
+   "https://eahs.ae/horseDetails?horseId=b3702775-52b6-4b45-858c-b230850cb551",
+   "D",
+   "LUMIARBALZAC",
+   "SUPEREMEFOCCUS"
+  ],
+  "8132": [
+   "NOWARATALKHALEDIAH",
+   "https://eahs.ae/horseDetails?horseId=12f1f289-ab68-4e76-bda8-56f450d8590f",
+   "D",
+   "MARWANALSHAQAB",
+   "MYSAA"
+  ],
+  "8312": [
+   "ALZEERALRAYYAN",
+   "https://eahs.ae/horseDetails?horseId=d7046f9d-cb0b-465a-a49e-7700f357237d&title=S.S.K+DALA%27A",
+   "S",
+   "ALIDAAR",
+   "RNFARIDA"
+  ],
+  "8313": [
+   "MAYDANMADHEEN",
+   "https://eahs.ae/horseDetails?horseId=63d4223b-726f-493b-89be-671154111ca8&title=A.B+AJMAN",
+   "S",
+   "MAYSOUN",
+   "MESOUDAHM"
+  ],
+  "8352": [
+   "ALARYAMHANNA",
+   "https://eahs.ae/horseDetails?horseId=713a473a-c3d5-495d-bcb1-0ee917b846dc",
+   "D",
+   "EMILIUSZ",
+   "SFHOSSANA"
+  ],
+  "8361": [
+   "AHMADANIDOMOMATIC",
+   "https://eahs.ae/horseDetails?horseId=1144b51e-527e-488e-92ec-045aeac69ffb&title=",
+   "D",
+   "JJCARISMATICO",
+   "KELKETTEPARKDOMINICA"
+  ],
+  "8497": [
+   "FTSHAELLA",
+   "https://eahs.ae/horseDetails?horseId=88abb71d-d436-49fd-8aae-d295fb74c1f2&title=",
+   "D",
+   "SHAELDREAMDESERT",
+   "SOULPRETTYTGS"
+  ],
+  "8511": [
+   "FELICIARLC",
+   "https://eahs.ae/horseDetails?horseId=2b63050c-5814-43bf-9253-610ef88a3890&title=AJ+NASHWA+%28AE%29",
+   "D",
+   "SHAELDREAMDESERT",
+   "CAMELIAK"
+  ],
+  "8512": [
+   "AJPORTOFINO",
+   "https://eahs.ae/horseDetails?horseId=af263201-b2f0-4989-a2bf-6a037ffa6dd3",
+   "S",
+   "VERVALDEE",
+   "MAGICJAMILLA"
+  ],
+  "8514": [
+   "COLCORA",
+   "https://eahs.ae/horseDetails?horseId=2fc1d407-43cd-4c20-b386-cab2beacdb49&title=BW+SHAHEEN",
+   "D",
+   "WAGNER",
+   "CATIKA"
+  ],
+  "8539": [
+   "BOUROUZ",
+   "https://eahs.ae/horseDetails?horseId=73f2a8b0-5d46-489e-a027-212aa9971712",
+   "D",
+   "JJCARISMATICO",
+   "UMMQASSAR"
+  ],
+  "8638": [
+   "ZTRICHLOVER",
+   "https://eahs.ae/horseDetails?horseId=d9434b27-f723-4176-8a2b-5893a1a5d311",
+   null,
+   "RICHTERMH",
+   "ZTGAFFISLOVER"
+  ],
+  "8667": [
+   "DFRANYAH",
+   "https://eahs.ae/horseDetails?horseId=63d4223b-726f-493b-89be-671154111ca8&title=A.B+AJMAN",
+   "D",
+   "SAMEER",
+   "GLENGLADEROFIRA"
+  ],
+  "8670": [
+   "DMARAKSH",
+   "https://eahs.ae/horseDetails?horseId=6eb26786-f53d-47e1-8cfc-bf1323dfe444&title=",
+   "S",
+   "ROYALCOLOURS",
+   "KAROFELIA"
+  ],
+  "8788": [
+   "FAZEAALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=c523579f-e0ab-49dd-ab95-1ace67579e58&title=AJ+SINDALA",
+   "D",
+   "MARAJJ",
+   "NESJELKHIDOUNA"
+  ],
+  "8807": [
+   "PSYCHEILLUSIONHBV",
+   "https://eahs.ae/horseDetails?horseId=ff218f66-3c90-4263-83ed-d2793b08ace0",
+   "D",
+   "PADRONSPSYCHE",
+   "NVCOCOA"
+  ],
+  "8814": [
+   "ASAWIR",
+   "https://eahs.ae/horseDetails?horseId=75e22130-2330-4bc5-8d14-2c4127096514&title=ASAWIR",
+   null,
+   "MARAJJ",
+   "NURJIS"
+  ],
+  "8890": [
+   "DATHMAN",
+   "https://eahs.ae/horseDetails?horseId=63d4223b-726f-493b-89be-671154111ca8&title=A.B+AJMAN",
+   "D",
+   "ALLAHAB",
+   "DFRANYAH"
+  ],
+  "8895": [
+   "SGLABIB",
+   "https://eahs.ae/horseDetails?horseId=b3702775-52b6-4b45-858c-b230850cb551",
+   "S",
+   "WHJUSTICE",
+   "DFHALIFA"
+  ],
+  "8917": [
+   "JOHARATALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=464b31d1-077c-4b65-92dd-11aa4c0e61c5&title=",
+   "D",
+   "MARAJJ",
+   "MANIBABINTIBNNARAV"
+  ],
+  "8940": [
+   "JAMEELAHALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=027e00fd-6e15-48c6-b25e-f4052af6c691&title=",
+   "D",
+   "ALIXIR",
+   "THEEMIDNIGHTANGEL"
+  ],
+  "9038": [
+   "MARHNIKA",
+   "https://eahs.ae/horseDetails?horseId=0721f25f-d695-4fe5-8d86-ff8c69581a98",
+   "D",
+   "MARHAABAH",
+   "LADIVERONIKA"
+  ],
+  "9082": [
+   "RUGERAMW",
+   "https://eahs.ae/horseDetails?horseId=ac45bee4-3244-4438-a50e-688f5d7ee146&title=AL+ARYAM+YARA",
+   "S",
+   "TALLYENELJAMAAL",
+   "HEJIAJNA"
+  ],
+  "9122": [
+   "KANZALBIDAYER",
+   "https://eahs.ae/horseDetails?horseId=070cc39a-f77b-4897-84fe-ea91c21cbeb2&title=",
+   "S",
+   "AJMANMONISCIONE",
+   "DLMARIELLE"
+  ],
+  "9156": [
+   "AFALWATAN",
+   "https://eahs.ae/horseDetails?horseId=24c2f404-9093-4429-9a30-4fc5974ffffa&title=AF+TALQAA",
+   "S",
+   "MARTINALMAURY",
+   "ALHANOUF"
+  ],
+  "9181": [
+   "ALAYALAA",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   "S",
+   "ALAYAD",
+   "THEVISIONHG"
+  ],
+  "9283": [
+   "DNOOR",
+   "https://eahs.ae/horseDetails?horseId=2d7f97a0-6dfd-4ce1-8607-a153cd3eaaa5",
+   "D",
+   "DAVALENTINO",
+   "STARSHAH"
+  ],
+  "9284": [
+   "ROHARAHALLMARC",
+   "https://eahs.ae/horseDetails?horseId=6eb26786-f53d-47e1-8cfc-bf1323dfe444&title=",
+   "D",
+   "QRMARC",
+   "ATAANASTAZZIAA"
+  ],
+  "9288": [
+   "ROYALEMIRA",
+   "https://eahs.ae/horseDetails?horseId=057d440a-a2af-4158-aae5-5f0526b260e2&title=OMNIA+AL+HAWAJER",
+   "D",
+   "TRUECOLOURS",
+   "XTREMEWONDER"
+  ],
+  "9326": [
+   "SHAHDALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=be65c7c0-25fd-4027-af13-ceb0472003cb&title=",
+   "D",
+   "ELNABILAB",
+   "GARBOC"
+  ],
+  "9328": [
+   "VALENTYNAF",
+   "https://eahs.ae/horseDetails?horseId=c6774ca9-4148-490f-ae26-fa54b7db6b0c&title=",
+   "D",
+   "PSYTADEL",
+   "VERONIA"
+  ],
+  "9450": [
+   "MAHRISA",
+   "https://eahs.ae/horseDetails?horseId=c585c9c2-f0ee-4e68-94ed-cc9a569efb4e&title=AJH+MIRAL",
+   "D",
+   "WHJUSTICE",
+   "MAHARAH"
+  ],
+  "9495": [
+   "ECHATARINA",
+   "https://eahs.ae/horseDetails?horseId=1c70b723-254d-4433-89e1-8edad46154ab",
+   "D",
+   "ECHOMAGNIFFICOO",
+   "PALITRINA"
+  ],
+  "9496": [
+   "DJOWAN",
+   "https://eahs.ae/horseDetails?horseId=1c70b723-254d-4433-89e1-8edad46154ab",
+   "D",
+   "MARWANALSHAQAB",
+   "ECHATARINA"
+  ],
+  "9527": [
+   "DCRYSTALMOON",
+   "https://eahs.ae/horseDetails?horseId=a437b52f-b041-44b7-9d33-506935c8b895&title=D+ENAS+%28AE%29",
+   "D",
+   "SWMAGNUMFAME",
+   "BHFDARKMOON"
+  ],
+  "9528": [
+   "LADIVERONIKA",
+   "https://eahs.ae/horseDetails?horseId=c43d749f-1fa4-4fc6-93f9-d2072eefaffc&title=",
+   "D",
+   "VERSACE",
+   "NISRSNATEVKA"
+  ],
+  "9532": [
+   "KWESTURA",
+   "https://eahs.ae/horseDetails?horseId=88abb71d-d436-49fd-8aae-d295fb74c1f2&title=",
+   "D",
+   "MONOGRAMM",
+   "KWESTA"
+  ],
+  "9575": [
+   "DAZIZA",
+   "https://eahs.ae/horseDetails?horseId=fb49b584-ca69-4d74-b6ec-28364ba2d28e&title=D+SAA%27ED",
+   "D",
+   "AJMANMONISCIONE",
+   "MIDNIGHTKISSJ"
+  ],
+  "9594": [
+   "KAYSANDFARRAH",
+   "https://eahs.ae/horseDetails?horseId=72ce6196-deb8-4033-9e80-b884e973dc80&title=SALAMAT+ALAFREET",
+   "D",
+   "ARFAJAFARRAJ",
+   "BINTSILVERQUEEN"
+  ],
+  "9598": [
+   "BINTDALALALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=63d4223b-726f-493b-89be-671154111ca8&title=A.B+AJMAN",
+   "D",
+   "MAYDANMADHEEN",
+   "DALALALZOBAIR"
+  ],
+  "9713": [
+   "NAYEFA",
+   "https://eahs.ae/horseDetails?horseId=66ea5f57-be34-4fa5-9630-09b183a8a562&title=MUBISHER",
+   "D",
+   "PAVOTALMAURY",
+   "RSFARAHA"
+  ],
+  "9816": [
+   "ALARYAMBALLORA",
+   "https://eahs.ae/horseDetails?horseId=d9d511aa-77ab-4e4d-9abe-a8dae7409ceb&title=MZ+AHWAAL",
+   "D",
+   "VERVALDEE",
+   "RSBANAFSAJ"
+  ],
+  "9840": [
+   "DHUSNAH",
+   "https://eahs.ae/horseDetails?horseId=233e5209-d3d7-4433-ba6f-e0259106d7d1&title=R.A.K+ALMUR",
+   "D",
+   "ROYALCOLOURS",
+   "TRINITIEFM"
+  ],
+  "9873": [
+   "SHHABALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=039eebf4-f899-41e2-8d04-a618dcd57c92&title=SM+KAHILAN",
+   "S",
+   "MARAJJ",
+   "IILUMINATE"
+  ],
+  "9916": [
+   "AJSAWAHI",
+   "https://eahs.ae/horseDetails?horseId=0721f25f-d695-4fe5-8d86-ff8c69581a98",
+   "D",
+   "MARWANALSHAQAB",
+   "SIBERIASA"
+  ],
+  "9921": [
+   "AJBARZAN",
+   "https://eahs.ae/horseDetails?horseId=11c93ba3-8ca9-4bed-8143-d6f9cf116643&title=DANAT+AL+ARAB",
+   "S",
+   "VERVALDEE",
+   "PAPRYMETYMESLEGACY"
+  ],
+  "10156": [
+   "KUBIANCA",
+   "https://eahs.ae/horseDetails?horseId=61a06b79-1467-4514-81da-329c4113cee8",
+   "D",
+   "KUBINEC",
+   "NEMARAII"
+  ],
+  "10210": [
+   "HUDHA",
+   "https://eahs.ae/horseDetails?horseId=eec9e732-8bfe-440f-9b1e-9c9b44e8a761",
+   "D",
+   "GAZALALSHAQAB",
+   "CALLALILLI"
+  ],
+  "10230": [
+   "YASALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=db5f6191-3e83-4e21-92f1-dc5e608786c1&title=",
+   "S",
+   "AJMANMONISCIONE",
+   "LLUCKYSTAR"
+  ],
+  "10290": [
+   "FARIDA",
+   "https://eahs.ae/horseDetails?horseId=910f1e6f-1054-47bd-ad28-52654c3502d4&title=",
+   "D",
+   "ALFARID",
+   "ALPATRA"
+  ],
+  "10315": [
+   "XTREMEWONDER",
+   "https://eahs.ae/horseDetails?horseId=4cf6f0a0-3288-4cae-9273-d2fab3b66000",
+   "D",
+   "THEELIXIR",
+   "LENOREMONIET"
+  ],
+  "10321": [
+   "NANCYHEMEIDAH",
+   "https://eahs.ae/horseDetails?horseId=2da2054d-89bc-4494-ae8d-62e65ca6c642&title=M.O+SHAHED",
+   "D",
+   "SAQR",
+   "NESREEN"
+  ],
+  "10421": [
+   "NIRANBINTSHAMIS",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   "D",
+   "SWRENAGADE",
+   "RSMAYSA"
+  ],
+  "10571": [
+   "KSBEDAYAH",
+   "https://eahs.ae/horseDetails?horseId=039eebf4-f899-41e2-8d04-a618dcd57c92&title=SM+KAHILAN",
+   "D",
+   "BELBOWRIEOBSIDIAN",
+   "NOORALQALB"
+  ],
+  "10599": [
+   "ESHARIR",
+   "https://eahs.ae/horseDetails?horseId=3362e7de-a263-4d37-9d60-3337b28d8b50&title=B+A+KINDA",
+   "S",
+   "AJDINAR",
+   "TFMAGNUMSMAGIC"
+  ],
+  "10600": [
+   "TAMIMAALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=18e206d8-c366-425f-9ee1-ae601110444b&title=DEEMA+AL+ZOBAIR",
+   "D",
+   "TAMMAMALBADEIA",
+   "LEGACYSHIMMAR"
+  ],
+  "10618": [
+   "ALARYAMALYABA",
+   "https://eahs.ae/horseDetails?horseId=ac45bee4-3244-4438-a50e-688f5d7ee146&title=AL+ARYAM+YARA",
+   "D",
+   "RUGERAMW",
+   "KUBAISHA"
+  ],
+  "10745": [
+   "SAMARAHALBIDAYER",
+   "https://eahs.ae/horseDetails?horseId=ff218f66-3c90-4263-83ed-d2793b08ace0",
+   null,
+   "MARAJJ",
+   "PSYCHEILLUSIONHBV"
+  ],
+  "10747": [
+   "MUNTAHAALBIDAYER",
+   "https://eahs.ae/horseDetails?horseId=61a06b79-1467-4514-81da-329c4113cee8",
+   "D",
+   "MARAJJ",
+   "KUBIANCA"
+  ],
+  "10781": [
+   "CATERINAFM",
+   "https://eahs.ae/horseDetails?horseId=e2245566-e63f-4166-9f5a-597059cdb1df&title=",
+   "D",
+   "DAVINCIFM",
+   "ECHOLEEIA"
+  ],
+  "10785": [
+   "AJNAZWA",
+   "https://eahs.ae/horseDetails?horseId=12f1f289-ab68-4e76-bda8-56f450d8590f",
+   "D",
+   "ALAYALAA",
+   "NOWARATALKHALEDIAH"
+  ],
+  "10788": [
+   "JUWELOS",
+   "https://eahs.ae/horseDetails?horseId=1a0c5a0c-cccb-4004-a54a-4de5b23e7909",
+   "S",
+   "WHJUSTICE",
+   "SWANA"
+  ],
+  "10799": [
+   "NASTYAOS",
+   "https://eahs.ae/horseDetails?horseId=5a82ba5f-84d8-4e30-a991-c75ec30e4778&title=",
+   "D",
+   "MARAJJ",
+   "ABNASTRAPSY"
+  ],
+  "10843": [
+   "AJASYAD",
+   "https://eahs.ae/horseDetails?horseId=31882d1f-b517-46ab-98a0-7bad2abd4a86",
+   "D",
+   "MARWANALSHAQAB",
+   "AJAANGELICA"
+  ],
+  "10861": [
+   "RFIFARID",
+   "https://eahs.ae/horseDetails?horseId=233e5209-d3d7-4433-ba6f-e0259106d7d1&title=R.A.K+ALMUR",
+   "S",
+   "RFIMAKTUB",
+   "RFIFAYARAELSHIRAZ"
+  ],
+  "10909": [
+   "SHAGRAALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=9ca70fb9-406e-4d78-9f54-0a7e3b31215a&title=SAYAF+AL+HAWAJER",
+   "D",
+   "AJMANMONISCIONE",
+   "BESSONDREAMS"
+  ],
+  "10946": [
+   "DFATEN",
+   "https://eahs.ae/horseDetails?horseId=2fc1d407-43cd-4c20-b386-cab2beacdb49&title=BW+SHAHEEN",
+   "D",
+   "ROYALCOLOURS",
+   "COLCORA"
+  ],
+  "10984": [
+   "SMAMAGICONE",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "S",
+   "PSYTADEL",
+   "MAJIDAHBINTPACHA"
+  ],
+  "11067": [
+   "MARAMIALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=03763426-fdcd-484c-abe2-5913c3f2b955&title=NAJMAH+ALYASAT",
+   "D",
+   "AJMANMONISCIONE",
+   "ISABELLAHG"
+  ],
+  "11115": [
+   "ESSARAB",
+   "https://eahs.ae/horseDetails?horseId=31882d1f-b517-46ab-98a0-7bad2abd4a86",
+   "S",
+   "MARAJJ",
+   "MAHJESTY"
+  ],
+  "11292": [
+   "BSRAEED",
+   "https://eahs.ae/horseDetails?horseId=3c0a6aec-87f9-48e4-8baf-1b45b35be5ff&title=",
+   "S",
+   "DEBOWIEC",
+   "JJMONALISA"
+  ],
+  "11323": [
+   "NASHMIALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=03763426-fdcd-484c-abe2-5913c3f2b955&title=NAJMAH+ALYASAT",
+   "S",
+   "MARAJJ",
+   "MANIBABINTIBNNARAV"
+  ],
+  "11386": [
+   "AFNANALBIDAYER",
+   "https://eahs.ae/horseDetails?horseId=36f90d68-36a4-48e9-abdf-8865bd3db657&title=AFNAN+AL+BIDAYER",
+   null,
+   "PSYRASIC",
+   "SANJOSEALFONSINA"
+  ],
+  "11394": [
+   "MOHARIBALKHAZNA",
+   "https://eahs.ae/horseDetails?horseId=97d64ecb-d66c-4a0a-922c-d488889ee6e3&title=DHABIAN+ALYAH",
+   "S",
+   "ABJAMILLAPIANA",
+   "CATERINAFM"
+  ],
+  "11499": [
+   "ZTFAASHAKLUD",
+   "https://eahs.ae/horseDetails?horseId=db5f6191-3e83-4e21-92f1-dc5e608786c1&title=",
+   "D",
+   "ZTFAAIQ",
+   "ZTSHAKLUDHAN"
+  ],
+  "11515": [
+   "DSHAHLA",
+   "https://eahs.ae/horseDetails?horseId=9ca70fb9-406e-4d78-9f54-0a7e3b31215a&title=SAYAF+AL+HAWAJER",
+   "D",
+   "MARAJJ",
+   "FTSHAELLA"
+  ],
+  "11528": [
+   "DNASIMAH",
+   "https://eahs.ae/horseDetails?horseId=6891fdee-6070-4491-9c76-0b75e7c6e04b",
+   "D",
+   "AJMANMONISCIONE",
+   "EKONOMIKA"
+  ],
+  "11666": [
+   "ELFADO",
+   "https://eahs.ae/horseDetails?horseId=0f5bd3f8-30b9-4edb-8b50-8f30d4904ff2&title=QARNASS+ALSULTAN",
+   "S",
+   "WHJUSTICE",
+   "ENYA"
+  ],
+  "11701": [
+   "SSENDORAH",
+   "https://eahs.ae/horseDetails?horseId=32e07451-e6f0-4e77-9e2b-46ce6b39f2fa&title=F+U+J+FIDDAH",
+   "D",
+   "ENZO",
+   "MONICAPGA"
+  ],
+  "11702": [
+   "RELAXX",
+   "https://eahs.ae/horseDetails?horseId=9ca22cad-7521-47a6-ae30-7d5f56656051&title=FK+HARIB+%28AE%29",
+   "D",
+   "WHJUSTICE",
+   "RAVEN"
+  ],
+  "11736": [
+   "INSPIREDNAJLA",
+   "https://eahs.ae/horseDetails?horseId=7776765f-13c5-4f34-8508-fdc32d6a31ab&title=PANAREA+BY+PALAWAN",
+   "D",
+   "AJMANMONISCIONE",
+   "NATALIA"
+  ],
+  "11849": [
+   "EMANDORIA",
+   "https://eahs.ae/horseDetails?horseId=2d56c656-bf98-41e1-b8f2-01b44a29709b",
+   null,
+   "GAZALALSHAQAB",
+   "EMANDA"
+  ],
+  "11898": [
+   "WCGORGEOUSGAZAL",
+   "https://eahs.ae/horseDetails?horseId=8a597ed0-2d38-4e1e-9e2c-2f3a9dcc26df&title=SAFEERAT+AL+E%27ZZ",
+   "D",
+   "GAZALALSHAQAB",
+   "LADYBEYKHELISHAH"
+  ],
+  "11925": [
+   "SAALMOSHAHER",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   "S",
+   "ALAYALAA",
+   "FSCAYENNE"
+  ],
+  "11951": [
+   "INESSA",
+   "https://eahs.ae/horseDetails?horseId=da8eae20-8fae-4b7d-892e-e2c337c03b91&title=D+BENTAN",
+   "D",
+   "ESPANOESTOPA",
+   "MONALISA"
+  ],
+  "12002": [
+   "GHAYDA",
+   "https://eahs.ae/horseDetails?horseId=070cc39a-f77b-4897-84fe-ea91c21cbeb2&title=",
+   "D",
+   "KANZALBIDAYER",
+   "BINTBADEAH"
+  ],
+  "12025": [
+   "GARBOC",
+   "https://eahs.ae/horseDetails?horseId=be65c7c0-25fd-4027-af13-ceb0472003cb&title=",
+   "D",
+   "GENESISC",
+   "PRIMADONAC"
+  ],
+  "12027": [
+   "HCEMAGDONNA",
+   "https://eahs.ae/horseDetails?horseId=761428f7-958f-45bd-b109-519cc1057445",
+   "D",
+   "ABMAGNUM",
+   "SHABINTPADRON"
+  ],
+  "12039": [
+   "FRASERAMASHARA",
+   "https://eahs.ae/horseDetails?horseId=c18e5171-f04c-4eb1-bdbd-1c3e11da7286&title=D+SARA",
+   "D",
+   "SHAHIL",
+   "MBMADORA"
+  ],
+  "12047": [
+   "DSARA",
+   "https://eahs.ae/horseDetails?horseId=c18e5171-f04c-4eb1-bdbd-1c3e11da7286&title=D+SARA",
+   null,
+   "SELKETMARQUE",
+   "FRASERAMASHARA"
+  ],
+  "12113": [
+   "FARASHAALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=1a0c5a0c-cccb-4004-a54a-4de5b23e7909",
+   "D",
+   "JUWELOS",
+   "SALWAALZOBAIR"
+  ],
+  "12118": [
+   "AMMORIAHALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=e15174f7-e27e-41d5-a8e3-5392f9fb040e",
+   "D",
+   "SMAMAGICONE",
+   "FAZEAALZOBAIR"
+  ],
+  "12145": [
+   "GALAGELALBADEIA",
+   "https://eahs.ae/horseDetails?horseId=bf4be25b-3d07-4c62-99a7-e5f6426ec944",
+   "D",
+   "IMPERIALMADORI",
+   "ANHARALBADEIA"
+  ],
+  "12147": [
+   "DJUMANA",
+   "https://eahs.ae/horseDetails?horseId=bf4be25b-3d07-4c62-99a7-e5f6426ec944",
+   "D",
+   "ROYALCOLOURS",
+   "GALAGELALBADEIA"
+  ],
+  "12162": [
+   "AMINAHALSHAQAB",
+   "https://eahs.ae/horseDetails?horseId=3362e7de-a263-4d37-9d60-3337b28d8b50&title=B+A+KINDA",
+   "D",
+   "MARWANALSHAQAB",
+   "OFWHONIMOONSWEET"
+  ],
+  "12191": [
+   "IBNFARID",
+   "https://eahs.ae/horseDetails?horseId=233e5209-d3d7-4433-ba6f-e0259106d7d1&title=R.A.K+ALMUR",
+   "S",
+   "RFIFARID",
+   "ASAWIR"
+  ],
+  "12232": [
+   "DMSHARY",
+   "https://eahs.ae/horseDetails?horseId=88abb71d-d436-49fd-8aae-d295fb74c1f2&title=",
+   "S",
+   "QRMARC",
+   "FTSHAELLA"
+  ],
+  "12245": [
+   "DOMNIA",
+   "https://eahs.ae/horseDetails?horseId=057d440a-a2af-4158-aae5-5f0526b260e2&title=OMNIA+AL+HAWAJER",
+   "D",
+   "FRASERAMASHAR",
+   "ROYALEMIRA"
+  ],
+  "12440": [
+   "DNAWAL",
+   "https://eahs.ae/horseDetails?horseId=9529d078-9005-4665-88ae-f64686c456ca&title=MESHWAL+MAK",
+   "D",
+   "ROYALCOLOURS",
+   "DNOOR"
+  ],
+  "12444": [
+   "AJMARZAN",
+   "https://eahs.ae/horseDetails?horseId=0a66261a-35b5-4a8b-92c8-7ec0dd6b6b17&title=",
+   "S",
+   "AJPORTOFINO",
+   "HEDABMARIA"
+  ],
+  "12446": [
+   "AJBRWAZ",
+   "https://eahs.ae/horseDetails?horseId=c99d5878-8a59-4c45-9d61-6165dc2974af&title=AJ+REDAN+%28AE%29",
+   "D",
+   "VERVALDEE",
+   "PANAREABYPALAWAN"
+  ],
+  "12474": [
+   "PSOFIA",
+   "https://eahs.ae/horseDetails?horseId=bb2da87a-2941-452f-8513-8db68818db09&title=JA+ARN+AL+JAZEERA+%28AE%29",
+   "D",
+   "MASTERDESIGNGA",
+   "PSYCRET"
+  ],
+  "12561": [
+   "CERVINIA",
+   "https://eahs.ae/horseDetails?horseId=8783732c-eff1-4610-9886-34450a0a0d64",
+   "D",
+   "ENZO",
+   "CERELIA"
+  ],
+  "12569": [
+   "PERNAL",
+   "https://eahs.ae/horseDetails?horseId=5470ae02-9a85-461c-92d2-74cd33efe360&title=",
+   "S",
+   "ESPARTO",
+   "PERFIRKA"
+  ],
+  "12590": [
+   "AJASSALA",
+   "https://eahs.ae/horseDetails?horseId=9c20dd34-ba58-4247-ba93-8e4ab258eb26",
+   "D",
+   "PSANDIAMO",
+   "VIVATIOUS"
+  ],
+  "12684": [
+   "CPVANITIEFAIR",
+   "https://eahs.ae/horseDetails?horseId=3528efd0-3940-4a64-b682-a9caee63ecda",
+   "D",
+   "MILLENNIUMLOA",
+   "TRUEMIST"
+  ],
+  "12685": [
+   "GHANAJALSHAQAB",
+   "https://eahs.ae/horseDetails?horseId=3528efd0-3940-4a64-b682-a9caee63ecda",
+   "D",
+   "MARWANALSHAQAB",
+   "CPVANITIEFAIR"
+  ],
+  "12743": [
+   "JALWAALKHAIL",
+   "https://eahs.ae/horseDetails?horseId=e2245566-e63f-4166-9f5a-597059cdb1df&title=",
+   "D",
+   "SIRFAMESHBV",
+   "PSYCHESNOVA"
+  ],
+  "12753": [
+   "SARAHBIBAYJC",
+   "https://eahs.ae/horseDetails?horseId=eec9e732-8bfe-440f-9b1e-9c9b44e8a761",
+   "D",
+   "KUBINEC",
+   "ASSHAHWAN"
+  ],
+  "12794": [
+   "ISAIAHM",
+   "https://eahs.ae/horseDetails?horseId=bb2da87a-2941-452f-8513-8db68818db09&title=JA+ARN+AL+JAZEERA+%28AE%29",
+   "S",
+   "DAVALENTINO",
+   "MFAMARSALA"
+  ],
+  "12900": [
+   "FAELRASHEEM",
+   "https://eahs.ae/horseDetails?horseId=464b31d1-077c-4b65-92dd-11aa4c0e61c5&title=",
+   "S",
+   "FAELSHAWAN",
+   "VIRTUOSAMLR"
+  ],
+  "12950": [
+   "WARDALADEYAT",
+   "https://eahs.ae/horseDetails?horseId=233e5209-d3d7-4433-ba6f-e0259106d7d1&title=R.A.K+ALMUR",
+   "D",
+   "MARAJJ",
+   "DHUSNAH"
+  ],
+  "13104": [
+   "FADJOUMANAH",
+   "https://eahs.ae/horseDetails?horseId=11c93ba3-8ca9-4bed-8143-d6f9cf116643&title=DANAT+AL+ARAB",
+   "D",
+   "GHAZWANALNASSER",
+   "DAISHA"
+  ],
+  "13126": [
+   "GSMOKHAIELGULFA",
+   "https://eahs.ae/horseDetails?horseId=1144b51e-527e-488e-92ec-045aeac69ffb&title=",
+   null,
+   "AJPORTOFINO",
+   "AHMADANIDOMOMATIC"
+  ],
+  "13159": [
+   "SSASEEL",
+   "https://eahs.ae/horseDetails?horseId=3362e7de-a263-4d37-9d60-3337b28d8b50&title=B+A+KINDA",
+   "S",
+   "AJPORTOFINO",
+   "SSJANA"
+  ],
+  "13239": [
+   "SUHAILALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=761428f7-958f-45bd-b109-519cc1057445",
+   null,
+   "SMAMAGICONE",
+   "HCEMAGDONNA"
+  ],
+  "13308": [
+   "VITORIOSECRETTO",
+   "https://eahs.ae/horseDetails?horseId=19852041-d735-41cb-98bb-9aa600b02302&title=",
+   "D",
+   "VITORIOTO",
+   "TNKATIKI"
+  ],
+  "13311": [
+   "ALLEZANDRAALBIDAYER",
+   "https://eahs.ae/horseDetails?horseId=3c0a6aec-87f9-48e4-8baf-1b45b35be5ff&title=",
+   "D",
+   "SFVERAZ",
+   "DAELEGANTRA"
+  ],
+  "13328": [
+   "ESAWASH",
+   "https://eahs.ae/horseDetails?horseId=b610ba45-776f-4403-81c8-290a019e64aa",
+   "D",
+   "KANZALBIDAYER",
+   "MAHJESTY"
+  ],
+  "13341": [
+   "SHEIKHASQ",
+   "https://eahs.ae/horseDetails?horseId=602b3589-4d86-4606-a600-51d8a9b2e33b&title=PRINCE+MUGHAIDER",
+   "D",
+   "FARHOUDALSHAQAB",
+   "GHANAJALSHAQAB"
+  ],
+  "13365": [
+   "WASEEMAHALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=73f62cd1-1a99-4a92-bc06-71a9be88f967&title=",
+   "D",
+   "WHJUSTICE",
+   "SAMISHAAPAL"
+  ],
+  "13413": [
+   "ALARYAMALIYAH",
+   "https://eahs.ae/horseDetails?horseId=1a6929b0-fcae-494f-86db-42108c5d663d&title=PANAREA+BY+PALAWAN",
+   "D",
+   "RFIFARID",
+   "RSALZUBRA"
+  ],
+  "13416": [
+   "ALARYAMBASMA",
+   "https://eahs.ae/horseDetails?horseId=a3b5908b-9094-427b-a323-bcb5acaa97bf&title=AL+ARYAM+BASMA+%28AE%29",
+   null,
+   "MARAJJ",
+   "RSBANAFSAJ"
+  ],
+  "13418": [
+   "ALARYAMHAMRA",
+   "https://eahs.ae/horseDetails?horseId=713a473a-c3d5-495d-bcb1-0ee917b846dc",
+   "D",
+   "MARAJJ",
+   "ALARYAMHANNA"
+  ],
+  "13534": [
+   "AJSAMRAA",
+   "https://eahs.ae/horseDetails?horseId=0721f25f-d695-4fe5-8d86-ff8c69581a98",
+   "D",
+   "MARAJJ",
+   "AJSAWAHI"
+  ],
+  "13552": [
+   "ABJAMILLAPIANA",
+   "https://eahs.ae/horseDetails?horseId=97d64ecb-d66c-4a0a-922c-d488889ee6e3&title=DHABIAN+ALYAH",
+   "S",
+   "WHJUSTICE",
+   "ROSETTABYAZJA"
+  ],
+  "13582": [
+   "SHANGHAIEA",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "S",
+   "WHJUSTICE",
+   "SALYMAH"
+  ],
+  "13590": [
+   "ABHAUBANGUI",
+   "https://eahs.ae/horseDetails?horseId=8d741b96-c329-4e5c-b770-cddc1a6370bc&title=NOUBA+MS",
+   "S",
+   "WHJUSTICE",
+   "ABHAKAROUAN"
+  ],
+  "13591": [
+   "LLZAMIRA",
+   "https://eahs.ae/horseDetails?horseId=fb15276a-aca3-4739-9773-549a1f8c2198&title=BENT+AL+KUMATE",
+   "D",
+   "ENZO",
+   "SALINALCL"
+  ],
+  "13602": [
+   "SQBURKAN",
+   "https://eahs.ae/horseDetails?horseId=fb15276a-aca3-4739-9773-549a1f8c2198&title=BENT+AL+KUMATE",
+   "S",
+   "SHANGHAIEA",
+   "LLZAMIRA"
+  ],
+  "13636": [
+   "SHALWAALKHAIL",
+   "https://eahs.ae/horseDetails?horseId=e2245566-e63f-4166-9f5a-597059cdb1df&title=",
+   "D",
+   "MONTANAFIRENZE",
+   "JALWAALKHAIL"
+  ],
+  "13639": [
+   "AJMARDAN",
+   "https://eahs.ae/horseDetails?horseId=2b63050c-5814-43bf-9253-610ef88a3890&title=AJ+NASHWA+%28AE%29",
+   "S",
+   "VERVALDEE",
+   "FELICIARLC"
+  ],
+  "13692": [
+   "GLORYANNAA",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "D",
+   "VERSACE",
+   "EAPSYCHEGAZON"
+  ],
+  "13696": [
+   "ELLUA",
+   "https://eahs.ae/horseDetails?horseId=97d64ecb-d66c-4a0a-922c-d488889ee6e3&title=DHABIAN+ALYAH",
+   "D",
+   "ALMARAAM",
+   "ELLANDA"
+  ],
+  "13746": [
+   "BAIDAAALMUAWD",
+   "https://eahs.ae/horseDetails?horseId=713a473a-c3d5-495d-bcb1-0ee917b846dc",
+   "D",
+   "STIVAL",
+   "HERLINA"
+  ],
+  "13749": [
+   "ZEKSTERNA",
+   "https://eahs.ae/horseDetails?horseId=2592654a-4fa1-4ba1-a30f-7a5843f2e347&title=DANA+AL+BATEEN",
+   "D",
+   "EKSTERN",
+   "ZORZAPOLARNA"
+  ],
+  "13756": [
+   "STAROFALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=afd6756f-5be1-4a3f-b2a4-aac05d3f7fe1&title=",
+   "D",
+   "AJMANMONISCIONE",
+   "SRHAPSODY"
+  ],
+  "13953": [
+   "DURAHALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "D",
+   "FAELSHAWAN",
+   "GLORYANNAA"
+  ],
+  "13957": [
+   "SABAQATMUSCAT",
+   "https://eahs.ae/horseDetails?horseId=24c2f404-9093-4429-9a30-4fc5974ffffa&title=AF+TALQAA",
+   "D",
+   "GLUBBPACHA",
+   "DAHIAH"
+  ],
+  "13986": [
+   "ENTIA",
+   "https://eahs.ae/horseDetails?horseId=819ba686-09b5-4fce-897e-58210c99f721&title=MARIA+ALYAH",
+   "D",
+   "PSYTADEL",
+   "ENOMA"
+  ],
+  "14124": [
+   "TRUEDESIRELL",
+   "https://eahs.ae/horseDetails?horseId=08292bc1-2e9d-450b-b2d7-51c103a6a83a&title=",
+   "D",
+   "AMESCHARISMA",
+   "SERENATAELJAMAAL"
+  ],
+  "14125": [
+   "AJTAJMAHAL",
+   "https://eahs.ae/horseDetails?horseId=08292bc1-2e9d-450b-b2d7-51c103a6a83a&title=",
+   "S",
+   "MAHARAJAHDM",
+   "TRUEDESIRELL"
+  ],
+  "14130": [
+   "AJSARAY",
+   "https://eahs.ae/horseDetails?horseId=862953bd-129e-4f92-8a35-5cd8712f22ee&title=R.A.+RAWAA",
+   "D",
+   "MARWANALSHAQAB",
+   "SIBERIASA"
+  ],
+  "14301": [
+   "DNAMAR",
+   "https://eahs.ae/horseDetails?horseId=2fc1d407-43cd-4c20-b386-cab2beacdb49&title=BW+SHAHEEN",
+   "D",
+   "RFIFARID",
+   "DFATEN"
+  ],
+  "14310": [
+   "DNABAWEYAH",
+   "https://eahs.ae/horseDetails?horseId=2da2054d-89bc-4494-ae8d-62e65ca6c642&title=M.O+SHAHED",
+   "D",
+   "ROYALCOLOURS",
+   "NANCYHEMEIDAH"
+  ],
+  "14427": [
+   "ALARYAMSARI",
+   "https://eahs.ae/horseDetails?horseId=d9d511aa-77ab-4e4d-9abe-a8dae7409ceb&title=MZ+AHWAAL",
+   "S",
+   "SMAMAGICONE",
+   "SIMEONSERAH"
+  ],
+  "14509": [
+   "AJMAJDAN",
+   "https://eahs.ae/horseDetails?horseId=0721f25f-d695-4fe5-8d86-ff8c69581a98",
+   "S",
+   "VERVALDEE",
+   "MARHNIKA"
+  ],
+  "14530": [
+   "JAARNALJAZEERA",
+   "https://eahs.ae/horseDetails?horseId=bb2da87a-2941-452f-8513-8db68818db09&title=JA+ARN+AL+JAZEERA+%28AE%29",
+   null,
+   "ISAIAHM",
+   "PSOFIA"
+  ],
+  "14547": [
+   "DSERAJ",
+   "https://eahs.ae/horseDetails?horseId=c43d749f-1fa4-4fc6-93f9-d2072eefaffc&title=",
+   "S",
+   "FAELRASHEEM",
+   "LADIVERONIKA"
+  ],
+  "14630": [
+   "GHAITHALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=c523579f-e0ab-49dd-ab95-1ace67579e58&title=AJ+SINDALA",
+   "S",
+   "RFIFARID",
+   "FAZEAALZOBAIR"
+  ],
+  "14769": [
+   "ZOSTERIA",
+   "https://eahs.ae/horseDetails?horseId=2592654a-4fa1-4ba1-a30f-7a5843f2e347&title=DANA+AL+BATEEN",
+   "D",
+   "QRMARC",
+   "ZEKSTERNA"
+  ],
+  "14797": [
+   "ELLEFLAMENCA",
+   "https://eahs.ae/horseDetails?horseId=0ec6cace-9147-405a-8b0f-75a8ebe9328e&title=D+THAW",
+   "D",
+   "AJMANMONISCIONE",
+   "ALLAMARAMA"
+  ],
+  "14878": [
+   "MAHERTAREIF",
+   "https://eahs.ae/horseDetails?horseId=63132ceb-8ce0-4f7b-b2ec-fe934d06979b&title=M+O+H+SAFAH",
+   "D",
+   "BAAJIL",
+   "BAREEQALREEF"
+  ],
+  "14894": [
+   "GALLARDOJ",
+   "https://eahs.ae/horseDetails?horseId=eec9e732-8bfe-440f-9b1e-9c9b44e8a761",
+   "S",
+   "EMERALDJ",
+   "GOMERAJ"
+  ],
+  "15026": [
+   "NASHMYAALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=03763426-fdcd-484c-abe2-5913c3f2b955&title=NAJMAH+ALYASAT",
+   "D",
+   "NASHMIALHAWAJER",
+   "GLORYANNAA"
+  ],
+  "15029": [
+   "AWSSALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=3c0a6aec-87f9-48e4-8baf-1b45b35be5ff&title=",
+   "S",
+   "RFIFARID",
+   "SHAGRAALHAWAJER"
+  ],
+  "15092": [
+   "EDWANALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=f87c2fc5-a0bd-4c01-96f3-eaf1d3955d10&title=",
+   "S",
+   "SMAMAGICONE",
+   "MAHRISA"
+  ],
+  "15093": [
+   "DALEELAHALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=2da2054d-89bc-4494-ae8d-62e65ca6c642&title=M.O+SHAHED",
+   "D",
+   "ALSAEEDI",
+   "BINTDALALALZOBAIR"
+  ],
+  "15176": [
+   "DANAALBATEEN",
+   "https://eahs.ae/horseDetails?horseId=2592654a-4fa1-4ba1-a30f-7a5843f2e347&title=DANA+AL+BATEEN",
+   null,
+   "EMPIRE",
+   "ZOSTERIA"
+  ],
+  "15301": [
+   "YASBHM",
+   "https://eahs.ae/horseDetails?horseId=e2245566-e63f-4166-9f5a-597059cdb1df&title=",
+   "S",
+   "KAHILALSHAQAB",
+   "CATERINAFM"
+  ],
+  "15439": [
+   "DANATALARAB",
+   "https://eahs.ae/horseDetails?horseId=11c93ba3-8ca9-4bed-8143-d6f9cf116643&title=DANAT+AL+ARAB",
+   null,
+   "AJBARZAN",
+   "FADJOUMANAH"
+  ],
+  "15457": [
+   "ESPRINCE",
+   "https://eahs.ae/horseDetails?horseId=31882d1f-b517-46ab-98a0-7bad2abd4a86",
+   "S",
+   "ESSARAB",
+   "RAGHADALNASSER"
+  ],
+  "15459": [
+   "ESWED",
+   "https://eahs.ae/horseDetails?horseId=f9fd110c-60ad-44f2-b8d9-3a1babc3fa2c",
+   "D",
+   "RFIFARID",
+   "TFMAGNUMSMAGIC"
+  ],
+  "15623": [
+   "EVITAH",
+   "https://eahs.ae/horseDetails?horseId=5470ae02-9a85-461c-92d2-74cd33efe360&title=",
+   "D",
+   "ETERNITYIBNNAVARRONED",
+   "SHAKLAVANDA"
+  ],
+  "15629": [
+   "CHELLEASONSILKROAD",
+   "https://eahs.ae/horseDetails?horseId=08292bc1-2e9d-450b-b2d7-51c103a6a83a&title=",
+   "D",
+   "HARIRYALSHAQAB",
+   "WVSHANNONBEY"
+  ],
+  "15708": [
+   "AZALEALBA",
+   "https://eahs.ae/horseDetails?horseId=8b07c311-0269-4b70-a6fd-086a289ad663",
+   "D",
+   "MARWANALSHAQAB",
+   "AMELIAB"
+  ],
+  "15845": [
+   "ESRASHEEDA",
+   "https://eahs.ae/horseDetails?horseId=19852041-d735-41cb-98bb-9aa600b02302&title=",
+   "D",
+   "FAELRASHEEM",
+   "VITORIOSECRETTO"
+  ],
+  "15893": [
+   "DQAMRA",
+   "https://eahs.ae/horseDetails?horseId=b3702775-52b6-4b45-858c-b230850cb551",
+   "D",
+   "SGLABIB",
+   "LUMIARBINTBALZAC"
+  ],
+  "15961": [
+   "DRUBA",
+   "https://eahs.ae/horseDetails?horseId=3c0a6aec-87f9-48e4-8baf-1b45b35be5ff&title=",
+   "D",
+   "BSRAEED",
+   "MRANDY"
+  ],
+  "16007": [
+   "SAHABAMSH",
+   "https://eahs.ae/horseDetails?horseId=f5bc7126-5f45-4030-ae77-3aea66173924&title=BZM+SUHAILA",
+   "D",
+   "AJPORTOFINO",
+   "RSMAYSA"
+  ],
+  "16068": [
+   "MASSAALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=be65c7c0-25fd-4027-af13-ceb0472003cb&title=",
+   null,
+   "SHANGHAIEA",
+   "SHAHDALHAWAJER"
+  ],
+  "16076": [
+   "SHAHWANALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=464b31d1-077c-4b65-92dd-11aa4c0e61c5&title=",
+   null,
+   "FAELRASHEEM",
+   "JOHARATALHAWAJER"
+  ],
+  "16088": [
+   "MGAJMARA",
+   "https://eahs.ae/horseDetails?horseId=b276a7bb-a460-456c-af73-5ca4b3c9d7f2&title=UQ+ABABEEL",
+   "D",
+   "AJMANMONISCIONE",
+   "MANINAELBRI"
+  ],
+  "16089": [
+   "SSLADYDIANA",
+   "https://eahs.ae/horseDetails?horseId=4a80fd24-3892-4ae4-bbca-12f41deef5d8&title=LUBNA+AL+FIRAS",
+   "D",
+   "AJMANMONISCIONE",
+   "PSYCHICLADY"
+  ],
+  "16108": [
+   "GADEERALHABOOB",
+   "https://eahs.ae/horseDetails?horseId=8783732c-eff1-4610-9886-34450a0a0d64",
+   "D",
+   "EMERALDJ",
+   "CERVINIA"
+  ],
+  "16155": [
+   "FUERTE",
+   "https://eahs.ae/horseDetails?horseId=0f5bd3f8-30b9-4edb-8b50-8f30d4904ff2&title=QARNASS+ALSULTAN",
+   "S",
+   "SHANGHAIEA",
+   "FRYMUSZKA"
+  ],
+  "16174": [
+   "AJKAHAYLA",
+   "https://eahs.ae/horseDetails?horseId=862953bd-129e-4f92-8a35-5cd8712f22ee&title=R.A.+RAWAA",
+   "D",
+   "QRMARC",
+   "KWESTURA"
+  ],
+  "16191": [
+   "AJKAFU",
+   "https://eahs.ae/horseDetails?horseId=862953bd-129e-4f92-8a35-5cd8712f22ee&title=R.A.+RAWAA",
+   "S",
+   "SHANGHAIEA",
+   "AJKAHAYLA"
+  ],
+  "16207": [
+   "HLELGANADOR",
+   "https://eahs.ae/horseDetails?horseId=ffd25761-9ef9-4cab-8620-863dffd519a3",
+   "S",
+   "HPSHAKIRTE",
+   "LONCOBABYMARIA"
+  ],
+  "16235": [
+   "FKHARIB",
+   "https://eahs.ae/horseDetails?horseId=9ca22cad-7521-47a6-ae30-7d5f56656051&title=FK+HARIB+%28AE%29",
+   null,
+   "KANZALBIDAYER",
+   "RELAXX"
+  ],
+  "16288": [
+   "MYFAIRROSED",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "D",
+   "MARAJJ",
+   "WHMARISSAROSE"
+  ],
+  "16296": [
+   "EXCALIBUREA",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "S",
+   "SHANGHAIEA",
+   "ESSENCEOFMARWANEA"
+  ],
+  "16331": [
+   "AJHAIYAN",
+   "https://eahs.ae/horseDetails?horseId=c475c571-c0d0-431f-9e30-f6dc5f4ab5e1&title=",
+   null,
+   "EMERALDJ",
+   "AVDALIA"
+  ],
+  "16471": [
+   "MUNJIZ",
+   "https://eahs.ae/horseDetails?horseId=0db534be-f0ed-4a18-ac67-a41a0758b70a&title=INBIHAR",
+   "S",
+   "KESBEROY",
+   "UNCHAINEDDMELODY"
+  ],
+  "16545": [
+   "DOMINICM",
+   "https://eahs.ae/horseDetails?horseId=057d440a-a2af-4158-aae5-5f0526b260e2&title=OMNIA+AL+HAWAJER",
+   "S",
+   "DAVINCIFM",
+   "ROSALAVALENTINA"
+  ],
+  "16773": [
+   "BAMAYALH",
+   "https://eahs.ae/horseDetails?horseId=3362e7de-a263-4d37-9d60-3337b28d8b50&title=B+A+KINDA",
+   "D",
+   "ESHARIR",
+   "AMINAHALSHAQAB"
+  ],
+  "16853": [
+   "ANEDALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=03763426-fdcd-484c-abe2-5913c3f2b955&title=NAJMAH+ALYASAT",
+   "S",
+   "ESHARIR",
+   "BESSONDREAMS"
+  ],
+  "17035": [
+   "MAYASSAGULFA",
+   "https://eahs.ae/horseDetails?horseId=8bbc98c3-a26e-44b6-a801-cc4768d7ba11&title=DANA++ALWOUSTA",
+   "D",
+   "GALLARDOJ",
+   "ADDICTEDTOLOVEMTC"
+  ],
+  "17182": [
+   "FAKHRALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=e15174f7-e27e-41d5-a8e3-5392f9fb040e",
+   "S",
+   "CAVALLI",
+   "AMMORIAHALZOBAIR"
+  ],
+  "17185": [
+   "ROZAALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=1a0c5a0c-cccb-4004-a54a-4de5b23e7909",
+   "D",
+   "SMAMAGICONE",
+   "FARASHAALZOBAIR"
+  ],
+  "17242": [
+   "AJACAPRICE",
+   "https://eahs.ae/horseDetails?horseId=41019f44-9b7d-4e00-887b-38dd95f57ae4&title=AJ+SABRAN",
+   "D",
+   "EKSALIHANDRO",
+   "AJACARINA"
+  ],
+  "17294": [
+   "DSHIHANAH",
+   "https://eahs.ae/horseDetails?horseId=9ca70fb9-406e-4d78-9f54-0a7e3b31215a&title=SAYAF+AL+HAWAJER",
+   "D",
+   "FAELRASHEEM",
+   "DSHAHLA"
+  ],
+  "17314": [
+   "SHAMAYELALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=5dcad206-3948-48ca-8c53-25efd1017c0a&title=",
+   "D",
+   "FAELRASHEEM",
+   "SALWAALZOBAIR"
+  ],
+  "17410": [
+   "DNAQAA",
+   "https://eahs.ae/horseDetails?horseId=995eb3df-2167-48b3-b0c9-6fa82fbeac0f",
+   null,
+   "DMSHARY",
+   "SILUETTE"
+  ],
+  "17445": [
+   "DNAWAHEL",
+   "https://eahs.ae/horseDetails?horseId=2d7f97a0-6dfd-4ce1-8607-a153cd3eaaa5",
+   "D",
+   "FAELRASHEEM",
+   "DNOOR"
+  ],
+  "17637": [
+   "QRANDREA",
+   "https://eahs.ae/horseDetails?horseId=d9d511aa-77ab-4e4d-9abe-a8dae7409ceb&title=MZ+AHWAAL",
+   "D",
+   "ZTMARWTEYN",
+   "QRJAZMEEN"
+  ],
+  "17653": [
+   "DYASAL",
+   "https://eahs.ae/horseDetails?horseId=eec9e732-8bfe-440f-9b1e-9c9b44e8a761",
+   "S",
+   "FAELRASHEEM",
+   "HUDHA"
+  ],
+  "17659": [
+   "AMETISTAALJADE",
+   "https://eahs.ae/horseDetails?horseId=97d64ecb-d66c-4a0a-922c-d488889ee6e3&title=DHABIAN+ALYAH",
+   "D",
+   "MIRAGELM",
+   "TAHYLAHVP"
+  ],
+  "17660": [
+   "DHAIALSAKAB",
+   "https://eahs.ae/horseDetails?horseId=8783732c-eff1-4610-9886-34450a0a0d64",
+   "D",
+   "EMERALDJ",
+   "WAPPRISCILLA"
+  ],
+  "17767": [
+   "AJNORAH",
+   "https://eahs.ae/horseDetails?horseId=7776765f-13c5-4f34-8508-fdc32d6a31ab&title=PANAREA+BY+PALAWAN",
+   null,
+   "AJMARDAN",
+   "INSPIREDNAJLA"
+  ],
+  "17797": [
+   "OMNIAALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=057d440a-a2af-4158-aae5-5f0526b260e2&title=OMNIA+AL+HAWAJER",
+   null,
+   "DOMINICM",
+   "DOMNIA"
+  ],
+  "17899": [
+   "ALARYAMYASMINE",
+   "https://eahs.ae/horseDetails?horseId=c21b7a40-addf-48cf-8dfc-39be0ac75a21&title=",
+   "D",
+   "SHANGHAIEA",
+   "ALARYAMALYABA"
+  ],
+  "18077": [
+   "LUBNAALFIRAS",
+   "https://eahs.ae/horseDetails?horseId=4a80fd24-3892-4ae4-bbca-12f41deef5d8&title=LUBNA+AL+FIRAS",
+   null,
+   "MARAJJ",
+   "SSLADYDIANA"
+  ],
+  "18128": [
+   "RASAHABAH",
+   "https://eahs.ae/horseDetails?horseId=65d353be-bb93-400c-a58f-8a21a83fd0fe&title=R.A.+SAHABAH+%28AE%29",
+   null,
+   "SAALMOSHAHER",
+   "NIRANBINTSHAMIS"
+  ],
+  "18146": [
+   "ESZEIN",
+   "https://eahs.ae/horseDetails?horseId=b610ba45-776f-4403-81c8-290a019e64aa",
+   "S",
+   "FAELRASHEEM",
+   "ESAWASH"
+  ],
+  "18177": [
+   "FARIDALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=027e00fd-6e15-48c6-b25e-f4052af6c691&title=",
+   "S",
+   "RFIFARID",
+   "JAMEELAHALHAWAJER"
+  ],
+  "18179": [
+   "ALREEMALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=a6e88922-9bce-44e8-b44d-c2703ad49ed8&title=ALREEM+AL+HAWAJER",
+   null,
+   "RFIFARID",
+   "GLORYANNAA"
+  ],
+  "18303": [
+   "JGERGESHAN",
+   "https://eahs.ae/horseDetails?horseId=0f5bd3f8-30b9-4edb-8b50-8f30d4904ff2&title=QARNASS+ALSULTAN",
+   "S",
+   "FUERTE",
+   "SHALWAALKHAIL"
+  ],
+  "18308": [
+   "TALEED",
+   "https://eahs.ae/horseDetails?horseId=b7b476a2-5de3-4068-9567-04bf647c17c9",
+   null,
+   "FAKHRALKHALEDIAH",
+   "BINTBADEAH"
+  ],
+  "18498": [
+   "AJAELDORADO",
+   "https://eahs.ae/horseDetails?horseId=73f62cd1-1a99-4a92-bc06-71a9be88f967&title=",
+   "S",
+   "AJMARDAN",
+   "AJAESTRELLA"
+  ],
+  "18603": [
+   "AJAFKAR",
+   "https://eahs.ae/horseDetails?horseId=31882d1f-b517-46ab-98a0-7bad2abd4a86",
+   "D",
+   "SHANGHAIEA",
+   "AJASYAD"
+  ],
+  "18629": [
+   "ERSWAYA",
+   "https://eahs.ae/horseDetails?horseId=eec9e732-8bfe-440f-9b1e-9c9b44e8a761",
+   "D",
+   "GALLARDOJ",
+   "SARAHBIBAYJC"
+  ],
+  "18683": [
+   "DNAYEL",
+   "https://eahs.ae/horseDetails?horseId=9529d078-9005-4665-88ae-f64686c456ca&title=MESHWAL+MAK",
+   "S",
+   "FAELRASHEEM",
+   "DNAWAL"
+  ],
+  "18800": [
+   "AJACARINA",
+   "https://eahs.ae/horseDetails?horseId=41019f44-9b7d-4e00-887b-38dd95f57ae4&title=AJ+SABRAN",
+   "D",
+   "WHJUSTICE",
+   "AJACZARINA"
+  ],
+  "18828": [
+   "DFANNANAH",
+   "https://eahs.ae/horseDetails?horseId=0ec6cace-9147-405a-8b0f-75a8ebe9328e&title=D+THAW",
+   "D",
+   "EXCALIBUREA",
+   "ELLEFLAMENCA"
+  ],
+  "19068": [
+   "EBRAMIR",
+   "https://eahs.ae/horseDetails?horseId=776c45ae-d038-4cc3-84a3-39c824be666f&title=FARID+AL+SAFWA",
+   "S",
+   "AJMANMONISCIONE",
+   "EBDEADIVA"
+  ],
+  "19095": [
+   "SAMAALABADLA",
+   "https://eahs.ae/horseDetails?horseId=5803ebab-c0d0-49e2-97fd-c520b6eba06a",
+   null,
+   "DMSHARY",
+   "IILUMINATE"
+  ],
+  "19156": [
+   "AJNABHAN",
+   "https://eahs.ae/horseDetails?horseId=5a82ba5f-84d8-4e30-a991-c75ec30e4778&title=",
+   "S",
+   "AJMARZAN",
+   "NASTYAOS"
+  ],
+  "19210": [
+   "AREEBALMOHAMADIA",
+   "https://eahs.ae/horseDetails?horseId=b23013ff-373a-4a2c-a97a-104c79cf6007&title=MK+BAREZ",
+   "D",
+   "BESSONCAROL",
+   "ABHAPALMA"
+  ],
+  "19439": [
+   "MAZYONATALBATEEN",
+   "https://eahs.ae/horseDetails?horseId=5470ae02-9a85-461c-92d2-74cd33efe360&title=",
+   "D",
+   "PERNAL",
+   "EVITAH"
+  ],
+  "19621": [
+   "ALARYAMAROOS",
+   "https://eahs.ae/horseDetails?horseId=1a6929b0-fcae-494f-86db-42108c5d663d&title=PANAREA+BY+PALAWAN",
+   null,
+   "AJMARZAN",
+   "ALARYAMALIYAH"
+  ],
+  "19667": [
+   "ESRAGHAD",
+   "https://eahs.ae/horseDetails?horseId=f2580354-5fb0-461c-ae10-6a3b70f16fc0",
+   null,
+   "DMSHARY",
+   "RAGHADALNASSER"
+  ],
+  "19974": [
+   "AJREDAN",
+   "https://eahs.ae/horseDetails?horseId=c99d5878-8a59-4c45-9d61-6165dc2974af&title=AJ+REDAN+%28AE%29",
+   null,
+   "DSERAJ",
+   "AJBRWAZ"
+  ],
+  "19992": [
+   "ARJUWANALBIDAYER",
+   "https://eahs.ae/horseDetails?horseId=3c0a6aec-87f9-48e4-8baf-1b45b35be5ff&title=",
+   "S",
+   "AJMARZAN",
+   "ALLEZANDRAALBIDAYER"
+  ],
+  "20111": [
+   "ALARYAMYARA",
+   "https://eahs.ae/horseDetails?horseId=ac45bee4-3244-4438-a50e-688f5d7ee146&title=AL+ARYAM+YARA",
+   null,
+   "AJMANMONISCIONE",
+   "ALARYAMALYABA"
+  ],
+  "20183": [
+   "AJAMANI",
+   "https://eahs.ae/horseDetails?horseId=9fccd023-78cc-4a1b-8814-808b157372e8&title=",
+   null,
+   "AJMARZAN",
+   "AJAANGELICA"
+  ],
+  "20572": [
+   "TAHIRAALWATHBA",
+   "https://eahs.ae/horseDetails?horseId=2f5bfa2c-5890-4cc9-b814-7c022738fbaf",
+   "D",
+   "TAHARDECANDELON",
+   "DJEZIKA"
+  ],
+  "20594": [
+   "SQWASIM",
+   "https://eahs.ae/horseDetails?horseId=9e64703c-67ea-434f-b291-955adc63bdf4",
+   "S",
+   "EXCALIBUREA",
+   "MYFAIRROSED"
+  ],
+  "20628": [
+   "SALYMAH",
+   "https://eahs.ae/horseDetails?horseId=12f1f289-ab68-4e76-bda8-56f450d8590f",
+   "D",
+   "KHIDAR",
+   "LIBANONAZADIKA"
+  ],
+  "20707": [
+   "GHADEERAM",
+   "https://eahs.ae/horseDetails?horseId=236db21b-c70a-4569-8367-6089242e9e77",
+   "D",
+   "AJMARDAN",
+   "GHAZALATALMOHAMADIA"
+  ],
+  "20739": [
+   "AJAESTRELLA",
+   "https://eahs.ae/horseDetails?horseId=73f62cd1-1a99-4a92-bc06-71a9be88f967&title=",
+   "D",
+   "WHJUSTICE",
+   "GESTARREJA"
+  ],
+  "20911": [
+   "SHAHEDALZOBAIR",
+   "https://eahs.ae/horseDetails?horseId=2da2054d-89bc-4494-ae8d-62e65ca6c642&title=M.O+SHAHED",
+   "S",
+   "EGAABALRAYYAN",
+   "DALEELAHALZOBAIR"
+  ],
+  "21023": [
+   "SEDRAHALSHAHANIA",
+   "https://eahs.ae/horseDetails?horseId=935b25ea-09bf-4ac5-ae0a-0f4f79efe4d2&title=",
+   null,
+   "PADRONSPSYCHE",
+   "GHAZALAALSHAHANIA"
+  ],
+  "21210": [
+   "PRINCEMUGHAIDER",
+   "https://eahs.ae/horseDetails?horseId=602b3589-4d86-4606-a600-51d8a9b2e33b&title=PRINCE+MUGHAIDER",
+   null,
+   "ESHARIR",
+   "SHEIKHASQ"
+  ],
+  "21242": [
+   "RAWABIALDAR",
+   "https://eahs.ae/horseDetails?horseId=3c0a6aec-87f9-48e4-8baf-1b45b35be5ff&title=",
+   "D",
+   "AWSSALHAWAJER",
+   "DRUBA"
+  ],
+  "21465": [
+   "BWSHAHEEN",
+   "https://eahs.ae/horseDetails?horseId=2fc1d407-43cd-4c20-b386-cab2beacdb49&title=BW+SHAHEEN",
+   null,
+   "FAELRASHEEM",
+   "DNAMAR"
+  ],
+  "21677": [
+   "ALARYAMHASHEEM",
+   "https://eahs.ae/horseDetails?horseId=713a473a-c3d5-495d-bcb1-0ee917b846dc",
+   "S",
+   "FAELRASHEEM",
+   "ALARYAMHAMRA"
+  ],
+  "21699": [
+   "SAMIALBAHYA",
+   "https://eahs.ae/horseDetails?horseId=df13fa91-96cb-484f-9dc2-5b882200515c&title=SAMI+AL+BAHYA+%28AE%29",
+   null,
+   "AJKAFU",
+   "AJSARAY"
+  ],
+  "21852": [
+   "MVAIMPERIALMIST",
+   "https://eahs.ae/horseDetails?horseId=d23bd7a1-767a-44a0-8a59-191b718b2ddb",
+   "D",
+   "IMPERIALMISTAAR",
+   "MVAHEAVENSGRACE"
+  ],
+  "22052": [
+   "FALAHALHAWAJER",
+   "https://eahs.ae/horseDetails?horseId=03763426-fdcd-484c-abe2-5913c3f2b955&title=NAJMAH+ALYASAT",
+   "S",
+   "ANEDALHAWAJER",
+   "MARAMIALHAWAJER"
+  ],
+  "22123": [
+   "MANARJUS",
+   "https://eahs.ae/horseDetails?horseId=776c45ae-d038-4cc3-84a3-39c824be666f&title=FARID+AL+SAFWA",
+   "D",
+   "EBRAMIR",
+   "RSMAYSA"
+  ],
+  "22324": [
+   "KAYSALBAIDAA",
+   "https://eahs.ae/horseDetails?horseId=61a06b79-1467-4514-81da-329c4113cee8",
+   "S",
+   "JAMILALRAYYAN",
+   "KAREEMAHSAQR"
+  ],
+  "22354": [
+   "BAKINDA",
+   "https://eahs.ae/horseDetails?horseId=3362e7de-a263-4d37-9d60-3337b28d8b50&title=B+A+KINDA",
+   null,
+   "SSASEEL",
+   "BAMAYALH"
+  ],
+  "22816": [
+   "SAFEERATALEZZ",
+   "https://eahs.ae/horseDetails?horseId=8a597ed0-2d38-4e1e-9e2c-2f3a9dcc26df&title=SAFEERAT+AL+E%27ZZ",
+   null,
+   "SAFEERALWADI",
+   "WCGORGEOUSGAZAL"
+  ],
+  "23017": [
+   "KANAMEER",
+   "https://eahs.ae/horseDetails?horseId=12f1f289-ab68-4e76-bda8-56f450d8590f",
+   null,
+   "SHANGHAIEA",
+   "AJNAZWA"
+  ],
+  "23076": [
+   "SAMEERAHALBAHYA",
+   "https://eahs.ae/horseDetails?horseId=0721f25f-d695-4fe5-8d86-ff8c69581a98",
+   "D",
+   "AJMAJDAN",
+   "AJSAMRAA"
+  ],
+  "23278": [
+   "ALARYAMBARJES",
+   "https://eahs.ae/horseDetails?horseId=d9d511aa-77ab-4e4d-9abe-a8dae7409ceb&title=MZ+AHWAAL",
+   "S",
+   "ALARYAMSARI",
+   "ALARYAMBALLORA"
+  ],
+  "23814": [
+   "RAKALJALEELA",
+   "https://eahs.ae/horseDetails?horseId=9f7c967c-999f-424e-b543-b01bca89d9d0&title=",
+   null,
+   "IBNFARID",
+   "WARDALADEYAT"
+  ],
+  "23898": [
+   "ALRNAJLAA",
+   "https://eahs.ae/horseDetails?horseId=1a0c5a0c-cccb-4004-a54a-4de5b23e7909",
+   null,
+   "MARAJJ",
+   "ROZAALZOBAIR"
+  ],
+  "23960": [
+   "ESWADHHA",
+   "https://eahs.ae/horseDetails?horseId=31882d1f-b517-46ab-98a0-7bad2abd4a86",
+   null,
+   "ESPRINCE",
+   "AJAFKAR"
+  ],
+  "23967": [
+   "BAHERALWAAB",
+   "https://eahs.ae/horseDetails?horseId=bf4be25b-3d07-4c62-99a7-e5f6426ec944",
+   "S",
+   "NASSERALRAYYAN",
+   "AMAALALWAAB"
+  ],
+  "24128": [
+   "HANEENALSHIRAA",
+   "https://eahs.ae/horseDetails?horseId=0f82e618-8991-46da-836c-de4df637a2f3",
+   "D",
+   "JAMILALRAYYAN",
+   "TAMARAISMAIL"
+  ],
+  "24305": [
+   "MUSHIRAALBIDAYER",
+   "https://eahs.ae/horseDetails?horseId=61a06b79-1467-4514-81da-329c4113cee8",
+   "D",
+   "KAYSALBAIDAA",
+   "MUNTAHAALBIDAYER"
+  ],
+  "24588": [
+   "HARGAH",
+   "https://eahs.ae/horseDetails?horseId=73f2a8b0-5d46-489e-a027-212aa9971712",
+   null,
+   "DMSHARY",
+   "BOUROUZ"
+  ],
+  "25039": [
+   "ELLENARCISSE",
+   "https://eahs.ae/horseDetails?horseId=6e983f22-3287-49be-98a5-8e936a8daa52",
+   "S",
+   "AJMANMONISCIONE",
+   "ALLAMARAMA"
+  ],
+  "25178": [
+   "MMUNTHER",
+   "https://eahs.ae/horseDetails?horseId=8783732c-eff1-4610-9886-34450a0a0d64",
+   "S",
+   "EXXALT",
+   "DHAIALSAKAB"
+  ],
+  "25243": [
+   "DSHAHEEN",
+   "https://eahs.ae/horseDetails?horseId=9ca70fb9-406e-4d78-9f54-0a7e3b31215a&title=SAYAF+AL+HAWAJER",
+   "S",
+   "EXCALIBUREA",
+   "DSHIHANAH"
+  ],
+  "25337": [
+   "EXXALT",
+   "https://eahs.ae/horseDetails?horseId=2d7f97a0-6dfd-4ce1-8607-a153cd3eaaa5",
+   "S",
+   "EXCALIBUREA",
+   "VESPERRA"
+  ],
+  "25962": [
+   "KATELYNNUMM",
+   "https://eahs.ae/horseDetails?horseId=4082d0e8-0654-4a65-95d3-c27bc1f7b4c8",
+   null,
+   "SMAMAGICONE",
+   "KAATK"
+  ],
+  "26661": [
+   "PSEALRAKHAN",
+   "https://eahs.ae/horseDetails?horseId=0f82e618-8991-46da-836c-de4df637a2f3",
+   "S",
+   "ROYALCOLOURS",
+   "PSEMISTREZ"
+  ]
+ },
+ "direct": {
+  "15439": [
+   "https://eahs.ae/horseDetails?horseId=11c93ba3-8ca9-4bed-8143-d6f9cf116643&title=DANAT+AL+ARAB",
+   [
+    "DANATALARAB",
+    "AJBARZAN",
+    "FADJOUMANAH",
+    "VERVALDEE",
+    "PAPRYMETYMESLEGACY",
+    "GHAZWANALNASSER",
+    "DAISHA",
+    "VERSACE",
+    "GIAVANNA",
+    "TFPSYMREEKHE",
+    "MISSPRYMETYME",
+    "GAZALALSHAQAB",
+    "FTOONALSHAQAB",
+    "KASSAN",
+    "DOYLA",
+    "FAMEVF",
+    "PRECIOUSASGOLD",
+    "NVBEAUBEY",
+    "PRECIOUSASGOLD",
+    "PSYMADRE",
+    "LAPPESMREEKHIE",
+    "PADRONSPSYCHE",
+    "ETERNELSTAR",
+    "ANAZAELFARID",
+    "KAJORA",
+    "ALADEEDALSHAQAB",
+    "MALVINA",
+    "ARCCUS",
+    "KARENA",
+    "BRAHIMBANOE",
+    "LDOYNA"
+   ]
+  ],
+  "23017": [
+   "https://eahs.ae/horseDetails?horseId=12f1f289-ab68-4e76-bda8-56f450d8590f",
+   [
+    "KANAMEER",
+    "SHANGHAIEA",
+    "AJNAZWA",
+    "WHJUSTICE",
+    "SALYMAH",
+    "ALAYALAA",
+    "NOWARATALKHALEDIAH",
+    "MAGNUMPSYCHE",
+    "VONASHERRENEA",
+    "KHIDAR",
+    "LIBANONAZADIKA",
+    "ALAYAD",
+    "THEVISIONHG",
+    "MARWANALSHAQAB",
+    "MYSAA",
+    "PADRONSPSYCHE",
+    "AFANCYMIRACLE",
+    "ELSHERMANN",
+    "RENEA",
+    "ANSATASINAN",
+    "ELIZJA",
+    "OMELAZADIK",
+    "WARANDESSHAKLANA",
+    "MOHEEB",
+    "ALMAMUNAH",
+    "THEEDESPERADO",
+    "BELLESTAAR",
+    "GAZALALSHAQAB",
+    "LITTLELIZAFAME",
+    "PADRONSPSYCHE",
+    "LUVKONNECTION"
+   ]
+  ],
+  "27486": [
+   "https://eahs.ae/horseDetails?horseId=24c2f404-9093-4429-9a30-4fc5974ffffa&title=AF+TALQAA",
+   [
+    "AFTALQAA",
+    "AFALWATAN",
+    "SABAQATMUSCAT",
+    "MARTINALMAURY",
+    "ALHANOUF",
+    "GLUBBPACHA",
+    "DAHIAH",
+    "BAKARA",
+    "MANAGHI",
+    "OA",
+    "OA",
+    "KESBEROY",
+    "FIFINEAPPAPALOU",
+    "DANZINON",
+    "KARREEMA",
+    "BAROUDIII",
+    "NEVADAII",
+    "SAINTLAURENT",
+    "MANDRAGORE",
+    "OA",
+    "OA",
+    "OA",
+    "OA",
+    "SAINTLAURENT",
+    "KEIBA",
+    "MANGANATE",
+    "DJOURANTA",
+    "NUITSSTGEORGES",
+    "DANZINA",
+    "DJENDEL",
+    "KALILA"
+   ]
+  ]
+ },
+ "links": {
+  "ANC-00343": "https://eahs.ae/horseDetails?horseId=fb49b584-ca69-4d74-b6ec-28364ba2d28e&title=D+SAA%27ED"
+ },
+ "birth": {
+  "ANC-00039": [
+   "AHR",
+   "528133",
+   "1995",
+   "https://www.victoriacrossfarm.com/uploads/1/5/1/9/15197316/gazali_vc.pdf#page=1"
+  ],
+  "ANC-00048": [
+   "AHR",
+   "418979",
+   "1988",
+   "https://assets.website-files.com/5ff935b9810b17a2b11dba11/6137fbdcde8b4925aa18433a_Padrons%20Pysche.pdf"
+  ]
+ },
+ "aliases": {
+  "ANC-04333": [
+   "ANC-00406",
+   "https://www.royalarabians.com/excalibur-ea"
+  ],
+  "ANC-01172": [
+   "ANC-03956",
+   "https://www.tuttoarabi.com/articoli/special/Arabian%20Mares%20book%20vol.%20II%20-%20the%20vision%20HG.pdf#page=32"
+  ],
+  "ANC-01521": [
+   "ANC-04151",
+   "https://eahs.ae/horseDetails?horseId=26ab390c-04fc-413d-86fa-5b39d7cae46d&title=JJ+SALINA"
+  ],
+  "ANC-01680": [
+   "ANC-03908",
+   "https://doczz.net/doc/2907722/registered-horses"
+  ],
+  "ANC-01705": [
+   "ANC-03929",
+   "https://dev.arabianessence.tv/horses/d-tabarak-nbsp/102088/"
+  ],
+  "ANC-01855": [
+   "ANC-04078",
+   "https://www.rjef.org/EchoBusV3.0/SystemAssets/PDF/studbook%20Volume%209.pdf#page=93"
+  ],
+  "ANC-01887": [
+   "ANC-03977",
+   "https://www.arabianessence.tv/horses/tehama-na-sidaqa/203/"
+  ],
+  "ANC-01902": [
+   "ANC-03917",
+   "https://www.ecaho.org/search?q=AJDAH&tab=dams"
+  ],
+  "ANC-01906": [
+   "ANC-04005",
+   "https://ahdb.eu/public/horse/Al%2BAmrya"
+  ],
+  "ANC-01928": [
+   "ANC-03925",
+   "https://anicahorse.org/wp-content/uploads/ANICA-StudBook-Volume-XIV-Birth-year-1991-2013-N.IT-17.501-19.000.pdf#page=50"
+  ],
+  "ANC-01979": [
+   "ANC-04073",
+   "https://www.mulawaarabians.com.au/mare-families/mulawa-kara-mia-mi"
+  ],
+  "ANC-03239": [
+   "ANC-04075",
+   "https://anicahorse.org/frontend/cavallo/55800"
+  ],
+  "ANC-03695": [
+   "ANC-06078",
+   "https://kaahc.gov.sa/sites/default/files/2023-11/VOL.%2051.pdf#page=30"
+  ],
+  "ANC-04025": [
+   "ANC-05244",
+   "https://storage.googleapis.com/bkt-qrec-qa-dev-web-mob-app/Stub-books/PDF/QASB-Studbook-Vol-7-Web.pdf#page=187"
+  ],
+  "ANC-04033": [
+   "ANC-04560",
+   "https://anicahorse.org/wp-content/uploads/ANICA-StudBook-Volume-XVI-Birth-year-1995-2016-N.IT-20.501-22.000.pdf#page=142"
+  ],
+  "ANC-05132": [
+   "ANC-05260",
+   "https://storage.googleapis.com/bkt-qrec-qa-dev-web-mob-app/Stub-books/PDF/Qatar-Studbook-Vol-5.pdf#page=180"
+  ],
+  "ANC-05325": [
+   "ANC-05454",
+   "https://anicahorse.org/wp-content/uploads/ANICA-StudBook-Volume-X-Birth-year-1983-2008-N.It-11.501-13.000.pdf#page=57"
+  ]
+ }
+}

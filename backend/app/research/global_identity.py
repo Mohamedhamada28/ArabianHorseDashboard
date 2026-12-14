@@ -97,6 +97,11 @@ class IdentityIndex:
                            conflict=self.conflicts.get(u, ""))
         self.pair = lru_cache(maxsize=8192)(self._pair)
 
+    def direct(self, sire, dam):
+        roots=getattr(self,"root_links",{})
+        return {h:roots[h] for h,other in ((sire,dam),(dam,sire))
+                if h in roots and roots[h] in self.data.graphs[other]}
+
     def _pair(self, sire, dam):
         d = self.data
         shared = d.graphs[sire].keys() & d.graphs[dam].keys()
@@ -105,6 +110,10 @@ class IdentityIndex:
                         kinship=None, additive=None, shared=[], paths=[])
         if {sire, dam} & self.blocked:
             return unavailable("Duplicate or ambiguous registration requires review.")
+        for v,u in getattr(self,"split_origins",{}).items():
+            if ((v in d.graphs[sire] and u in d.graphs[dam]) or
+                    (v in d.graphs[dam] and u in d.graphs[sire])):
+                return unavailable("Ambiguous occurrence in split family "+u)
         disputed = sorted(u for u in shared if (sire,u) not in self.mapping or (dam,u) not in self.mapping)
         if disputed:
             return unavailable("Unresolved global identities: " + ", ".join(disputed))
@@ -116,15 +125,27 @@ class IdentityIndex:
             left, right = (self.documented.get((root,u)) for root in (sire,dam))
             if left and right and left != right:
                 return unavailable("Conflicting documentary keys for "+u)
+        direct=self.direct(sire,dam)
+        for h,u in direct.items():
+            other=dam if h==sire else sire
+            basis=self.documented.get((other,u))
+            if not basis:
+                return unavailable("Potential direct ancestor without occurrence evidence: "+u)
+            links[u]=dict(basis=basis,source=None)
         keys = {u: "documented:"+link["basis"]+":"+u for u,link in links.items() if link["basis"]}
         result = conditional_coi(sire, dam, d.graphs, d.slots, d.reference, d.reviews,
-                                 documentary_keys=keys)
+                                 documentary_keys=keys,root_links=direct)
         if result.get("coi") is None:
             return unavailable(result["reason"])
         documented = [u for u,link in links.items() if link["basis"]]
-        return dict(result, status="Conditional", shared=result["matched_ids"],
+        complete = bool(documented) and set(documented)==set(result["matched_ids"])
+        for u in documented:
+            sources = getattr(self,"sources",{}).get(u)
+            if sources:
+                links[u]["source"]=sources[0]
+        return dict(result, identity_scope="Documented" if complete else "Provisional", status="Conditional", shared=result["matched_ids"],
                     identity_evidence=links, documented_ids=documented,
-                    assumptions="Matching records use registry numbers or supported parent pairs where available. "
+                    assumptions="Documented matches within four generations. Unknown founders assumed unrelated and non-inbred." if complete else "Matching records use registry numbers or supported parent pairs where available. "
                     "Other shared IDs assume compatible names and pedigree roles. "
                     "Unrecorded founders are assumed unrelated and non-inbred.")
 

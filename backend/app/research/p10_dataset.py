@@ -1,4 +1,4 @@
-"""Pinned P10 read model. Local pedigree identities never escape their root namespace."""
+"""Pinned P10 read model. Scoped trees with a documentary identity overlay."""
 
 from collections import Counter, defaultdict
 
@@ -144,6 +144,8 @@ class P10Dataset(Dataset):
         self.identities = IdentityIndex(self)
         from app.research.ancestor_evidence import enrich
         enrich(self.identities, rows("P7_Applied_Patches"))
+        from app.research.canonical import install
+        install(self, rows)
 
     def horse(self, hid):
         if hid not in self.horses:
@@ -160,7 +162,7 @@ class P10Dataset(Dataset):
             "registry": r["Registry"],
             "source": r["Registry"],
             "evidence": "REAL RECORD",
-            "verification": r["Analysis_Status"],
+            "verification": self.reference[hid]["Status"],
         }
 
     def graph(self, hid):
@@ -170,7 +172,7 @@ class P10Dataset(Dataset):
         r = self.reference[hid]
         base = {
             "reference": r["COI_Value"],
-            "reference_status": r["Status"],
+            "reference_status": r.get("archive_status",r["Status"]),
             "completeness": r["Pedigree_Completeness"],
             "assumptions": r["Caution"],
             "coi": None,
@@ -183,6 +185,9 @@ class P10Dataset(Dataset):
 
     def identity_scenario(self, sire, dam):
         from app.research.identity_scenario import conditional_coi
+        pair=self.identities.pair(sire,dam)
+        if pair.get("identity_scope")=="Documented" or self.identities.direct(sire,dam):
+            return pair
         return conditional_coi(sire, dam, self.graphs, self.slots, self.reference, self.reviews)
 
     def prospective(self, sire, dam):

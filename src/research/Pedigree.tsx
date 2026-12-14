@@ -306,7 +306,7 @@ function Graph({ data }: { data: Profile }) {
           </b>
           <p>
             {[
-              chosen.source_id,
+              chosen.source_id, chosen.canonical_id, chosen.identity_basis,
               chosen.registration,
               chosen.verification,
               chosen.edge,
