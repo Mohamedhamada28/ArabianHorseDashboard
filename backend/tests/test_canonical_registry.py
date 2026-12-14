@@ -59,6 +59,7 @@ def test_installed_release():
 
 
 def check_release(d):
+    check_evidence_release(d.identities)
     idx=d.identities
     assert idx.stats['groups']==6031 and len(idx.decisions)==391
     assert all(r["reason"] and r["disposition"] for r in idx.decisions)
@@ -76,3 +77,30 @@ def check_release(d):
         assert result["tabular"]==pytest.approx(expected)
         assert result["kinship"]==pytest.approx(expected)
     assert set(idx.pair("AHF-00004","AHF-00002")["documented_ids"])=={"ANC-00039","ANC-00048"}
+
+
+def test_evidence_family_boundaries():
+    from app.research.canonical import ANCHORS, SPLITS
+    assert set(ANCHORS) == {"ANC-01465", "ANC-02568", "ANC-04300"}
+    assert not {"ANC-01078", "ANC-01903"} & SPLITS.keys()
+    for uid, (child, reference, note) in ANCHORS.items():
+        assert compact(child) == child
+        assert reference.startswith("https://") and note
+        assert len(SPLITS[uid]) == 1
+        assert SPLITS[uid][0][-1] != reference
+
+
+def check_evidence_release(idx):
+    expected = {
+        "ANC-01465": {920, 1128, 1241, 1305, 1380},
+        "ANC-02568": {1202},
+        "ANC-04300": {888, 1061, 1163, 1344},
+    }
+    for uid, roots in expected.items():
+        assert idx.records[uid]["canonical"] is None
+        assert {h for h, u in idx.documented if u == uid + "@1"} == {
+            f"AHF-{n:05d}" for n in roots
+        }
+    assert idx.stats["dispositions"]["Unresolved"] == 263
+    assert idx.stats["parent_corrections"] == 110
+    assert idx.records["ANC-04300@1"]["registration"] == "E 599"
