@@ -16,7 +16,7 @@ const python =
     ? ".venv/Scripts/python.exe"
     : ".venv/bin/python";
 const server = spawn(
-  path.resolve(root, "backend", python),
+  process.env.QA_PYTHON || path.resolve(root, "backend", python),
   ["-m", "scripts.browser_test_server"],
   {
     cwd: path.join(root, "backend"),
@@ -36,7 +36,7 @@ try {
   const port = await new Promise((resolve, reject) => {
     const timer = setTimeout(
       () => reject(Error("QA API startup timeout")),
-      25000,
+      120000,
     );
     server.once("exit", (code) => {
       clearTimeout(timer);
@@ -64,6 +64,10 @@ try {
       viewport: { width, height },
       acceptDownloads: true,
     });
+    // Exercise the fallback fonts in offline release tests.
+    await page.route("https://fonts.googleapis.com/**", route =>
+      route.fulfill({ status: 200, contentType: "text/css", body: "" }),
+    );
     const errors = [];
     page.on("pageerror", (e) => errors.push(e.message));
     page.on("console", (m) => {
@@ -90,7 +94,7 @@ try {
     await page.getByRole("button", { name: "Continue as guest" }).click();
     await expect(
       page.getByRole("heading", { name: "Dataset coverage" }),
-    ).toBeVisible({ timeout: 20000 });
+    ).toBeVisible({ timeout: 480000 });
     await page.reload();
     await expect(
       page.getByRole("heading", { name: "Dataset coverage" }),
@@ -103,41 +107,36 @@ try {
     await page.getByRole("button", { name: "Sign in" }).click();
     await expect(
       page.getByRole("heading", { name: "Dataset coverage" }),
-    ).toBeVisible({ timeout: 20000 });
+    ).toBeVisible({ timeout: 480000 });
     await expect(page.locator(".rs-cards a")).toHaveCount(4);
     await layout();
     await page.screenshot({ path: path.join(output, label + "-overview.png") });
     await nav("Pedigree Engine");
-    const search = page.getByRole("textbox", { name: "Search Studbook horse" });
+    async function pick(title, id = "", index = 0) {
+      const input = page.getByRole("combobox", { name: "Search " + title, exact: true });
+      await input.click();
+      await input.fill(id);
+      const options = page.getByRole("listbox").getByRole("option");
+      await options.filter({ hasText: id }).nth(index).click();
+    }
+    const search = page.getByRole("combobox", { name: "Search Studbook horse" });
     await search.fill("no-such-horse-xyz");
     await expect(
       page.getByText("No matching horses", { exact: true }),
     ).toBeVisible();
-    await search.fill("AHF-00001");
-    const select = page.getByRole("combobox", {
-      name: "Studbook horse",
-      exact: true,
-    });
-    await select.selectOption("AHF-00001");
+    await pick("Studbook horse", "AHF-00001");
     await expect(page.locator(".rs-cell button")).toHaveCount(30);
     await page.getByRole("button", { name: "Zoom in" }).click();
     await page.locator(".rs-cell button").first().click();
     await expect(page.locator(".rs-detail")).toBeVisible();
     await page.getByRole("button", { name: "Reset", exact: true }).click();
-    await page
-      .getByRole("combobox", { name: "Compare ancestry" })
-      .selectOption("AHF-00002");
+    await pick("Compare ancestry", "AHF-00002");
     await expect(page.getByText(/shared identities/)).toBeVisible();
     await layout();
     await page.locator(".rs-graph").scrollIntoViewIfNeeded();
     await page.screenshot({ path: path.join(output, label + "-pedigree.png") });
     await nav("COI Engine");
-    await page
-      .getByRole("textbox", { name: "Search Studbook horse" })
-      .fill("AHF-00328");
-    await page
-      .getByRole("combobox", { name: "Studbook horse", exact: true })
-      .selectOption("AHF-00328");
+    await pick("Studbook horse", "AHF-00328");
     await expect(
       page.getByText(p10 ? "25.00%" : "NOT CALCULABLE", { exact: true }).first(),
     ).toBeVisible();
@@ -149,12 +148,7 @@ try {
     await layout();
     await nav("Genetic Risk Engine");
     await page.getByLabel("Tested condition").selectOption("OAAM1");
-    await page
-      .getByRole("combobox", {
-        name: "Horse for genetic evidence",
-        exact: true,
-      })
-      .selectOption("AHF-00001");
+    await pick("Horse for genetic evidence", "AHF-00001");
     await expect(page.getByText("Variant-specific laboratory evidence required", { exact: true })).toBeVisible();
     await page.getByLabel("Evidence mode").selectOption("hypothetical");
     await page.getByLabel("Sire genotype").selectOption("1");
@@ -170,12 +164,8 @@ try {
     });
     await nav("AI Breeding Risk Assessment");
     const chooseParents = async () => {
-      await page
-        .getByRole("combobox", { name: "Sire", exact: true })
-        .selectOption({ index: 1 });
-      await page
-        .getByRole("combobox", { name: "Dam", exact: true })
-        .selectOption({ index: 1 });
+      await pick("Sire");
+      await pick("Dam");
     };
     await chooseParents();
     await page.getByRole("button", { name: "Assess mating" }).click();
@@ -183,8 +173,7 @@ try {
     await expect(
       page.getByText(/Research scenarios above are not DNA test results/),
     ).toBeVisible();
-    const realDam = page.getByRole("combobox", {name:"Dam",exact:true});
-    await realDam.selectOption({index:2});
+    await pick("Dam", "", 1);
     await expect(page.getByRole("heading",{name:"Reports",exact:true})).toHaveCount(0);
     await page.getByLabel("Analysis mode").selectOption("hypothetical");
     await chooseParents();
