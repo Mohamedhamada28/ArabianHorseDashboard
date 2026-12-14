@@ -20,13 +20,17 @@ def digest(u):
     return int(sha256(('horse-blind-v1/' + u).encode()).hexdigest(), 16)
 
 
-def extract(raw, horses):
+def extract(raw, horses, *, source_only=False):
     rows = {}
     for r in raw:
         h, _, name, _, _, u, pos, reg, status, source = r[:10]
         if not u or not pos or not name or r[14] != 'ORIGINAL_SOURCE_UNMODIFIED':
             continue
-        official = str(status).startswith('Verified - EAHS') and str(source).startswith('https://eahs.ae/')
+        # The historical replay preserves the old filter. Final validation uses
+        # only the raw registration and source namespace, ignoring status.
+        official = str(source).startswith('https://eahs.ae/') and (
+            source_only or str(status).startswith('Verified - EAHS')
+        )
         num = str(reg).strip()
         rows[h, pos] = u, name, num if official and re.fullmatch('[0-9]+', num) else '', official
     by, reg_ids, subjects = (defaultdict(set) for _ in range(3))
