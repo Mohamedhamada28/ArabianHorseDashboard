@@ -60,6 +60,7 @@ export type Profile = {
   total: number;
 };
 export type Summary = {
+  identity_evaluation?: Record<string,number>;
   release?: string;
   statistics?: Record<string,number|Record<string,number>>;
   counts: Record<string, number>;
@@ -122,6 +123,7 @@ export type Assessment = {
     kinship: number | null;
     additive: number | null;
     shared: string[];
+    identity_evidence?: Record<string,{basis:string|null;source:string|null}>;
     identity_candidates?: IdentityCandidate[];
     identity_scenario?: {status: string; reason?: string; assumptions: string; coi?: number; tabular?: number; kinship?: number; additive?: number; matched_ids?: string[]; review_ids?: string[]; path_count?: number};
     completeness: (number | null)[];

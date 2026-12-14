@@ -52,6 +52,7 @@ def summary():
         "filename": getattr(d, "filename", FILENAME),
         "version": getattr(d, "version", VERSION),
         "counts": d.counts,
+        "identity_evaluation": getattr(getattr(d,"identities",None),"evaluation",{}),
         "clinical": len(d.clinical),
         "statistics": getattr(d, "statistics", {}),
         "verified_genotypes": sum(x != "UNKNOWN" for x in d.clinical.values()),
@@ -398,6 +399,7 @@ def partners(
                 individual_coi=ref["COI_Value"],
                 offspring_coi=result["coi"],
                 pair_status=result["status"],
+                documented_count=len(result.get("documented_ids",[])),
                 clinical_count=sum(d.clinical.get((hid,c)) in {"CLEAR","CARRIER","AFFECTED"} for c in CONDITIONS),
                 reported_count=sum(x.get("Scenario_Type") == "FORWARD_FIXED_REPORT_SCENARIO"
                                    for x in getattr(d, "scenarios", {}).get(hid, {}).values()),

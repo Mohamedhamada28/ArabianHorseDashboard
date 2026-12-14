@@ -142,6 +142,8 @@ class P10Dataset(Dataset):
 
         from app.research.global_identity import IdentityIndex
         self.identities = IdentityIndex(self)
+        from app.research.ancestor_evidence import enrich
+        enrich(self.identities, rows("P7_Applied_Patches"))
 
     def horse(self, hid):
         if hid not in self.horses:

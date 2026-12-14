@@ -317,7 +317,7 @@ function Graph({ data }: { data: Profile }) {
           </p>
           {chosen.issues.map((i, k) => (
             <p key={k}>
-              {i.Issue_Type} · {i.Evidence}
+              {i.Issue ?? i.Issue_Type} · {i.Final_disposition ?? i.Evidence}
             </p>
           ))}
           <small>{chosen.source}</small>
@@ -358,7 +358,7 @@ function Reviews() {
                     <th>{r.Entity_ID}</th>
                     <td>{r.Issue ?? r.Issue_Type}</td>
                     <td>{r.Final_disposition ?? r.Decision}</td>
-                    <td>{r.conflict || r.Evidence} · {r.scope} {tr("trees")} · kNN {r.anomaly ?? "—"}</td>
+                    <td>{r.conflict || r.Evidence || r.Status} · {r.scope} {tr("trees")} · kNN {r.anomaly ?? "—"}</td>
                   </tr>
                 ))}
               </tbody>
@@ -431,7 +431,7 @@ export function HorseStudy({ coi = false }: { coi?: boolean }) {
           {coi ? (
             <><Coefficient value={data.individual} />
             {data.explanation && <details><summary>{tr("Scientific explanation")}</summary><p>{data.explanation[uiLanguage()]}</p></details>}
-            {data.cross_root_status && <p>{tr("Insufficient data for cross-horse identity matching.")}</p>}
+            
             {data.genetic_scenarios && Object.keys(data.genetic_scenarios).length>0 && <section className="rs-panel"><h2>{tr("Inherited variant scenarios")}</h2>{Object.entries(data.genetic_scenarios).map(([code,r])=><p key={code}><b>{code}</b> · {recordStatus(r.Scenario_Type, "Research assumptions required")} {tr("· Clear")} {percent(r.P_Clear, "Parental distributions required")} {tr("· Carrier")} {percent(r.P_Carrier, "Parental distributions required")} {tr("· Affected")} {percent(r.P_Affected, "Parental distributions required")} {tr("· Founder q")} {Number.isFinite(r.Founder_q) ? r.Founder_q.toPrecision(3) : "Prior assumption required"} · {clinicalEvidenceLabel(data.clinical[code as keyof typeof data.clinical])}</p>)}</section>}
             </>
           ) : (

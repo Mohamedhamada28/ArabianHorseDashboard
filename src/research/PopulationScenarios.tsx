@@ -1,5 +1,5 @@
 import {displayPercent} from "./preferences";
-import { tr } from "./locale";
+import { tr, uiLanguage } from "./locale";
 import { codes, type Assessment, type ResearchScenario } from "./data";
 import { clinicalEvidenceLabel } from "./evidenceLabels";
 
@@ -49,11 +49,13 @@ export function PopulationScenarios({ assessment }: { assessment: Assessment }) 
 }
 
 export function IdentityCandidates({ assessment }: { assessment: Assessment }) {
+  const ar = uiLanguage()==="ar";
   const candidates = assessment.pedigree.identity_candidates;
   if (!candidates?.length) return null;
   return <details className="rs-identity-review">
-    <summary>{candidates.length} {tr("possible shared ancestor IDs — review required")}</summary>
-    <p>{tr("These are repeated workbook IDs, not approved cross-root identities. They are never treated as verified identities; only the explicitly requested conditional COI scenario may assume a match.")}</p>
-    {candidates.map(c => <p key={c.candidate_id}><b>{c.names.join(" / ") || c.candidate_id}</b> · {c.candidate_id}<br/><small>{tr("Sire positions:")} {c.sire_positions.join(", ")} {tr("· Dam positions:")} {c.dam_positions.join(", ")}</small></p>)}
+    <summary>{candidates.length} {ar?"هويات مشتركة محتملة":"potential shared identities"}</summary>
+    <p>{ar?"نميّز بين المطابقة المدعومة بمستندات والتطابق المشروط للمعرّف والاسم. لا يثبت مصدر الأبوين كل ظهور في الشجرة.":"Documented matches and conditional ID matches are shown separately. A source for parentage cannot establish every occurrence."}</p>
+    {candidates.map(c => <p key={c.candidate_id}><b>{c.names.join(" / ") || c.candidate_id}</b> · {c.candidate_id} · {assessment.pedigree.identity_evidence?.[c.candidate_id]?.basis ?? (ar?"بلا إثبات مستقل":"No independent match")}
+      {assessment.pedigree.identity_evidence?.[c.candidate_id]?.source && <a target="_blank" rel="noreferrer" href={assessment.pedigree.identity_evidence[c.candidate_id].source!}> ↗ {ar?"مصدر النسب":"Parentage source"}</a>}<br/><small>{tr("Sire positions:")} {c.sire_positions.join(", ")} {tr("· Dam positions:")} {c.dam_positions.join(", ")}</small></p>)}
   </details>;
 }

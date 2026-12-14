@@ -571,3 +571,23 @@ html[dir="rtl"] .rs-shell :is(th,td,label) { text-align:start; }
 .rs-main .rs-split{flex-wrap:wrap;gap:8px}
 }
 @media(max-width:560px){.registry-bar .registry-location{order:3;flex-basis:100%}.rs-main .rs-selectors,.rs-main .rs-stats{grid-template-columns:minmax(0,1fr)}.rs-main input{font-size:16px}}
+
+.audit-panel{margin-block:1rem;overflow-wrap:anywhere}
+.audit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:12px}
+.audit-grid>div{border:1px solid var(--line);border-inline-start:3px solid #bc9349;border-radius:10px;padding:1rem}
+.audit-grid h3{margin:.45rem 0}
+@media(max-width:1000px){
+.rs-main>.registry-bar{height:auto;min-height:64px;padding-block:8px;flex-wrap:wrap}
+.rs-shell .rs-sidebar.open{top:0;height:100dvh;overflow-y:auto;z-index:90}
+.rs-main .rs-content :is(h1,h2,h3,.rs-coi-number){white-space:normal;line-height:1.35;height:auto;overflow-wrap:anywhere}
+.rs-content :is(.rs-panel,.rs-selectors,.rs-split,.rs-selector,.rs-search,.rs-stats>*){min-width:0;max-width:100%}
+.rs-main .rs-scroll{max-width:100%;overflow-x:auto}
+.rs-main .rs-panel :is(p,small,button,summary){overflow-wrap:anywhere;white-space:normal;height:auto}
+}
+@media(max-width:560px){
+.rs-main>.registry-bar .registry-location{display:none}
+.rs-main>.registry-bar .registry-actions{gap:4px}
+.rs-main .rs-panel{padding:12px}
+.rs-main .rs-panel .rs-search input{font-size:16px;min-width:0}
+.rs-main .rs-panel .rs-coi-number{font-size:clamp(1.2rem,6vw,1.8rem)}
+}

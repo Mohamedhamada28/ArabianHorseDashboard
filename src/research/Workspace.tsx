@@ -1,3 +1,4 @@
+import { AuditPanel } from "./AuditPanel";
 import { HorseManagement } from "./HorseExplorer";
 import { MyStable } from "./MyStable";
 import { Account } from "./Account";
@@ -55,7 +56,7 @@ const modules = [
     id: "assessment",
     name: "AI Breeding Risk Assessment",
     icon: ChartNoAxesCombined,
-    desc: "Assess a pairing with the research screening rules and Random Forest.",
+    desc: "Review parental kinship, offspring COI and disease evidence. Random Forest is limited to historical simulation.",
   },
 ];
 const tools = [...modules,{id:"management",name:"Horse Management",icon:SearchIcon,desc:"Browse horse profiles"},{id:"stable",name:"My Stable",icon:BookOpen,desc:"Saved horses"},{id:"partners",name:"Partner discovery",icon:SearchIcon,desc:"Compare potential partners by available evidence."}];
@@ -63,7 +64,7 @@ const arabicDescriptions: Record<string,string> = {
   pedigree: "تتبّع النسب عبر أربعة أجيال وقارن الأسلاف المشتركة.",
   coi: "استعرض مسارات رايت واحسب معامل القرابة بين الأبوين.",
   genetics: "استكشف أربعة متغيرات وراثية وحاكِ انتقالها إلى النسل.",
-  assessment: "قيّم التزاوج وفق قواعد البحث واستعرض نتائج نموذج الغابة العشوائية في المحاكاة.",
+  assessment: "راجع القرابة ومعامل النسل وأدلة الأمراض. الغابة العشوائية مخصصة للمحاكاة التاريخية فقط.",
 };
 const arabicNames:Record<string,string>={management:"إدارة الخيول",stable:"إسطبلي",overview:"نظرة عامة",pedigree:"شجرة النسب",coi:"معامل زواج الأقارب",genetics:"الأمراض الوراثية",assessment:"تقييم التزاوج",partners:"مقارنة شركاء التزاوج"};
 function currentPage(superAdmin: boolean) {
@@ -189,14 +190,15 @@ function Shell({ user, exit }: { user: ApiUser; exit: () => void }) {
                       </div>
                     ))}
                   </div>
+                  {data.identity_evaluation?.reviewed ? <AuditPanel m={data.identity_evaluation} ar={ar}/> : null}
                   {data.statistics && <details><summary>{tr("Evidence coverage and registry distribution")}</summary>{Object.entries(data.statistics).map(([k,v])=><section key={k}><h3>{k.replaceAll("_"," ")}</h3>{typeof v==="number"?v.toFixed(digits)+"%":Object.entries(v).map(([name,n])=><p key={name}>{recordStatus(name, "Evidence not recorded")} · {n.toLocaleString()}</p>)}</section>)}</details>}
                   <details>
                     <summary>{tr("Workbook provenance & open evidence")}</summary>
                     <p>{data.filename}</p>
                     <small>SHA-256 {data.version}</small>
                     <p>
-                      {data.counts.Review_Queue ?? data.counts.P1_Review_Queue} {tr("ancestry review entries. Individual COI withheld for")}{" "}
-                      {data.disputed_horses.join(", ")}{tr(". Mating records under review include")} {data.issues.join(", ")}.
+                      {data.counts.Review_Disposition ?? data.counts.Review_Queue ?? data.counts.P1_Review_Queue} {tr("ancestry review entries. Individual COI withheld for")}{" "}
+                      {data.disputed_horses.join(", ")}{data.issues.length>0 && <>{tr(". Mating records under review include")} {data.issues.join(", ")}</>}.
                     </p>
                     <details>
                       <summary>{tr("Disputed mating records")}</summary>

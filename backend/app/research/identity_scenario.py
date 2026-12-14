@@ -16,7 +16,7 @@ ASSUMPTION = (
 )
 
 
-def conditional_coi(sire, dam, graphs, slots, reference, reviews):
+def conditional_coi(sire, dam, graphs, slots, reference, reviews, documentary_keys=None):
     def withheld(reason):
         return {'status': 'WITHHELD', 'reason': reason, 'assumptions': ASSUMPTION}
 
@@ -48,6 +48,8 @@ def conditional_coi(sire, dam, graphs, slots, reference, reviews):
             return withheld('Conflicting or missing names for repeated ID '+uid+'.')
     # Namespace unmatched nodes, including both roots. Never mutate source graphs.
     def key(root, uid):
+        if documentary_keys and uid in documentary_keys:
+            return documentary_keys[uid]
         return ('shared:'+uid if uid in shared else root+':'+uid) if uid is not None else None
 
     merged = {}

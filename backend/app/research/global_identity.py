@@ -30,6 +30,8 @@ def outliers(features):
 
 class IdentityIndex:
     def __init__(self, d):
+        self.documented = {}
+        self.evaluation = {}
         self.data = d
         names, roles, roots = (defaultdict(set) for _ in range(3))
         claims = defaultdict(lambda: [set(), set()])
@@ -108,10 +110,23 @@ class IdentityIndex:
             return unavailable("Unresolved global identities: " + ", ".join(disputed))
         # Only use edges actually recorded in these two trees, never extend
         # their depth with claims borrowed from unrelated roots.
-        result = conditional_coi(sire, dam, d.graphs, d.slots, d.reference, d.reviews)
+        from app.research.ancestor_evidence import evidence
+        links = evidence(self, sire, dam, shared)
+        for u in shared:
+            left, right = (self.documented.get((root,u)) for root in (sire,dam))
+            if left and right and left != right:
+                return unavailable("Conflicting documentary keys for "+u)
+        keys = {u: "documented:"+link["basis"]+":"+u for u,link in links.items() if link["basis"]}
+        result = conditional_coi(sire, dam, d.graphs, d.slots, d.reference, d.reviews,
+                                 documentary_keys=keys)
         if result.get("coi") is None:
             return unavailable(result["reason"])
-        return dict(result, status="Conditional", shared=result["matched_ids"])
+        documented = [u for u,link in links.items() if link["basis"]]
+        return dict(result, status="Conditional", shared=result["matched_ids"],
+                    identity_evidence=links, documented_ids=documented,
+                    assumptions="Matching records use registry numbers or supported parent pairs where available. "
+                    "Other shared IDs assume compatible names and pedigree roles. "
+                    "Unrecorded founders are assumed unrelated and non-inbred.")
 
 
 def partner_order(h):
