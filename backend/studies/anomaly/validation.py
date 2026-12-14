@@ -27,7 +27,7 @@ def prepare():
     raw=list(book['Pedigree'].iter_rows(min_row=2,values_only=True))
     horses=list(book['Horses'].iter_rows(min_row=2,values_only=True))
     book.close()
-    rows,info=extract(raw,horses)
+    rows,info=extract(raw,horses,source_only=True)
     assert len(info)==6031 and len(rows)==47537
     issues=defaultdict(set)
     for u,t in queue:
