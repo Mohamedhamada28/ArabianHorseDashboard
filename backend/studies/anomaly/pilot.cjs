@@ -546,4 +546,11 @@ const result=compare(records);
 // Scoped documentary labels applied after fitting only. See evidence.csv.
 const labels={"ANC-00091":1,"ANC-00385":1,"ANC-00409":0,"ANC-00473":0};
 const report=check(records,result,labels);
-console.log(JSON.stringify({report,rankings:result.metrics,dualGap:result.gap},null,2));
+// Secondary sensitivity. Further exclude any child-context overlap or capped
+// (five examples) development child list. Holdout and hyperparameters unchanged.
+const morePurge=["ANC-00007","ANC-00015","ANC-00016","ANC-00017","ANC-00026","ANC-00031","ANC-00035","ANC-00039","ANC-00043","ANC-00050","ANC-00060","ANC-00065","ANC-00069","ANC-00079","ANC-00081","ANC-00083","ANC-00085","ANC-00094","ANC-00105","ANC-00107","ANC-00120","ANC-00135","ANC-00137","ANC-00141","ANC-00152","ANC-00157","ANC-00163","ANC-00186","ANC-00204","ANC-00216","ANC-00235","ANC-00244","ANC-00250","ANC-00252","ANC-00261","ANC-00303","ANC-00306","ANC-00309","ANC-00334","ANC-00344","ANC-00352","ANC-00367","ANC-00423","ANC-00443","ANC-00450","ANC-00468","ANC-00484","ANC-00521","ANC-00525","ANC-00539","ANC-00572","ANC-00628","ANC-00636","ANC-00637","ANC-00638","ANC-00640","ANC-00688","ANC-00768","ANC-00854","ANC-00867","ANC-01165","ANC-01170","ANC-01174","ANC-01178","ANC-01465","ANC-01515","ANC-01552","ANC-01620","ANC-01624","ANC-01630","ANC-02000","ANC-02118","ANC-02120","ANC-02132","ANC-02134","ANC-02144","ANC-02195","ANC-02205","ANC-02212","ANC-02241","ANC-02258","ANC-02262","ANC-02267","ANC-02285","ANC-02286","ANC-02309","ANC-02313","ANC-02320","ANC-02326","ANC-02347","ANC-02350","ANC-02424","ANC-02456","ANC-02469","ANC-02478","ANC-02516","ANC-02528","ANC-02592","ANC-02598","ANC-02600","ANC-02611","ANC-02615","ANC-02633","ANC-02638","ANC-02669","ANC-02671","ANC-03309","ANC-03777","ANC-03943","ANC-03973","ANC-04431","ANC-04432","ANC-04837"];
+const subset=Object.fromEntries(Object.entries(records).filter(([u])=>!morePurge.includes(u)));
+const sensitivity=compare(subset);
+if(sensitivity.dev.length!==208)throw Error('sensitivity split');
+console.log(JSON.stringify({report,rankings:result.metrics,dualGap:result.gap,
+  sensitivity:summarize(sensitivity,labels)},null,2));
